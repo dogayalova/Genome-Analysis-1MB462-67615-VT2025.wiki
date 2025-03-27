@@ -1,6 +1,5 @@
 Here are the Paper specific questions that gives an overview of the paper.
-## Paper specific questions
-## Paper 1
+## Paper specific questions, Paper 1
 •	Why was Enterococcus faecium selected for this study, what aspect of it did the authors focus on?  
 
 Because Enterococcus faecium is an important cause for hospital-acquired infections in gastrointestinal tract (especially in immunosuppressed patients) and it has been showing resistance to multiple antibiotics, such as β-lactams, aminoglycosides and vancomycin. Thus, it is more difficult to treat infections caused by this species compared to other enterococci.  Moreover, this species can translocate from gut to bloodstream and the mechanism behind it has not been studied.  Therefore, the authors focused on potential genes that helps to grow in serum and in virulence. 
