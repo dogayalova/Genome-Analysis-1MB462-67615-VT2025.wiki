@@ -1,0 +1,46 @@
+Here are the Paper specific questions that gives an overview of the paper.
+## Paper specific questions
+## Paper 1
+•	Why was Enterococcus faecium selected for this study, what aspect of it did the authors focus on?  
+
+Because Enterococcus faecium is an important cause for hospital-acquired infections in gastrointestinal tract (especially in immunosuppressed patients) and it has been showing resistance to multiple antibiotics, such as β-lactams, aminoglycosides and vancomycin. Thus, it is more difficult to treat infections caused by this species compared to other enterococci.  Moreover, this species can translocate from gut to bloodstream and the mechanism behind it has not been studied.  Therefore, the authors focused on potential genes that helps to grow in serum and in virulence. 
+
+•	What different kinds of sequencing data were used for the genome assembly? Why did they use more than one technique?  
+
+Transcriptome profiling (RNA-seq) and a high-throughput transposon mutant library sequencing approach (Tn-seq). RNA-seq was used to find differential gene expression between human serum and rich medium. Tn-seq was used to specifically identify the genes that are needed for growth in human serum. 
+
+They used different techniques to ensure high coverage and accuracy of the assembly. They used Short (Illumina) and Long Read Sequencing (PacBio/ONT). 
+
+•	How was the assembly curated and annotated? Can you think of other ways of doing this?
+
+The E. faecium E745 genome was sequenced using Illumina HiSeq, Pacific Biosciences RS II SMRT, and Oxford Nanopore MinION platforms. PacBio reads were corrected and assembled with the Celera assembler, followed by alignment of Illumina reads using BWA to refine the assembly into 15 contigs, including one full 2.77 Mbp chromosome. Plasmid identification involved aligning contigs to NCBI GenBank, confirming five circular plasmids and five other contigs, with the order verified by gap-spanning PCR. An unresolved gap was filled using SPAdes with Illumina and MinION reads. Errors were corrected with SAMtools, and the final genome was annotated using Prokka. Alternative approaches could include using more advanced assemblers or incorporating additional long-read sequencing technologies to improve assembly accuracy.
+
+
+•	What is read trimming and why is it useful?  
+
+Read trimming is simply cleaning the read sequences from adapter sequences and low quality bases. Its useful since it improves the quality of the assembly and ensures reliable analysis results. 
+
+•	What is differential expression analysis and what was it used for in this study?  
+
+It is a method in biology that shows the expression differences of genes under different conditions as a comparison. In this study, it was used to discover the genes responsible for the growth and survival of E. faecium in human serum by comparing the expression levels for human serum and a rich medium.
+
+•	Why do they compare the gene expression of E. faecium growing in human serum versus a rich medium? 
+
+Because human serum does not provide a rich medium for E. faecium to grow and survive, and they compare those two mediums to see the expression levels of the genes and find a significant gene that might have an effect of its survival in human serum.
+
+•	What is a transposon and how does its incorporation affect a gene (is the gene function turned on or off)?  
+
+Transposon is a mobile genetic element. It can inactivate, activate or alternate the gene expression. If it is inserted into a coding region,  it can disrupt with the transcription. It might also carry some regulatory elements that would enhance the gene expression. Finally, transposons might be inserted into the genes such that it wouldn’t cause inactivation of the gene but result in alternative splicing of the gene, changing its expression pattern. 
+
+•	What genes did they find to be important for pathogenicity in humans, how did they come to this conclusion?  
+
+Genes involved in carbohydrate metabolism and nucleotide biosynthesis. A gene cluster with a role in purine biosynthesis was upregulated in serum compared to rich medium.  Genes involved in de novo nucleotide biosynthesis (including pyrK_2, pyrF, purD, purH) and a gene encoding a phosphotransferase system subunit (manY_2) were the important genes for pathogenicity.  They came to this conclution by: 1)RNA-seq resuts gave a comparison between mediums and the differential expression patterns and 2)Tn-seq results were informative as those genes could be compared with their mutant variants in asseseing their effect, as well as the removal of those genes from the library showing impaired growth in serum.
+
+•	What do they hope these genes will be used for?  
+
+Drug targets.
+
+•	What were the main results and conclusions of this study?  
+
+Nucleotide biosynthesis and carbohydrate metabolism are critical metabolic pathways for the proliferation and survival of E. faecium in the bloodstream and these identified genes can serve as drug targets for new anti-infectives in treatment of bloodstream-infections by multi-drug resistant E. faecium.
+ 
