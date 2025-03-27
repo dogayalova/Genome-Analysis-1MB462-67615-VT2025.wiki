@@ -1,3 +1,26 @@
+Before going into detail, an overview of the project plan in terms of input/process/output is as follows:  
+
+Genome Assembly & Annotation
+* 	Input: Raw sequencing reads (Illumina/PacBio/Nanopore)
+* 	Process: Quality control (FastQC), trimming (Trimmomatic), assembly (SPAdes), annotation (Prokka)
+* 	Output: Assembled and annotated genome 
+
+RNA-seq Analysis
+* 	Input: Raw RNA-seq reads
+* 	Process: Quality check, trimming, alignment (HISAT2/STAR), count matrix generation (HTSeq), differential expression analysis (DESeq2/EdgeR)
+* 	Output: List of differentially expressed genes (DEGs). 
+
+Tn-seq Analysis
+* 	Input: Tn-seq reads from mutant library
+* 	Process: Read alignment (Bowtie2), insertion site mapping (ARTIST/Tn-Seq Explorer), gene essentiality analysis
+* 	Output: List of genes required for growth in serum
+
+
+![diagram-export-3-27-2025-7_53_23-PM](https://github.com/user-attachments/assets/392422e1-1a0b-4344-9b4e-121a7c0e95ed)
+
+
+
+
 # Step 1: Basic Analyses
 ## Genome Assembly & Evaluation
 * Download the same raw sequencing data (Illumina + PacBio + Nanopore).
