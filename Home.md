@@ -1,4 +1,4 @@
-# 📌 Project Wiki  
+# 📌 Project 1 Wiki  
 [Home](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki)  
 
 ## 📖 Project Overview  
