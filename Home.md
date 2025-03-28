@@ -27,3 +27,8 @@
 - [Scripts & Pipelines](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Scripts-Pipelines)  
 - [Data Management Plan](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Data-Management-Plan)  
 - [Troubleshooting](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Troubleshooting)  
+
+## Questions to get a 4 and 5
+- [Questions to get a 4](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Questions-to-get-a-4)  
+- [Questions to get a 5](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Questions-to-get-a-5)  
+
