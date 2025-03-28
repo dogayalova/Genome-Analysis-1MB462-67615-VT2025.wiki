@@ -10,9 +10,8 @@
 - [Dataset & Sources](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Dataset-Sources)  
 - [Quality Control](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Quality-Control)  
 - [Genome Assembly](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Genome-Assembly)  
-- [RNA Mapping](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-Mapping)  
-- [Selection Analysis](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Selection-Analysis)  
-- [Mutation Analysis](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Mutation-Analysis)  
+- [RNA seq Analysis](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-Analysis)  
+- [Tn seq Analysis](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Tn-seq-Analysis)  
 
 ## Results & Discussion  
 - [Findings](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Findings)  
