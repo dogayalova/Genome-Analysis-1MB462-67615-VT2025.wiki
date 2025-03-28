@@ -1,0 +1,101 @@
+_Reads quality control_
+
+1. What is the structure of a FASTQ file? How is the quality of the data stored in
+the FASTQ files and how are paired reads identified?  
+
+It is a file format that stores the sequence information, as well as its quality score. It starts with a “@” and continues with the identifier of the sequence in the first line (header line). There might or might not be a description following the identifier. Next line has the sequence indicated with nucleotides (ex: A,C,G,T) (sequence line). The line after that only has a “+” (separator line).  Last line, there is the quality of the data with ASCII characters for each base (quality score line). It is based on the Phred quality score, which gives the probability of an error in each of the base calls. The paired reads are identified with the same identifier in the first line. However, this identifier also contains “/1” and /2” or “.1” and “.2” for each pair. Having "1:N:0" or "2:N:0" in the header line is also an alternative.  
+
+2. What is read preprocessing?  
+
+It is cleaning and preparing the raw sequence data before analysis. Involves the steps of quality check and trimming.
+
+3. What parameters are of interest when looking into read quality?  
+
+Quality of each base, Quality of each sequence, Adapter sequences, GC content, Sequence length distribution, Sequence duplication levels, Overrepresented sequences, Kmer content. 
+
+_Genome and Metagenome Assembly_
+
+4. What does it mean to assemble genomic reads and what should the output be?  
+
+It means to reconstruct the genome from smaller readers by adding the overlapping regions of the reads together to create longer sequences. The output should be firstly contigs and scaffolds, and ideally the whole genome in the end. 
+
+5. What information can you get from the plots and reports given by the assembler (if you get any)?
+
+6. What intermediate steps generate informative output about the assembly?
+
+7. How many contigs do you expect? How many do you obtain?
+
+8. What are “contigs”, “unitigs” and “scaffolds”?  
+
+Contigs are contigous sequences made up from overlapping reads. Unitigs are unique contigs that is made from perfectly overlapping reads. Scaffolds are larger sequences that is made from merging contigs, which might have gaps. 
+
+9. Do you expect the same result between different assemblers, for the same data?  
+
+No. Different assemblers have different algorithms, different error corrections, and different methods of reading. Thus, I expect that different contigs will be produced with different length and amount.
+
+10. What does it mean that coverage of a genome is 98% at depth of 40X?  
+
+It means that 98% of the genome was assembled with each nucleotide in the sequence was covered by 40 reads on average.
+
+11. Would you expect to see other letters than A, T, G, C in the DNA sequence of an assembly? If so, what would they mean?  
+
+Yes. They mean that those positions are nucleotide-wise uncertain positions. However, different letters indicate different possibilities of bases even if its unknown. 
+
+_Assembly evaluation_. 
+
+12. What are the measures that we can use to summarize the quality of an assembly? Name and explain at least three.  
+
+1-BUSCO (Benchmarking Universal Single-Copy Orthologs)
+2-
+3-
+
+13. How does your assembly compare with the reference assembly? What could have caused the differences?  
+
+
+14. Do you think your assembly is better/worse than the public one?
+
+
+_Annotation_
+
+18. What is the difference between structural and functional annotation?  
+
+19. What types of features are detected by the software? Would you trust the prediction of some features over others and why?  
+
+20. Why is it more difficult to do the functional annotation in eukaryotic genomes?  
+
+21. How can you evaluate the quality of the obtained functional annotation?  
+
+_Homology search_
+
+22. What available variants of Blast+ are out there and what type of query/database do they use?  
+
+23. How relevant is the output format that you choose?  
+
+
+_Mapping_
+
+25. What are SAM files and what information can we find in them? How are BAM files different from SAM files and why do we always want to have BAM instead of SAM files?  
+
+26. What percentage of your reads map back to your contigs? Why do you think that is? 
+
+27. What do you interpret from your read coverage differences across the genome?  
+
+28. Do you see big differences between replicates?  
+
+_Read counting_ 
+
+29. In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?  
+
+30. What is the distribution of the counts per gene (plot a histogram of read counts per gene)? Are most genes expressed? How many counts would indicate that a gene is expressed?  
+
+_Expression analyses_ 
+
+31. If your expression results differ from those in the published article, why could it be?  
+
+32. How do the different samples and replicates cluster together?  
+
+33. How did you sort your differential expression results? Why?  
+
+34. Do you need a normalization step? What would you normalize against? Does DESeq do it?  
+
+
