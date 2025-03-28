@@ -18,10 +18,12 @@
 - [Discussion](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Discussion)  
 - [Speculation & Future Work](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Speculation-Future-Work)  
 
-## Work Log  
+## Work Log and Time Frame
+- [Time Frame](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Time-Frame)   
 - [Daily Log](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Daily-Log)  
 
 ## Technical Details  
 - [Software & Tools Used](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Software-Tools)  
 - [Scripts & Pipelines](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Scripts-Pipelines)  
+- [Data Management Plan](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Data-Management-Plan)  
 - [Troubleshooting](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Troubleshooting)  
