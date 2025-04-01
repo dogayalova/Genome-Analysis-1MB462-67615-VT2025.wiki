@@ -1,4 +1,25 @@
-Here are the Paper specific questions that gives an overview of the paper.
+## The Goal of the Project
+
+
+The goal of this study is to replicate the experiments in the paper "Zhang, X., de Maat, V., Guzmán Prieto, A.M. et al. RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum. BMC Genomics 18, 893 (2017). https://doi.org/10.1186/s12864-017-4299-9" with the same data used. This paper focuses on Enterococcus faecium which is an important cause for hospital-acquired infections in gastrointestinal tract since this species can translocate from gut to bloodstream. The main question to be answered in the paper is that how this species grow and survive in human serum. To identify the genes involved, RNA-seq analysis was conducted to compare the gene expression in serum (poor in nutrients) and rich- medium. Also, Tn-seq was performed to identify the genes taking place in growth in the serum. In this project, same study will be performed with the same data. However, the software used for analyses will differ. In conclusion, the results obtained from this study will be compared to the results in the paper and finally, a biological and technical interpretation will be done.
+
+
+Here are the sample types and data types along with the paper specific questions that gives an overview of the paper.
+
+## Sample Types and Data Types  
+
+| **Sample Type**                  | **Data Type**                                        | **Description** |
+|----------------------------------|----------------------------------------------------|---------------|
+| *E. faecium* E745                | **Genome sequencing data**                         | Sequenced using **Illumina, PacBio, and Oxford Nanopore** technologies. |
+| *E. faecium* E745 in rich medium | **RNA-Seq data**                                  | Transcriptome data obtained under normal growth conditions. |
+| *E. faecium* E745 in heat-inactivated serum | **RNA-Seq data** | Transcriptome data under human serum conditions to study gene expression changes. |
+| *E. faecium* E745 mutants (Tn-Seq library) | **Tn-Seq data** | Identifying essential genes for growth in human serum. |
+| *E. faecium* E745 plasmids       | **Plasmid sequencing & analysis**                 | To identify extra-chromosomal genetic elements. |
+| *E. faecium* E745 under antibiotic stress | **SNP analysis & antibiotic resistance genes** | Genome analyzed for mutations related to antibiotic resistance. |
+| Closely related *E. faecium* strain | **Synteny comparison**                           | Comparative genomics with another *E. faecium* strain to study structural differences. |
+
+
+
 ## Paper specific questions, Paper 1
 •	Why was Enterococcus faecium selected for this study, what aspect of it did the authors focus on?  
 
