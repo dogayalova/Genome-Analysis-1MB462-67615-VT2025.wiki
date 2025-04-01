@@ -1,50 +1,70 @@
 Before going into detail, an overview of the project plan in terms of input/process/output is as follows:  
 
 Genome Assembly & Annotation
-* 	Input: Raw sequencing reads (Illumina/PacBio/Nanopore)
-* 	Process: Quality control (FastQC), trimming (Trimmomatic), assembly (SPAdes), annotation (Prokka)
+* 	Input: Raw sequencing reads (PacBio for basic analyses / Illumina and Nanopore for extra analyses)
+* 	Process: Quality control (FastQC), trimming (Trimmomatic), assembly (Flye or Canu for PacBio, SPAdes for Illumina and Nanopore), annotation (Prokka), assembly evaluation (Quast, MUMmerplot or BCFtools)
 * 	Output: Assembled and annotated genome 
 
 RNA-seq Analysis
 * 	Input: Raw RNA-seq reads
-* 	Process: Quality check, trimming, alignment (HISAT2/STAR), count matrix generation (HTSeq), differential expression analysis (DESeq2/EdgeR)
-* 	Output: List of differentially expressed genes (DEGs). 
+* 	Process: Quality control (FastQC), trimming (Trimmomatic), alignment (BWA), differential expression analysis (HTSeq)
+* 	Output: List of differentially expressed genes between serum and rich medium 
 
 Tn-seq Analysis
-* 	Input: Tn-seq reads from mutant library
-* 	Process: Read alignment (Bowtie2), insertion site mapping (ARTIST/Tn-Seq Explorer), gene essentiality analysis
+* 	Input: Tn-seq reads from mutant library (Illumina)
+* 	Process: Quality control (FastQC), trimming (Trimmomatic), read alignment (BWA, Bowtie 2 was used in the paper), gene essentiality analysis (TRANSIT).
 * 	Output: List of genes required for growth in serum
 
 
-![diagram-export-3-27-2025-7_53_23-PM](https://github.com/user-attachments/assets/392422e1-1a0b-4344-9b4e-121a7c0e95ed)
+![diagram-export-4-1-2025-3_55_38-PM](https://github.com/user-attachments/assets/1cc49cdf-abb9-4e0d-8d94-08100b1dbe66)
+*Quality check is before and after trimming. 
 
 
+# Step 1: Basic Analyses 
+
+## Genome Assembly & Evaluation  
+
+* Download the same raw sequencing data (Pacbio reads).
+* Assemble genome using PacBio reads (Canu, Flye).
+* Evaluate assembly quality with Quast, MUMmerplot or BCFtools. Report sequence coverage, base-calling and assembly errors. Compare the results with the paper. 
+* Perform structural and functional annotation (Prokka version 1.10).
+* Compare synteny with a closely related genome.
 
 
-# Step 1: Basic Analyses
-## Genome Assembly & Evaluation
-* Download the same raw sequencing data (Illumina + PacBio + Nanopore).
-* Assemble genome using PacBio reads (Canu modern replacement for Celera, Flye).
-* Map and correct errors using BWA-MEM with the -M option for the alignment and Illumina reads. Expected result based on the paper is 15 contigs, including one contig covering the entire 2.77 Mbp chromosome. 
-* In this step, if any non-overlapping contigs were found, they will be aligned against the NCBI Genbank database to check if it’s a part of the plasmid pMG1. If a gap is found between two contigs in those contigs, assemble Illumina reads together with MinION 2D reads using the SPAdes assembler (version 3.0). Based on the paper, we expect to produce a contig that closes the gap, resulting in a complete assembly of this plasmid.
-* Evaluate assembly quality with SAMtools. Report sequence coverage, base-calling and assembly errors. Compare the results with the paper. Alternative tools could be: QUAST, BUSCO, CheckM.
-* Perform structural and functional annotation (Prokka version 1.10, alternative is RAST).
-* Compare synteny with a closely related genome (Mauve, MUMmer).
-* Generate a maximum likelihood phylogenetic tree based on the core genome of E. faecium E745 and an additional 72 E. faecium strains using ParSNP with settings -c (forcing inclusion of all genome sequences) and-x (enabling recombination detection and filtering). Visualize the tree using MEGA 7.0.26. We expect that E.faecium E745 is a clade A-1 strain.
-## Reads Preprocessing
+## RNA Reads Preprocessing 
+
 * Perform quality check before and after trimming (FastQC).
-* Trim low-quality reads and adapters (Trimmomatic, Cutadapt).
-## RNA-Seq Analysis
-* Align RNA-seq reads against assembled genome with Rockhopper(HISAT2, STAR,Bowtie 2???, Trinity??, BWA??).
-* Count gene expression levels with Rockhopper (tools: HTSeq, FeatureCounts).
-* Compare gene expression between rich medium vs. heat-inactivated serum (tools: DESeq2, edgeR).
-# Step 2: Extra Analyses
-## Additional Genome Assembly Approaches
-* Assemble genome using Illumina and Nanopore reads (SPAdes, Flye).
-* Evaluate using additional quality metrics (BUSCO, CheckM, Merqury).
+* Trim low-quality reads and adapters (Trimmomatic).
+
+## RNA-Seq Analysis 
+
+* Align RNA-seq reads against assembled genome with BWA (Rockhopper was used in the paper).
+* Perform differential expression analysis with HTSeq (Rockhopper was used in the paper).
+* Compare gene expression between rich medium vs. heat-inactivated serum. Compare results with the paper. 
+
+# Step 2: Extra Analyses  
+
+## Additional Genome Assembly Approaches 
+
+* Assemble genome using Illumina and Nanopore reads (SPAdes).
+* Map and correct errors using BWA-MEM with the -M option for the alignment (and for Illumina reads). Expected result based on the paper is 15 contigs, including one contig covering the entire 2.77 Mbp chromosome. 
+* In this step, if any non-overlapping contigs were found, they will be BLASTed in the NCBI Genbank database to check if it’s a part of the plasmid pMG1. If a gap is found between two contigs in those contigs, assemble Illumina reads together with MinION 2D reads using the SPAdes assembler (version 3.0). Based on the paper, we expect to produce a contig that closes the gap, resulting in a complete assembly of this plasmid.
+* Evaluate using additional quality metrics (BUSCO, Merqury).
+
 ## Plasmid & Variant Analysis
-* Identify plasmids within the genome (PlasmidFinder).
+
+* Identify plasmids within the genome. Check for the non-overlapping reads and BLAST them on NCBI Genbank database to find the plasmids. 
 * Detect genetic variations (SNPs) in different conditions (Snippy, GATK pipeline).
-## Functional & Essential Gene Analysis
-* Check for antibiotic resistance genes in the assembled genome sequence of E. faecium E745 with ResFinder. We expect vanA type and are carried on the 32.4-kbp plasmid pE745-2. Additional antibiotic resistance genes are trimethoprim resistance gene dfrG, which is located on plasmid pE745-6, and the chromosomally encoded macrolide resistance gene msrC.
-* Identify essential genes for growth in human serum based on Tn-Seq data analysis (Transit).
+* Check for antibiotic resistance genes in the assembled genome sequence of E. faecium E745 with ResFinder. According to the paper, we expect vanA type and are carried on the 32.4-kbp plasmid pE745-2. Additional antibiotic resistance genes are trimethoprim resistance gene dfrG, which is located on plasmid pE745-6, and the chromosomally encoded macrolide resistance gene msrC.
+
+## Tn-seq Analysis
+
+* Perform quality check of Tn-seq reads from mutant library (Illumina) before and after trimming (FastQC).
+* Trim low-quality reads and adapters (Trimmomatic).
+* Perform read mapping with BWA (Bowtie 2 was used in the paper).
+* Identify transposon insertion sites, count insertions per gene, normalize insertion counts, compare transposon insertion frequencies between conditions and identify essential genes using Tn5Gaps or TRANSIT. 
+* Identify essential genes required for growth in human serum based on Tn-Seq data analysis. Compare results with the paper. 
+
+## Also in the paper
+
+* Generate a maximum likelihood phylogenetic tree based on the core genome of E. faecium E745 and an additional 72 E. faecium strains using ParSNP with settings -c (forcing inclusion of all genome sequences) and-x (enabling recombination detection and filtering). Visualize the tree using MEGA 7.0.26. We expect that E.faecium E745 is a clade A-1 strain.
