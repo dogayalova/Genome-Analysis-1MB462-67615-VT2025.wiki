@@ -27,8 +27,6 @@ Because Enterococcus faecium is an important cause for hospital-acquired infecti
 
 •	What different kinds of sequencing data were used for the genome assembly? Why did they use more than one technique?  
 
-Transcriptome profiling (RNA-seq) and a high-throughput transposon mutant library sequencing approach (Tn-seq). RNA-seq was used to find differential gene expression between human serum and rich medium. Tn-seq was used to specifically identify the genes that are needed for growth in human serum. 
-
 They used different techniques to ensure high coverage and accuracy of the assembly. They used Short (Illumina) and Long Read Sequencing (PacBio/ONT). 
 
 •	How was the assembly curated and annotated? Can you think of other ways of doing this?
@@ -50,7 +48,7 @@ Because human serum does not provide a rich medium for E. faecium to grow and su
 
 •	What is a transposon and how does its incorporation affect a gene (is the gene function turned on or off)?  
 
-Transposon is a mobile genetic element. It can inactivate, activate or alternate the gene expression. If it is inserted into a coding region,  it can disrupt with the transcription. It might also carry some regulatory elements that would enhance the gene expression. Finally, transposons might be inserted into the genes such that it wouldn’t cause inactivation of the gene but result in alternative splicing of the gene, changing its expression pattern. 
+Transposon is a mobile genetic element. It can inactivate, activate or alternate the gene expression. If it is inserted into a coding region,  it can disrupt with the transcription. It might also carry some regulatory elements that would enhance the gene expression. Finally, transposons might be inserted into the genes such that it wouldn’t cause inactivation of the gene but result in alternative splicing of the gene, changing its expression pattern. However, in most cases it disrupts the gene function as it was used for this feature in this study.
 
 •	What genes did they find to be important for pathogenicity in humans, how did they come to this conclusion?  
 
