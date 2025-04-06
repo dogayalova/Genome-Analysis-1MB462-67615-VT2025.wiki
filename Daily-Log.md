@@ -1,0 +1,1 @@
+* 06/4 - Worked on the details of the project plan & got prepared for the lab session on 07/4 to run the quality check of the reads for genome assembly (FastQC) and perform the genome assembly of PacBio reads via Canu.
