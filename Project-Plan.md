@@ -16,7 +16,7 @@ Tn-seq Analysis
 * 	Output: List of genes required for growth in serum
 
 
-![diagram-export-4-1-2025-3_55_38-PM](https://github.com/user-attachments/assets/1cc49cdf-abb9-4e0d-8d94-08100b1dbe66)
+![diagram-export-4-6-2025-9_37_53-PM](https://github.com/user-attachments/assets/f12c714c-7e5a-4234-810c-6355c5bbb576)
 *Quality check is before and after trimming. 
 
 
@@ -46,7 +46,7 @@ Tn-seq Analysis
 
 ## Additional Genome Assembly Approaches 
 
-* Assemble genome using Illumina and Nanopore reads (SPAdes).
+* Assemble genome using Illumina and Nanopore reads (SPAdes) by first ensuring the quality of the Illumina reads (FastQC).
 * Map and correct errors using BWA-MEM with the -M option for the alignment (and for Illumina reads). Expected result based on the paper is 15 contigs, including one contig covering the entire 2.77 Mbp chromosome. 
 * In this step, if any non-overlapping contigs were found, they will be BLASTed in the NCBI Genbank database to check if it’s a part of the plasmid pMG1. If a gap is found between two contigs in those contigs, assemble Illumina reads together with MinION 2D reads using the SPAdes assembler (version 3.0). Based on the paper, we expect to produce a contig that closes the gap, resulting in a complete assembly of this plasmid.
 * Evaluate using additional quality metrics (BUSCO, Merqury).
