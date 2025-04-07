@@ -17,3 +17,12 @@ All datasets and processed data will be documented using metadata standards and 
 * Data Sharing & Compliance: 
 
 Upon project completion, data will be deposited in public repositories following FAIR principles and ethical guidelines.
+
+
+Here is a schema about how my files look in UPPMAX:
+
+/home/doya3905/Genome-Analysis-1MB462-67615-VT2025---
+                                                     code  
+                                                     Genome-Assembly-IlluminaNanopore	
+                                                     Genome-Assembly-PacBio	
+                                                     README.md  
