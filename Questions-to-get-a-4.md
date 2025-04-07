@@ -21,6 +21,8 @@ It means to reconstruct the genome from smaller readers by adding the overlappin
 
 5. What information can you get from the plots and reports given by the assembler (if you get any)?
 
+From PacBio Assembly report: Histogram of raw reads, [CORRECTION/READS], [CORRECTION/MERS], [CORRECTION/LAYOUT], [TRIMMING/READS], Histogram of corrected reads, [TRIMMING/MERS], [TRIMMING/TRIMMING], [TRIMMING/SPLITTING], [UNITIGGING/READS], Histogram of corrected-trimmed reads, [UNITIGGING/MERS], [UNITIGGING/OVERLAPS], [UNITIGGING/ADJUSTMENT], [UNITIGGING/ERROR RATES], [UNITIGGING/CONTIGS], [UNITIGGING/CONSENSUS]. As a summary, it gives information about the assembly quality, including contig stats, read coverage, read correction/trimming efficiency, and how reads were assembled into contigs.
+
 6. What intermediate steps generate informative output about the assembly?
 
 7. How many contigs do you expect? How many do you obtain?
@@ -33,7 +35,7 @@ Contigs are contigous sequences made up from overlapping reads. Unitigs are uniq
 
 No. Different assemblers have different algorithms, different error corrections, and different methods of reading. Thus, I expect that different contigs will be produced with different length and amount.
 
-10. What does it mean that coverage of a genome is 98% at depth of 40X?  
+10. What does it mean that coverage of a genome is 98% at depth of 40X? 
 
 It means that 98% of the genome was assembled with each nucleotide in the sequence was covered by 40 reads on average.
 
@@ -58,6 +60,8 @@ _Assembly evaluation_.
 _Annotation_
 
 18. What is the difference between structural and functional annotation?  
+
+Structural annotation aims to define the structural elements like introns,exons,regulatory elements etc. Functional annotation aims to define the function, biological processes and pathways of the structural elements in the genome.
 
 19. What types of features are detected by the software? Would you trust the prediction of some features over others and why?  
 
