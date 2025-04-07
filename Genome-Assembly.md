@@ -13,6 +13,7 @@
 - I noted down core as 4 in the .sh file but it used 1 core (NODES=1).
 - I checked the **canu.err** file and encountered some errors about not specifying the version of Canu, maxThreads number and useGrid = False. I continued by removing maxThreads line and useGrid line and also specifying **"module load canu/2.2"**.
 - I checked the status of my job in UPPMAX with the command **"squeue -M snowy -u doya3905"**.
+- I forgot to add the line to send an email when it starts and finishes (corrected in future analyses) so I didn't get mails.
 - The results can be seen as such: 
 
 <img width="849" alt="Screenshot 2025-04-07 at 17 01 07" src="https://github.com/user-attachments/assets/1a2878c7-a909-45c9-bc10-cfa7a862f3bc" />
