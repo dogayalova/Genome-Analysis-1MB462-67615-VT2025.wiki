@@ -1,1 +1,2 @@
 * 06/4 - Worked on the details of the project plan & got prepared for the lab session on 07/4 to run the quality check of the reads for genome assembly (FastQC) and perform the genome assembly of PacBio reads via Canu.
+* 07/4 - Worked on the PacBio reads genome assembly. Tried to run the .sh file and submit the job to UPPMAX. Since PacBio reads doesn't need trimming and Canu already checks for quality in the beginning of the analysis, I directly prepared my .sh file and submitted the job to UPPMAX Snowy cluster with job-id "uppmax2025-3-3". 
