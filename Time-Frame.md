@@ -3,7 +3,8 @@ Day | Hours | Core | Process | Status | Data Type | Software | Estimated Time
 -- | -- | -- | -- | -- | -- | -- | --
 26/3 | 2 | -- | Seminar | Completed | -- | -- | 2h
 1/4 | -- | -- | Project Planning | Completed | -- | Github | 4h
--- | -- | 1 | Genome assembly with PacBio | Pending | PacBio | Canu | 4.5h
+7/4 | -- | 1 | Genome assembly with PacBio | Pending | PacBio | Canu | 4.5h
+-- | -- | 1 | Quality Check of Illumina reads for Illumina/Nanopore Assembly | Pending | Illumina| FastQC | 10min
 -- | -- | 1 | Genome assembly with Illumina/Nanopore | Pending | Illumina/Nanopore | SPAdes | 2h
 -- | -- | 1 | Assembly evaluation and annotation | Pending | PacBio, Illumina/Nanopore | QUAST, Prokka | 15min
 -- | -- | 1 | RNA-seq preprocessing | Pending | Illumina | Trimmomatic, FastQC | 50min/file
