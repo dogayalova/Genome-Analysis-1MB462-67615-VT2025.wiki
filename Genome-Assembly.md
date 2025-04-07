@@ -10,5 +10,6 @@
 
 
 - I submitted the job using **"sbatch Genome-Assembly-PacBio.sh"**.
+- I noted down core as 4 in the .sh file but it used 1 core (NODES=1).
 - I checked the **canu.err** file and encountered some errors about not specifying the version of Canu, maxThreads number and useGrid = False. I continued by removing maxThreads line and useGrid line and also specifying **"module load canu/2.2"**.
 - I checked the status of my job in UPPMAX with the command **"squeue -M snowy -u doya3905"**.
