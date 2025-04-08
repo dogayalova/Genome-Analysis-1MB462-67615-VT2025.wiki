@@ -5,11 +5,12 @@ Day | Completion Time | Core | Process | Status | Data Type | Software | Estimat
 1/4 | -- | -- | Project Planning | Completed | -- | Github | 4h
 7/4 | 1.5h | 1 | Genome assembly with PacBio | Completed | PacBio | Canu | 4.5h
 7/4 | 42sec | 1 | Quality Check of Illumina reads for Illumina/Nanopore Assembly | Completed | Illumina| FastQC | 10min
--- | -- | 1 | PacBio Assembly Quality Control | Pending | PacBio | QUAST | 15min
+8/4 | 12sec | 1 | PacBio Assembly Quality Control | Completed | PacBio | QUAST | 15min
 8/4 | 2min22sec| 1 | Trimming of Illumina reads for Illumina/Nanopore Assembly | Completed | Illumina| Trimmomatic | 10min
-8/4 | 40sec | 1 | Quality Check of Illumina reads for after trimming | Pending | Illumina| FastQC | 10min
+8/4 | 40sec | 1 | Quality Check of Illumina reads for after trimming | Completed | Illumina| FastQC | 10min
 -- | -- | 1 | Genome assembly with Illumina/Nanopore | Pending | Illumina/Nanopore | SPAdes | 2h
--- | -- | 1 | Assembly evaluation and annotation | Pending | PacBio, Illumina/Nanopore | QUAST, Prokka | 15min
+-- | -- | 1 | Pacbio assembly annotation | Pending | PacBio | Prokka | 15min
+-- | -- | 1 | Illumina/Nanopore assembly annotation | Pending | Illumina/Nanopore | Prokka | 15min
 -- | -- | 1 | RNA-seq preprocessing | Pending | Illumina | Trimmomatic, FastQC | 50min/file
 -- | -- | 1 | RNA-seq read alignment | Pending | Illumina | BWA | 30min
 -- | -- | 1 | Differential expression analysis | Pending | Illumina | Ht-seq, Deseq2 | 2-7h
