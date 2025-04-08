@@ -1,9 +1,37 @@
 # Pre-Quality Control for Illumina reads as a Preparation for Illumina/Nanopore Assembly (Extra Analyses)
 - I created a folder called **"Genome-Assembly-IlluminaNanopore"**. Inside that, I created another folder called **"Illumina-PreFastQC
 "**. All the results will be here. 
-- I created my script by **"nano Illumina-PreFastQC.sh"**. Here is a preview:
+- I created my script by 
+```python
+nano Illumina-PreFastQC.sh
+```
+- Here is a preview:
+```python
+#!/bin/bash
+#SBATCH -A uppmax2025-3-3
+#SBATCH -M snowy
+#SBATCH -p core
+#SBATCH -n 1
+#SBATCH -t 00:15:00
+#SBATCH -J pre-fastqc-illumina
+#SBATCH -o pre-fastqc-illumina.out
+#SBATCH -e pre-fastqc-illumina.err
+#SBATCH --mail-user=dogayalova@gmail.com
+#SBATCH --mail-type=ALL
 
-<img width="843" alt="Screenshot 2025-04-07 at 16 25 44" src="https://github.com/user-attachments/assets/05416e5e-ebd2-47c5-ab15-cf89e4a31840" />
+
+# Load FastQC module
+module load bioinfo-tools
+module load FastQC
+
+
+# Run FastQC on all Illumina reads 
+fastqc /proj/uppmax2025-3-3/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/*\
+       --outdir /home/doya3905/Genome-Analysis-1MB462-67615-VT2025/Genome-Assembly-IlluminaNanopore/Illumina-PreFastQC
+
+```
+
+
 
 - Here, I specified **"#SBATCH --mail-type=ALL"** as I haven't done this in the PacBio assembly with Canu .sh file. Now I have all mails about my job and submission. 
 
