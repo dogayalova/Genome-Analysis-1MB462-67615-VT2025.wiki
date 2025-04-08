@@ -39,4 +39,6 @@ CDS: 3093
 rRNA: 18
 tRNA: 70
 tmRNA: 1
+```
 
+- Also, the visualization created with Artemis of the annotation can be seen under the [Visualization](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Visualization) link. 
