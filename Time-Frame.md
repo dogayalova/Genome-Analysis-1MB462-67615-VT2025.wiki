@@ -6,7 +6,7 @@ Day | Completion Time | Core | Process | Status | Data Type | Software | Estimat
 7/4 | 1.5h | 1 | Genome assembly with PacBio | Completed | PacBio | Canu | 4.5h
 7/4 | 42sec | 1 | Quality Check of Illumina reads for Illumina/Nanopore Assembly | Completed | Illumina| FastQC | 10min
 -- | -- | 1 | PacBio Assembly Quality Control | Pending | PacBio | QUAST | 15min
--- | --| 1 | Trimming of Illumina reads for Illumina/Nanopore Assembly | Pending | Illumina| Trimmomatic | 10min
+-- | 2min22sec| 1 | Trimming of Illumina reads for Illumina/Nanopore Assembly | Completed | Illumina| Trimmomatic | 10min
 -- | -- | 1 | Quality Check of Illumina reads for after trimming | Pending | Illumina| FastQC | 10min
 -- | -- | 1 | Genome assembly with Illumina/Nanopore | Pending | Illumina/Nanopore | SPAdes | 2h
 -- | -- | 1 | Assembly evaluation and annotation | Pending | PacBio, Illumina/Nanopore | QUAST, Prokka | 15min
