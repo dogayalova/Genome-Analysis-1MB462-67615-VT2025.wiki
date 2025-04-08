@@ -10,6 +10,9 @@
 - I downloaded the .html files with the command **"scp username@remote.server:/path/to/file.html /your/local/folder/"**
 
 For E745-1.L500_SZAXPI015146-56_1_clean.fq.gz the result (in html format) is as follows:
+
+[View QUAST Report](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/E745-1.L500_SZAXPI015146-56_1_clean_fastqc.html)
+
 ![Screenshot 2025-04-07 at 21 54 46](https://github.com/user-attachments/assets/c08dbaa1-0fd3-4498-948d-8db6f82588f1)
 ![Screenshot 2025-04-07 at 21 54 57](https://github.com/user-attachments/assets/fc1773e9-4caa-4363-a632-43fdff5ab008)
 ![Screenshot 2025-04-07 at 21 55 32](https://github.com/user-attachments/assets/ea265c39-8249-4837-ad1e-a8b8a31b9a11)
@@ -53,6 +56,10 @@ For E745_R2_paired.fastq.gz:
 For E745_R2_unpaired.fastq.gz:  
 
 <img width="284" alt="Screenshot 2025-04-08 at 14 15 13" src="https://github.com/user-attachments/assets/30f98217-35d4-4613-89bf-adddf8cad2ef" />
+
+# Quality Control of PacBio Assembly with QUAST
+
+- The quality of the PacBio reads were in high quality. The report could be downloaded here: [report.pdf](https://github.com/user-attachments/files/19649210/report.pdf)
 
 
 
