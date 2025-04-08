@@ -11,6 +11,7 @@
 - [Quality Control](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Quality-Control)
 - [Trimming](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Trimming)
 - [Genome Assembly](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Genome-Assembly)  
+- [Pacbio Assembly Annotation](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Pacbio-Assembly-Annotation)  
 - [RNA seq Analysis](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-Analysis)  
 - [Tn seq Analysis](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Tn-seq-Analysis)  
 
