@@ -1,4 +1,9 @@
-# Project 1 Wiki  
+# Welcome to Project 1 Wiki!
+![Enterococcus_faecalis20023-300](https://github.com/user-attachments/assets/56bcfa3d-3ee4-459c-a7ea-26d9e430255d)
+
+*Enterococcus faecium* is a Gram-positive bacterium found in the intestines of humans and animals. It has been a focus of research due to its role in human infections, especially in hospital settings.
+
+
 [Home](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki)  
 
 ## Project Overview  
@@ -35,3 +40,4 @@
 - [Questions to get a 4](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Questions-to-get-a-4)  
 - [Questions to get a 5](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Questions-to-get-a-5)  
 
+*Page created by [Doga Yalova](https://github.com/dogayalova)*
