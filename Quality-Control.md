@@ -34,3 +34,26 @@ For E745-1.L500_SZAXPI015146-56_1_clean.fq.gz the result (in html format) is as 
 ![Screenshot 2025-04-07 at 22 03 12](https://github.com/user-attachments/assets/006faa59-f89c-4191-8fe7-c872411a98ed)
 ![Screenshot 2025-04-07 at 22 03 27](https://github.com/user-attachments/assets/2d5e2ec9-f895-4bf7-9abf-6732fc7ffa56)
 ![Screenshot 2025-04-07 at 22 03 39](https://github.com/user-attachments/assets/b708c149-977e-48d6-b0e8-b831c20b59b9)
+
+# Post-Quality Control for Illumina reads after trimming as a Preparation for Illumina/Nanopore Assembly (Extra Analyses)
+- After trimming, the quality of the reads decreased. An overview is as follows:
+
+For E745_R1_paired.fastq.gz:  
+
+<img width="278" alt="Screenshot 2025-04-08 at 14 13 50" src="https://github.com/user-attachments/assets/0583d6cf-8684-4650-ab0e-5bb12b10b0b8" />
+
+For E745_R1_unpaired.fastq.gz:  
+
+<img width="282" alt="Screenshot 2025-04-08 at 14 14 14" src="https://github.com/user-attachments/assets/004512e5-7823-4a3f-b622-d90b83df5957" />
+
+For E745_R2_paired.fastq.gz:  
+
+<img width="289" alt="Screenshot 2025-04-08 at 14 14 36" src="https://github.com/user-attachments/assets/6bf22c76-af44-4209-a4d9-f055af0da629" />
+
+For E745_R2_unpaired.fastq.gz:  
+
+<img width="284" alt="Screenshot 2025-04-08 at 14 15 13" src="https://github.com/user-attachments/assets/30f98217-35d4-4613-89bf-adddf8cad2ef" />
+
+
+
+
