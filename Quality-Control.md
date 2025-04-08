@@ -7,6 +7,8 @@
 
 - Here, I specified **"#SBATCH --mail-type=ALL"** as I haven't done this in the PacBio assembly with Canu .sh file. Now I have all mails about my job and submission. 
 
+- I downloaded the .html files with the command **"scp username@remote.server:/path/to/file.html /your/local/folder/"**
+
 For E745-1.L500_SZAXPI015146-56_1_clean.fq.gz the result (in html format) is as follows:
 ![Screenshot 2025-04-07 at 21 54 46](https://github.com/user-attachments/assets/c08dbaa1-0fd3-4498-948d-8db6f82588f1)
 ![Screenshot 2025-04-07 at 21 54 57](https://github.com/user-attachments/assets/fc1773e9-4caa-4363-a632-43fdff5ab008)
