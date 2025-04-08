@@ -67,7 +67,7 @@ For E745-1.L500_SZAXPI015146-56_1_clean.fq.gz the result (in html format) is as 
 ![Screenshot 2025-04-07 at 22 03 39](https://github.com/user-attachments/assets/b708c149-977e-48d6-b0e8-b831c20b59b9)
 
 # Post-Quality Control for Illumina reads after trimming as a Preparation for Illumina/Nanopore Assembly (Extra Analyses)
-- After trimming, the quality of the reads decreased. An overview is as follows:
+- After trimming, per base quality of the reads increased but the sequence length distributions gave error. An overview is as follows:
 
 For E745_R1_paired.fastq.gz:  
 
