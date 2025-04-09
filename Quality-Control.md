@@ -90,5 +90,9 @@ For E745_R2_unpaired.fastq.gz:
 - The quality of the PacBio reads were in high quality. The report could be downloaded here: [report.pdf](https://github.com/user-attachments/files/19649210/report.pdf)
 
 
+# Quality Control of Illumina/Nanopore Assembly with trimming (QUAST)
+- The quality of the assembly is not good. [report.pdf](https://github.com/user-attachments/files/19667599/report.pdf)
+
+
 
 
