@@ -15,7 +15,6 @@ Day | Completion Time | Core | Process | Status | Data Type | Software | Estimat
 9/4 | 1min11sec | 1 | Pacbio Assembly Synteny with Mauve | Completed | PacBio | Mauve | 15min
 9/4 | 2min15sec | 1 | Trimming of Illumina reads only adapters for Illumina/Nanopore Assembly | Completed | Illumina| Trimmomatic | 10min
 9/4 | 41sec | 1 | Quality Check of Illumina reads for after trimming only adapters | Completed | Illumina| FastQC | 10min
-
 -- | -- | 1 | Illumina/Nanopore assembly annotation | Pending | Illumina/Nanopore | Prokka | 15min
 -- | -- | 1 | RNA-seq preprocessing | Pending | Illumina | Trimmomatic, FastQC | 50min/file
 -- | -- | 1 | RNA-seq read alignment | Pending | Illumina | BWA | 30min
