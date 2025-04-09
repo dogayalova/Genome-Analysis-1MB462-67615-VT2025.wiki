@@ -22,5 +22,5 @@ Day | Completion Time | Core | Process | Status | Data Type | Software | Estimat
 -- | -- | -- | Plasmid & SNP analysis | Pending | Illumina/Nanopore | PlasmidFinder, Snippy | TBD
 -- | -- | -- | Antibiotic resistance analysis | Pending | Illumina/Nanopore | ResFinder, CARD | TBD
 23/5 | -- | -- | Visualization, interpretation, and final reporting | Pending | -- | R, Python, ggplot | TBD
-
+-- | -- | -- | Pipeline Making | Pending | -- | -- | TBD
 <p></p>
