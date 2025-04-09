@@ -36,6 +36,7 @@ mummerplot --png --layout -p $OUT_PREFIX ${OUT_PREFIX}.filtered.delta
 - The synteny dot plot can be accessed from the link [Visualization](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Visualization).
 
 # Synteny Comparison for PacBio Assembly, E.faecium vs. E.faecalis using Mauve
+- Based on the [website](https://darlinglab.org/mauve/user-guide/progressivemauve.html) for user guide : 
 - Preview of the script for running the analysis:
 
 ```python
