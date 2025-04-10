@@ -14,7 +14,6 @@ Day | Completion Time | Core | Process | Status | Data Type | Software | Estimat
 8/4 | 11sec | 1 | Pacbio Assembly Synteny with MUMmer Dotplot | Completed | MUMmer | Mauve | 15min
 9/4 | 1min11sec | 1 | Pacbio Assembly Synteny with Mauve | Completed | PacBio | Mauve | 15min
 10/4 | -- | 1 | Genome assembly with Illumina/Nanopore untrimmed reads | -- | Illumina/Nanopore | SPAdes | 2h
-
 -- | -- | 1 | Illumina/Nanopore assembly annotation | Pending | Illumina/Nanopore | Prokka | 15min
 -- | -- | 1 | RNA-seq preprocessing | Pending | Illumina | Trimmomatic, FastQC | 50min/file
 -- | -- | 1 | RNA-seq read alignment | Pending | Illumina | BWA | 30min
