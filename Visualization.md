@@ -13,4 +13,4 @@
 # Synteny Comparison with Mauve, E.faecium vs. E.faecalis
 <img width="1422" alt="Screenshot 2025-04-09 at 11 02 46" src="https://github.com/user-attachments/assets/efae487c-cb2f-4a1b-b113-a072f7edf0df" />
 
-#Act
+# Act
