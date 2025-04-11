@@ -3,14 +3,25 @@ To get a 5:
 Reads quality control
 1. How is the quality of your data?
 2. How important is read preprocessing for downstream analyses and why?
+
+It changes the quality of the assembly completely. In my Illumina/Nanopore assembly, I trimmed the reads too short that the reads were in worse quality after trimming, and the resulting assembly didn't produce a large contig for the big genome but produced many small contigs. 
+
 3. What can generate the “fails” in FastQC that you observe in your data? Can these cause any problems during subsequent analyses?
+
+For my Illumina trimmed reads, Sequence Length Distribution was the main erroneous feature. The reason for that was reads were trimmed unevenly that reads are a mixture of varying lengths.
 
 Reads preprocessing 
 
 4. How many reads have been discarded after trimming?
 5. How can this affect your future analyses and results?
 6. How is the quality of your data after trimming?
-7. What quality threshold did you choose for the leading/trailing/sliding window parameters, and why?  
+
+Paired ones were poor in Sequence Length Distribution quality and unpaired ones were poor in quality for every single feature. 
+
+7. What quality threshold did you choose for the leading/trailing/sliding window parameters, and why? 
+
+ I followed the standard protocol in the Trimmomatic manual. Parameters are: ILLUMINACLIP:TruSeq3-PE.fa:2:30:10 LEADING:3
+TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36.
 
 Genome and Metagenome Assembly
  
