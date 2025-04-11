@@ -73,11 +73,22 @@ Because eukaryotic genomes are more complex with introns, exons, regulatory regi
 
 21. How can you evaluate the quality of the obtained functional annotation?  
 
-We can check the results by comparing with the databases like UniProt or Pfam. We can see this comparison on Prokka. 
+We can check the results by comparing with the databases like UniProt or Pfam (Prokka uses these databases for annotation). Low hypothetical proteins indicate a good annotation. 
 
 _Homology search_
 
 22. What available variants of Blast+ are out there and what type of query/database do they use?  
+
+blastn – Compares nucleotide query to a nucleotide database. Used for aligning DNA sequences.
+
+blastp – Compares a protein query to a protein database. Used for identifying protein homologs.
+
+blastx – Translates a nucleotide query into all possible protein reading frames and compares it to a protein database. Used for finding protein-coding regions in unknown DNA.
+
+tblastn – Compares a protein query to a translated nucleotide database. Used for identifying genes in nucleotide sequences using known proteins.
+
+tblastx – Translates both the nucleotide query and nucleotide database into proteins in all six frames and compares them. It’s the slowest but very sensitive.
+
 
 23. How relevant is the output format that you choose?  
 
@@ -85,6 +96,8 @@ _Homology search_
 _Mapping_
 
 25. What are SAM files and what information can we find in them? How are BAM files different from SAM files and why do we always want to have BAM instead of SAM files?  
+
+SAM files contain information about reads mapped to reference genome. For each read, there is information about Name, Flag (info about pairing, mapping, strand etc.), Reference name and position, Mapping quality, CIGAR string (shows match/mismatch/gaps in alignment), Mate info (if paired-end), Sequence and quality score. Thus, it is a very large file. BAM stores the exact same information in binary system. So it is more convenient and practical to process BAM format compared to SAM. 
 
 26. What percentage of your reads map back to your contigs? Why do you think that is? 
 
