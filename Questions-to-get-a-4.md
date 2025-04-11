@@ -27,6 +27,8 @@ From PacBio Assembly report: Histogram of raw reads, [CORRECTION/READS], [CORREC
 
 7. How many contigs do you expect? How many do you obtain?
 
+I expect one large contig for the genome and a few more contigs for the plasmid(s), as found in the paper.
+
 8. What are “contigs”, “unitigs” and “scaffolds”?  
 
 Contigs are contigous sequences made up from overlapping reads. Unitigs are unique contigs that is made from perfectly overlapping reads. Scaffolds are larger sequences that is made from merging contigs, which might have gaps. 
@@ -47,12 +49,12 @@ _Assembly evaluation_.
 
 12. What are the measures that we can use to summarize the quality of an assembly? Name and explain at least three.  
 
-1-BUSCO (Benchmarking Universal Single-Copy Orthologs)
-2-
-3-
+1-BUSCO (Benchmarking Universal Single-Copy Orthologs). It checks for the single copy genes that are conserved in related species.
+2-Number of contigs. If you are expecting one long contig (ex:DNA) or many short contigs (ex:RNA), it provides the first impression if that condition is met.
+3-N50. It evaluates if the assembly is too fragmented or long enough. The N50 names comes from the technique that the ordered (short to long) fragments are add up until half of the genome size is reached. 
 
 13. How does your assembly compare with the reference assembly? What could have caused the differences?  
-
+According to the MUMmer dotplot result, some diagonal lines can be seen which indicated exact matches. The difference might be because of some errors in the G-C rich regions, repetitive sequences, Canu assembly algorithm limitations, and mostly because of the reference genome was sequenced by Oxford Nanopore MiniION and assembled with Unicycler, which are different techniques then we used (PacBio reads with Canu assembler). 
 
 14. Do you think your assembly is better/worse than the public one?
 
@@ -65,9 +67,13 @@ Structural annotation aims to define the structural elements like introns,exons,
 
 19. What types of features are detected by the software? Would you trust the prediction of some features over others and why?  
 
-20. Why is it more difficult to do the functional annotation in eukaryotic genomes?  
+20. Why is it more difficult to do the functional annotation in eukaryotic genomes?
+
+Because eukaryotic genomes are more complex with introns, exons, regulatory regions and low gene density in their genomes. Also, events like alternative splicing and post translational modifications make the prediction harder since they don't only depend on the genome. 
 
 21. How can you evaluate the quality of the obtained functional annotation?  
+
+We can check the results by comparing with the databases like UniProt or Pfam. We can see this comparison on Prokka. 
 
 _Homology search_
 
