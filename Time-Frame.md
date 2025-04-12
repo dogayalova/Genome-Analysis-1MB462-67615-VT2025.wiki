@@ -13,8 +13,7 @@ Day | Completion Time | Core | Process | Status | Data Type | Software | Estimat
 9/4 | 10sec | 1 | Illumina/Nanopore assembly evaluation with trimmed reads | Completed | Illumina/Nanopore | QUAST | 15min
 8/4 | 11sec | 1 | Pacbio Assembly Synteny with MUMmer Dotplot | Completed | MUMmer | Mauve | 15min
 9/4 | 1min11sec | 1 | Pacbio Assembly Synteny with Mauve | Completed | PacBio | Mauve | 15min
-10/4 | -- | 1 | Genome assembly with Illumina/Nanopore untrimmed reads | -- | Illumina/Nanopore | SPAdes | 2h
--- | -- | 1 | Illumina/Nanopore assembly annotation | Pending | Illumina/Nanopore | Prokka | 15min
+10/4 | 28min03sec | 1 | Genome assembly with Illumina/Nanopore untrimmed reads | Completed | Illumina/Nanopore | SPAdes | 2h
 -- | -- | 1 | RNA-seq preprocessing | Pending | Illumina | Trimmomatic, FastQC | 50min/file
 -- | -- | 1 | RNA-seq read alignment | Pending | Illumina | BWA | 30min
 -- | -- | 1 | Differential expression analysis | Pending | Illumina | Ht-seq, Deseq2 | 2-7h
