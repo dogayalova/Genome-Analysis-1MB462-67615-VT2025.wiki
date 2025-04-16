@@ -42,7 +42,7 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 
 ## 🧬 Annotation & Evaluation
 
-- [Pacbio assembly annotation](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Pacbio-assembly-annotation)
+- [Pacbio Assembly Annotation](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Pacbio-assembly-annotation)
 
 
 ## 🔬 Synteny & Dotplots
