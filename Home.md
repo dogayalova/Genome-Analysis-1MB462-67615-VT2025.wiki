@@ -14,6 +14,8 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 
 # Data & Methods  
 
+- [Dataset & Sources](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Dataset-Sources)  
+
 ## 🧬 Genome Assembly
 
 - [Genome assembly with PacBio](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Genome-assembly-with-PacBio)
@@ -53,13 +55,11 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 - [RNA-seq read alignment](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-read-alignment)
 - [Differential expression analysis](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Differential-expression-analysis)
 
+## 🧷 Tn-Seq Alignment & Expression
 
+- [Tn-seq Analysis](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Tn-seq-Analysis)  
 
-
-- [Dataset & Sources](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Dataset-Sources)  
-- [Synteny Comparison](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Synteny-Comparison)  
-- [RNA seq Analysis](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-Analysis)  
-- [Tn seq Analysis](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Tn-seq-Analysis)  
+## Visualization
 - [Visualization](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Visualization)  
 
 # Results & Discussion  
