@@ -7,12 +7,53 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 
 [Home](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki)  
 
-## Project Overview  
+# Project Overview  
 - [Paper Overview](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Paper-Overview)  
 - [Project Plan](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Project-Plan)  
 - [Goals & Hypotheses](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Goals-Hypotheses)  
 
-## Data & Methods  
+# Data & Methods  
+
+## 🧬 Genome Assembly
+
+- [Genome assembly with PacBio](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Genome-assembly-with-PacBio)
+- [Genome assembly with Illumina/Nanopore trimmed reads](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Genome-assembly-with-Illumina-Nanopore-trimmed-reads)
+- [Genome assembly with Illumina/Nanopore untrimmed reads](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Genome-assembly-with-Illumina-Nanopore-untrimmed-reads)
+
+## 🧪 Quality Control
+
+- [Quality Check of Illumina reads for Illumina/Nanopore Assembly](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Quality-Check-of-Illumina-reads-for-Illumina-Nanopore-Assembly)
+- [PacBio Assembly Quality Control](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/PacBio-Assembly-Quality-Control)
+- [Quality Check of Illumina reads for after trimming](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Quality-Check-of-Illumina-reads-for-after-trimming)
+- [RNA-seq-BH Pre Quality Check](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-BH-Pre-Quality-Check)
+- [RNA-seq-Serum Pre Quality Check](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-Serum-Pre-Quality-Check)
+- [RNA-seq-BH Post Quality Check](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-BH-Post-Quality-Check)
+- [RNA-seq-Serum Post Quality Check](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-Serum-Post-Quality-Check)
+
+## ✂️ Trimming
+
+- [Trimming of Illumina reads for Illumina/Nanopore Assembly](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Trimming-of-Illumina-reads-for-Illumina-Nanopore-Assembly)
+- [RNA-seq-BH Trimming](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-BH-Trimming)
+- [RNA-seq-Serum Trimming](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-Serum-Trimming)
+
+## 🧬 Annotation & Evaluation
+
+- [Pacbio assembly annotation](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Pacbio-assembly-annotation)
+
+
+## 🔬 Synteny & Dotplots
+
+- [Pacbio Assembly Synteny with MUMmer Dotplot](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Pacbio-Assembly-Synteny-with-MUMmer-Dotplot)
+- [Pacbio Assembly Synteny with Mauve](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Pacbio-Assembly-Synteny-with-Mauve)
+
+## 🧷 RNA-Seq Alignment & Expression
+
+- [RNA-seq read alignment](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-read-alignment)
+- [Differential expression analysis](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Differential-expression-analysis)
+
+
+
+
 - [Dataset & Sources](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Dataset-Sources)  
 - [Quality Control](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Quality-Control)
 - [Trimming](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Trimming)
@@ -23,25 +64,25 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 - [Tn seq Analysis](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Tn-seq-Analysis)  
 - [Visualization](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Visualization)  
 
-## Results & Discussion  
+# Results & Discussion  
 - [Findings](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Findings)  
 - [Discussion](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Discussion)  
 - [Speculation & Future Work](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Speculation-Future-Work)  
 
-## Work Log and Time Frame
+# Work Log and Time Frame
 - [Time Frame](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Time-Frame)   
 - [Daily Log](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Daily-Log)  
 
-## Technical Details  
+# Technical Details  
 - [Software & Tools Used](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Software-Tools)  
 - [Scripts & Pipelines](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Scripts-Pipelines)  
 - [Data Management Plan](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Data-Management-Plan)  
 - [Troubleshooting](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Troubleshooting)  
 
-## Questions to get a 4 and 5
+# Questions to get a 4 and 5
 - [Questions to get a 4](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Questions-to-get-a-4)  
 - [Questions to get a 5](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Questions-to-get-a-5)  
 
-## Pipelines for the Analyses
+# Pipelines for the Analyses
 
 *Page created by [Doga Yalova](https://github.com/dogayalova)*
