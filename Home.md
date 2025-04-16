@@ -22,10 +22,11 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 
 ## 🧪 Quality Control
 
+- [PacBio Assembly Quality Control](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/PacBio-Assembly-Quality-Control)
 - [Quality Check of Illumina reads for Illumina/Nanopore Assembly](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Quality-Check-of-Illumina-reads-for-Illumina-Nanopore-Assembly)
 - [Quality Check of Illumina reads for Illumina/Nanopore Assembly after trimming](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Quality-Check-of-Illumina-reads-for-Illumina/Nanopore-Assembly-after-trimming)
-- [PacBio Assembly Quality Control](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/PacBio-Assembly-Quality-Control)
-- [Illumina/Nanopore Assembly Quality Control](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Illumina/Nanopore-Assembly-Quality-Control)
+- [Illumina/Nanopore Trimmed Assembly Quality Control](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Illumina/Nanopore-Assembly-Quality-Control)
+
 - [RNA-seq-BH Pre Quality Check](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-BH-Pre-Quality-Check)
 - [RNA-seq-Serum Pre Quality Check](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-Serum-Pre-Quality-Check)
 - [RNA-seq-BH Post Quality Check](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-BH-Post-Quality-Check)
