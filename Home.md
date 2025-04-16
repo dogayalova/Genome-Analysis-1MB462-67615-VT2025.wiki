@@ -57,7 +57,6 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 
 
 - [Dataset & Sources](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Dataset-Sources)  
-- [Assembly Annotation](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Assembly-Annotation)  
 - [Synteny Comparison](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Synteny-Comparison)  
 - [RNA seq Analysis](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-Analysis)  
 - [Tn seq Analysis](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Tn-seq-Analysis)  
