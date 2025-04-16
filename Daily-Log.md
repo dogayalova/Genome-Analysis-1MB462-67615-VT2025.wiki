@@ -5,3 +5,4 @@
 * 10/4 - Concluded that Illumina reads are already fine, so ran Spades with the untrimmed reads. But the quality of the untrimmed assembly was also in bad quality. So I decided to map the RNA reads to the PacBio assembly. Also, I ran Act synteny comparison for PacBio assembly. And also I changed the MUMmerplot from E.faecalis vs E.faecium to E.faecium and its ref assembly on NCBI Database. That way I found diagonal lines on my plot and I could further evaluate the quality of my assembly. Thus, I completed the genome assembly part. I will continue with RNA reads in next sessions.
 * 11/4 - Worked on the Questions to get a 4 and 5.
 * 12/4 - Performed Pre FastQC check on the RNA reads, both BH and Serum. Didn't work, will continue.
+* 16/4 - Performed Pre FastQC for untrimmed folder for Serum reads and for all data (all are trimmed) for BH reads.
