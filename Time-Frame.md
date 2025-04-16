@@ -14,7 +14,12 @@ Day | Completion Time | Core | Process | Status | Data Type | Software | Estimat
 8/4 | 11sec | 1 | Pacbio Assembly Synteny with MUMmer Dotplot | Completed | MUMmer | Mauve | 15min
 9/4 | 1min11sec | 1 | Pacbio Assembly Synteny with Mauve | Completed | PacBio | Mauve | 15min
 10/4 | 28min03sec | 1 | Genome assembly with Illumina/Nanopore untrimmed reads | Completed | Illumina/Nanopore | SPAdes | 2h
--- | -- | 1 | RNA-seq preprocessing | Pending | Illumina | Trimmomatic, FastQC | 50min/file
+-- | -- | 1 | RNA-seq-BH Pre Quality Check | Pending | Illumina | FastQC | 50min/file
+-- | -- | 1 | RNA-seq-Serum Pre Quality Check | Pending | Illumina | FastQC | 50min/file
+-- | -- | 1 | RNA-seq-BH Trimming | Pending | Illumina | Trimmomatic | 50min/file
+-- | -- | 1 | RNA-seq-Serum Trimming | Pending | Illumina | Trimmomatic | 50min/file
+-- | -- | 1 | RNA-seq-BH Post Quality Check | Pending | Illumina | FastQC | 50min/file
+-- | -- | 1 | RNA-seq-Serum Post Quality Check | Pending | Illumina | FastQC | 50min/file
 -- | -- | 1 | RNA-seq read alignment | Pending | Illumina | BWA | 30min
 -- | -- | 1 | Differential expression analysis | Pending | Illumina | Ht-seq, Deseq2 | 2-7h
 -- | -- | 1 | Tn-seq preprocessing | Pending | Illumina | Trimmomatic, FastQC | 50min/file
