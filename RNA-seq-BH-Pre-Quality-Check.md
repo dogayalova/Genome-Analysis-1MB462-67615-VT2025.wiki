@@ -1,0 +1,1 @@
+- The pre check of BH paired-end reads ( ERR1797974, ERR1797973, ERR1797972, both 1 and 2) showed poor quality. The main problems of these BH reads are per tile sequence quality, per base sequence content, sequence length distribution, overrepresented sequences and mostly sequence duplication levels.  
