@@ -1,2 +1,5 @@
 # Quality Control of Illumina/Nanopore Assembly with trimming (QUAST)
 - The quality of the assembly is not good. [report.pdf](https://github.com/user-attachments/files/19667599/report.pdf)
+- The main reason is that untrimmed reads were already good in quality. Trimming the reads didn't improve the quality, in fact, it lowered. Trimming shortened the reads even more. Thus, as expected, assembly with trimmed reads are not in good condition. 
+- SPAdes is a good assembler for short reads like Illumina and Nanopore, and it uses de Bruijn assembler algorithm. Thus, the errored raised could be Bubble Popping. What could have been done is to scaffold these short reads with long reads (Pacbio). 
+- In a more general sense, the low quality could be due to rearrangement assembly error, collapsed tandem repeat or collapsed interspersed repeat. Moreover, errors in Illumina/Nanopore reads or presence of repeats in the sequence could further worsen the assembly event. However, we cannot speculate too much about the presence of repeats in the sequence since E.faecium is a bacterium and bacteria have a compact, non-repeating genome in nature. 
