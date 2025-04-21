@@ -1,3 +1,4 @@
 # Quality Control of PacBio Assembly with QUAST
 
 - The quality of the PacBio reads were in high quality. The report could be downloaded here: [report.pdf](https://github.com/user-attachments/files/19649210/report.pdf)
+- The reason that the quality was high is that Canu assembler is an evolved Celera assembler, which uses Hamiltonian path - an overlap graph assembler. Overlap graphs are known to be problematic for the short reads, which is not the case here with the PacBio reads. Canu is specialized for PacBio and ONT data, and it utilizes MinHash Alignment Process. Canu also weights k-mers based on repetitiveness. As a conclusion, this algorithm seems to work well with the experimental PacBio reads based on the quality. 
