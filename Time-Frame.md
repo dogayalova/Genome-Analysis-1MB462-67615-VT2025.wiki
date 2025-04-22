@@ -16,10 +16,10 @@ Day | Completion Time | Core | Process | Status | Data Type | Software | Estimat
 10/4 | 28min03sec | 1 | Genome assembly with Illumina/Nanopore untrimmed reads | Completed | Illumina/Nanopore | SPAdes | 2h
 16/4 | 15sec | 1 | RNA-seq-BH Pre Quality Check | Completed | Illumina | FastQC | 50min/file
 16/4 | 15sec | 1 | RNA-seq-Serum Pre Quality Check | Completed | Illumina | FastQC | 50min/file
--- | -- | 1 | RNA-seq-BH Trimming | Pending | Illumina | Trimmomatic | 50min/file
--- | -- | 1 | RNA-seq-Serum Trimming | Pending | Illumina | Trimmomatic | 50min/file
--- | -- | 1 | RNA-seq-BH Post Quality Check | Pending | Illumina | FastQC | 50min/file
--- | -- | 1 | RNA-seq-Serum Post Quality Check | Pending | Illumina | FastQC | 50min/file
+22/4 | 50min | 1 | RNA-seq-BH Trimming | Pending | Illumina | Trimmomatic | 50min/file
+22/4 | 50min | 1 | RNA-seq-Serum Trimming | Pending | Illumina | Trimmomatic | 50min/file
+22/4 | 12min | 1 | RNA-seq-BH Post Quality Check | Pending | Illumina | FastQC | 50min/file
+22/4 | 11min | 1 | RNA-seq-Serum Post Quality Check | Pending | Illumina | FastQC | 50min/file
 -- | -- | 1 | RNA-seq read alignment | Pending | Illumina | BWA | 30min
 -- | -- | 1 | Differential expression analysis | Pending | Illumina | Ht-seq, Deseq2 | 2-7h
 -- | -- | 1 | Tn-seq preprocessing | Pending | Illumina | Trimmomatic, FastQC | 50min/file
