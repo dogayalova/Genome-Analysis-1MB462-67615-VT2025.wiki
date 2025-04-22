@@ -6,3 +6,4 @@
 * 11/4 - Worked on the Questions to get a 4 and 5.
 * 12/4 - Performed Pre FastQC check on the RNA reads, both BH and Serum. Didn't work, will continue.
 * 16/4 - Performed Pre FastQC for untrimmed and trimmed folders for Serum reads and for all data (all are trimmed) for BH reads. Edited my wiki for better classification of information.
+* 22/4 - Performed trimming on both BH and Serum RNA reads. 
