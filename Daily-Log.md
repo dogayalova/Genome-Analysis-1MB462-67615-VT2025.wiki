@@ -7,4 +7,4 @@
 * 12/4 - Performed Pre FastQC check on the RNA reads, both BH and Serum. Didn't work, will continue.
 * 16/4 - Performed Pre FastQC for untrimmed and trimmed folders for Serum reads and for all data (all are trimmed) for BH reads. Edited my wiki for better classification of information.
 * 22/4 - Performed trimming on both BH and Serum RNA reads. Then, performed FastQC for the trimmed RNA reads. In addition, performed a BLAST on the command line to identify the plasmids produced with the Canu assembly. 
-* 25/4 - The BLAST on command line produced a complicated file so I instead BLASTed on the NCBI website. 
+* 25/4 - The BLAST on command line produced a complicated file so I instead BLASTed on the NCBI website. This worked and I reported my plasmid identification findings on the wiki page. 
