@@ -55,6 +55,11 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 - [RNA-seq read alignment](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-read-alignment)
 - [Differential expression analysis](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Differential-expression-analysis)
 
+## 🧷 Plasmid Identification
+
+- [Plasmid Identification](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Plasmid-Identification)
+
+
 ## 🧷 Tn-Seq Alignment & Expression
 
 - [Tn-seq Analysis](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Tn-seq-Analysis)  
