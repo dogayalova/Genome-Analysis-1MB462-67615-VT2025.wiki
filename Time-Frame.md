@@ -21,7 +21,7 @@ Day | Completion Time | Core | Process | Status | Data Type | Software | Estimat
 22/4 | 12min | 1 | RNA-seq-BH Post Quality Check | Completed | Illumina | FastQC | 50min/file
 22/4 | 11min | 1 | RNA-seq-Serum Post Quality Check | Completed | Illumina | FastQC | 50min/file
 25/4 | 15min | -- | Plasmid & SNP analysis | Completed | PacBio | NCBI BLAST | 15min
-28/4 | -- | 2 | RNA-seq read alignment | Pending | Serum and BH RNA Illumina | BWA | 30min
+28/4 | 47min | 2 | RNA-seq read alignment | Completed | Serum and BH RNA Illumina | BWA | 30min each
 -- | -- | 1 | Differential expression analysis | Pending | Illumina | Ht-seq, Deseq2 | 2-7h
 -- | -- | 1 | Tn-seq preprocessing | Pending | Illumina | Trimmomatic, FastQC | 50min/file
 -- | -- | 1 | Tn-seq read alignment | Pending | Illumina | Bowtie2, BWA | 30min
