@@ -21,7 +21,7 @@ Paired ones were poor in Sequence Length Distribution quality and unpaired ones 
 7. What quality threshold did you choose for the leading/trailing/sliding window parameters, and why? 
 
  I followed the standard protocol in the Trimmomatic manual. Parameters are: ILLUMINACLIP:TruSeq3-PE.fa:2:30:10 LEADING:3
-TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36.
+TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36. This resulted in a dramatic trim, so the original reads were better in quality and the assembly was created with those. However, Illumina assembly quality was not as good as the PacBio assembly, so the downstream analysis were performed on the latter one. 
 
 Genome and Metagenome Assembly
  
