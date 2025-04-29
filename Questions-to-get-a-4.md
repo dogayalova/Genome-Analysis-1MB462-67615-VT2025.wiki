@@ -27,7 +27,8 @@ From PacBio Assembly report: Histogram of raw reads, [CORRECTION/READS], [CORREC
 
 7. How many contigs do you expect? How many do you obtain?
 
-I expect one large contig for the genome and a few more contigs for the plasmid(s), as found in the paper.
+In the paper, they found 15 contigs including one contig covering the entire 2.77 Mbp chromosome. They obtained this result by using PacBio reads with Calera assembler, polished with Illumina reads using BWA with default parameters for indexing and BWA MEM algorithm with-M option. I obtained 10 contigs including the large contig covering the entire chromosome. I used Canu with PacBio reads, but haven't performed the polishing step. Also, in the script, I didn't specify the tag for circularized genome. 
+
 
 8. What are “contigs”, “unitigs” and “scaffolds”?  
 
