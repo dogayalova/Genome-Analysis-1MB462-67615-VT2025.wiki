@@ -9,3 +9,4 @@
 * 22/4 - Performed trimming on both BH and Serum RNA reads. Then, performed FastQC for the trimmed RNA reads. In addition, performed a BLAST on the command line to identify the plasmids produced with the Canu assembly. 
 * 25/4 - The BLAST on command line produced a complicated file so I instead BLASTed on the NCBI website. This worked and I reported my plasmid identification findings on the wiki page. 
 * 28/4 - Performed RNA read mapping for both BH and Serum samples using double trimmed paired end reads. 
+* 2/5 - Prepared .sh files for differential expression analysis with HTseq, counting reads mapped to genes using HTseq-count. Different .sh files were prepared for BH and Serum samples. I also encountered disc space problems for Serum-Mapping and tried to solve that problem. After I obtain all my .bam files, I will run HTSeq analysis. 
