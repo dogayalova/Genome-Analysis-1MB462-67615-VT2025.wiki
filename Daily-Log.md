@@ -12,3 +12,4 @@
 * 2/5 - Prepared .sh files for differential expression analysis with HTseq, counting reads mapped to genes using HTseq-count. Different .sh files were prepared for BH and Serum samples. I also encountered disc space problems for Serum-Mapping and tried to solve that problem. After I obtain all my .bam files, I will run HTSeq analysis. 
 * 4/5 - Worked on HTSeq and DESeq2 .sh files. 
 * 5/5 - Corrected the scripts for HTSeq. Changed the conversion method of gff to gtf, to agat. Finally, I will work on DESeq2 tomorrow.
+* 6/5 - HTSeq doesn't give good results. So I tried using strand-reverse parameter in the analysis. 
