@@ -2,12 +2,12 @@ Before going into detail, an overview of the project plan in terms of input/proc
 
 Genome Assembly & Annotation
 * 	Input: Raw sequencing reads (PacBio for basic analyses / Illumina and Nanopore for extra analyses)
-* 	Process: Quality control (FastQC), trimming (Trimmomatic), assembly (Flye or Canu for PacBio, SPAdes for Illumina and Nanopore), annotation (Prokka), assembly evaluation (Quast, MUMmerplot or BCFtools)
+* 	Process: Quality control (FastQC), trimming (Trimmomatic), assembly (Canu for PacBio, SPAdes for Illumina and Nanopore), annotation (Prokka), assembly evaluation (Quast, MUMmerplot or BCFtools)
 * 	Output: Assembled and annotated genome 
 
 RNA-seq Analysis
 * 	Input: Raw RNA-seq reads
-* 	Process: Quality control (FastQC), trimming (Trimmomatic), alignment (BWA), differential expression analysis (HTSeq)
+* 	Process: Quality control (FastQC), trimming (Trimmomatic), alignment (BWA), differential expression analysis (HTSeq, DESeq2)
 * 	Output: List of differentially expressed genes between serum and rich medium 
 
 Tn-seq Analysis
@@ -25,7 +25,7 @@ Tn-seq Analysis
 ## Genome Assembly & Evaluation  
 
 * Download the same raw sequencing data (Pacbio reads).
-* Assemble genome using PacBio reads (Canu, Flye).
+* Assemble genome using PacBio reads (Canu).
 * Evaluate assembly quality with Quast, MUMmerplot or BCFtools. Report sequence coverage, base-calling and assembly errors. Compare the results with the paper. 
 * Perform structural and functional annotation (Prokka version 1.10).
 * Compare synteny with a closely related genome (This can be done with MUMmer4 by generating a dot plot. For further visualization, SyMAP can be used for chromosome level synteny plots. Alternative for visualization is ACT (Artemis Comparison Tool)).
@@ -38,7 +38,7 @@ Tn-seq Analysis
 
 ## RNA-Seq Analysis 
 
-* Align RNA-seq reads against assembled genome with BWA (Rockhopper was used in the paper).
+* Align RNA-seq reads against assembled genome with BWA-MEM (Rockhopper was used in the paper).
 * Perform differential expression analysis with HTseq (Rockhopper was used in the paper). Htseq requires the input BAM file to be sorted by coordinates. Sort BAM files with SAMtools. Count reads mapped to genes using HTseq-count. Htseq only counts the reads, additional analysis is needed for differentially expressed genes. Run the R script you created including the module DESeq2 and analyze the differentially expressed genes. 
 * Compare gene expression between rich medium vs. heat-inactivated serum. Compare results with the paper. 
 
