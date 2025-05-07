@@ -13,3 +13,4 @@
 * 4/5 - Worked on HTSeq and DESeq2 .sh files. 
 * 5/5 - Corrected the scripts for HTSeq. Changed the conversion method of gff to gtf, to agat. Finally, I will work on DESeq2 tomorrow.
 * 6/5 - HTSeq doesn't give good results. So I tried using strand-reverse parameter in the analysis. 
+* 7/5 - Finally understood what the problem with HTSeq analysis is. There is a FASTA file appended in the .gff output from prokka. So I removed that and used appropriate tags for gff, so I didn't need to convert .gff to .gtf. Hope the results turn out well.
