@@ -11,9 +11,6 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 - [Paper Overview, Dataset and Goals](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Paper-Overview)  
 - [Project Plan](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Project-Plan)  
 
-# Data & Methods  
-
-- [Dataset & Sources](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Dataset-Sources)  
 
 ## 🧬 Genome Assembly
 
