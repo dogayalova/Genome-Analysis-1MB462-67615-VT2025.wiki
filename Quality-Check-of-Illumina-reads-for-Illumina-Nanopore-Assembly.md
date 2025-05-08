@@ -1,12 +1,6 @@
-- The code for this analysis can be found under the folder "code" on UPPMAX, and also in the Code section of the GitHub page. The path for the results is  
-```python
-/home/doya3905/Genome-Analysis-1MB462-67615-VT2025/results/Genome-Assembly-IlluminaNanopore/Illumina-PreFastQC
-```
-- I created my script by 
-```python
-nano Illumina-PreFastQC.sh
-```
-- Here is a preview:
+### Quality Control of Illumina Reads Before Trimming
+Before proceeding with hybrid assembly, I performed a quality check on the raw Illumina reads using FastQC. Below is the SLURM script used to run FastQC on all available Illumina reads:
+
 ```python
 #!/bin/bash
 #SBATCH -A uppmax2025-3-3
@@ -31,16 +25,10 @@ fastqc /proj/uppmax2025-3-3/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/
        --outdir /home/doya3905/Genome-Analysis-1MB462-67615-VT2025/Genome-Assembly-IlluminaNanopore/Illumina-PreFastQC
 
 ```
+### Results
+For E745-1.L500_SZAXPI015146-56_1_clean.fq.gz, the FastQC report (HTML format) is available [here](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/E745-1.L500_SZAXPI015146-56_1_clean_fastqc.html).
+Below are selected screenshots from the report:
 
-
-
-- Here, I specified **"#SBATCH --mail-type=ALL"** as I haven't done this in the PacBio assembly with Canu .sh file. Now I have all mails about my job and submission. 
-
-- I downloaded the .html files with the command **"scp username@remote.server:/path/to/file.html /your/local/folder/"**
-
-For E745-1.L500_SZAXPI015146-56_1_clean.fq.gz the result (in html format) is as follows:
-
-[View QUAST Report](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/E745-1.L500_SZAXPI015146-56_1_clean_fastqc.html)
 
 ![Screenshot 2025-04-07 at 21 54 46](https://github.com/user-attachments/assets/c08dbaa1-0fd3-4498-948d-8db6f82588f1)
 ![Screenshot 2025-04-07 at 21 54 57](https://github.com/user-attachments/assets/fc1773e9-4caa-4363-a632-43fdff5ab008)
@@ -54,7 +42,8 @@ For E745-1.L500_SZAXPI015146-56_1_clean.fq.gz the result (in html format) is as 
 ![Screenshot 2025-04-07 at 21 57 16](https://github.com/user-attachments/assets/68b8554c-6a0e-40a0-8fe1-3f092435a023)
 ![Screenshot 2025-04-07 at 21 57 28](https://github.com/user-attachments/assets/89312a3b-28bf-4e71-8ab5-cd53c9d8384c)
 
-- For E745-1.L500_SZAXPI015146-56_2_clean.fq.gz the result (in html format) is as follows:
+For E745-1.L500_SZAXPI015146-56_2_clean.fq.gz, the corresponding screenshots are below:
+
 ![Screenshot 2025-04-07 at 22 00 46](https://github.com/user-attachments/assets/c83ac0e8-a5d5-4312-a706-67a871f1ec51)
 ![Screenshot 2025-04-07 at 22 00 58](https://github.com/user-attachments/assets/d2903c41-309f-48fb-af1a-59871c316878)
 ![Screenshot 2025-04-07 at 22 01 11](https://github.com/user-attachments/assets/0916431d-f379-4e83-afae-a14943a9516f)
@@ -66,3 +55,12 @@ For E745-1.L500_SZAXPI015146-56_1_clean.fq.gz the result (in html format) is as 
 ![Screenshot 2025-04-07 at 22 03 12](https://github.com/user-attachments/assets/006faa59-f89c-4191-8fe7-c872411a98ed)
 ![Screenshot 2025-04-07 at 22 03 27](https://github.com/user-attachments/assets/2d5e2ec9-f895-4bf7-9abf-6732fc7ffa56)
 ![Screenshot 2025-04-07 at 22 03 39](https://github.com/user-attachments/assets/b708c149-977e-48d6-b0e8-b831c20b59b9)
+
+### Interpretation
+The raw Illumina reads display generally good quality, with most base positions falling within acceptable Phred score ranges—especially in the early portions of the reads. However, there is a noticeable drop in quality toward the ends, particularly in the file E745-1.L500_SZAXPI015146-56_2_clean.fq.gz. This decline is a well-known characteristic of Illumina sequencing and, if left uncorrected, can increase the likelihood of sequencing errors that negatively impact downstream processes such as genome assembly and variant calling.
+
+Trimming these low-quality ends is a common strategy to improve data reliability, but it comes with a trade-off: excessive trimming can shorten the reads too much, potentially leading to the loss of valuable information—especially in regions with already limited coverage.
+
+In the context of hybrid assemblies, where high-accuracy short reads are used to correct long-read errors, maintaining a balance between quality and read length is crucial. Over-trimming could reduce the effectiveness of the polishing step, while under-trimming could propagate sequencing errors into the final assembly.
+
+To account for this, I decided to perform assemblies using both trimmed and untrimmed Illumina reads, in combination with Nanopore data. This comparative approach allows for a better evaluation of how trimming impacts the overall assembly quality and ensures that the most reliable assembly outcome is achieved.
