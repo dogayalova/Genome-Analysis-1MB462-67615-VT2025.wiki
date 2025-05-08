@@ -8,7 +8,7 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 [Home](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki)  
 
 # Project Overview  
-- [Paper Overview](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Paper-Overview)  
+- [Paper Overview, Dataset and Goals](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Paper-Overview)  
 - [Project Plan](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Project-Plan)  
 - [Goals & Hypotheses](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Goals-Hypotheses)  
 
