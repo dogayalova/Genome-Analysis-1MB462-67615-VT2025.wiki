@@ -18,7 +18,9 @@ Here are the sample types and data types along with the paper specific questions
 | *E. faecium* E745 under antibiotic stress | **SNP analysis & antibiotic resistance genes** | Genome analyzed for mutations related to antibiotic resistance. |
 | Closely related *E. faecium* strain | **Synteny comparison**                           | Comparative genomics with another *E. faecium* strain to study structural differences. |
 
+- Dataset for this paper is accessible on the [link](https://www.ncbi.nlm.nih.gov/Traces/study/?acc=ERP021008&o=acc_s%3Aa). Also, it can be accessed from http://www.ncbi.nlm.nih.gov/sra with the code [PRJEB19025](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB19025).
 
+- Metadata for the paper is retrieved from the source mentioned above : [SraRunTable.csv](https://github.com/user-attachments/files/19780886/SraRunTable.csv)
 
 ## Paper specific questions, Paper 1
 •	Why was Enterococcus faecium selected for this study, what aspect of it did the authors focus on?  
