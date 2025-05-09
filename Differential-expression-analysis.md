@@ -159,18 +159,20 @@ dev.off()
 I obtained a csv file from the analysis and analyzed it on RStudio. By categorizing the genes as overexpressed and underexpressed with log2FoldChange > 1 and log2FoldChange < -1, I could finally obtained what genes were down and upregulated in comparison of BH and Serum.
 
 * UPREGULATED GENES
-Listing in order from the highest log2FoldChange:
-EJCDLKNP_00593	CDS	255	purS	6.3.5.3	COG1828	Phosphoribosylformylglycinamidine synthase subunit PurS
-EJCDLKNP_00592	CDS	672	purQ	6.3.5.3	COG0047	Phosphoribosylformylglycinamidine synthase subunit PurQ
-EJCDLKNP_00594	CDS	729	purC	6.3.2.6	COG0152	Phosphoribosylaminoimidazole-succinocarboxamide synthase
-EJCDLKNP_00591	CDS	2223	purL	6.3.5.3	COG0046	Phosphoribosylformylglycinamidine synthase subunit PurL
-EJCDLKNP_00590	CDS	1440	purF	2.4.2.14		Amidophosphoribosyltransferase
-EJCDLKNP_00589	CDS	1053	purM	6.3.3.1	COG0150	Phosphoribosylformylglycinamidine cyclo-ligase
-EJCDLKNP_00587	CDS	1536	purH			Bifunctional purine biosynthesis protein PurH
-EJCDLKNP_00586	CDS	1275	purD	6.3.4.13	COG0151	Phosphoribosylamine--glycine ligase
-EJCDLKNP_00588	CDS	579	purN	2.1.2.2		Phosphoribosylglycinamide formyltransferase
-EJCDLKNP_00314	CDS	858	gspA_1		COG1442	General stress protein A
 
+
+| Locus Tag       | Type | Length | Gene   | EC Number  | COG      | Product Description                                                  |
+|-----------------|------|--------|--------|------------|----------|------------------------------------------------------------------------|
+| EJCDLKNP_00593  | CDS  | 255    | purS   | 6.3.5.3    | COG1828  | Phosphoribosylformylglycinamidine synthase subunit PurS             |
+| EJCDLKNP_00592  | CDS  | 672    | purQ   | 6.3.5.3    | COG0047  | Phosphoribosylformylglycinamidine synthase subunit PurQ             |
+| EJCDLKNP_00594  | CDS  | 729    | purC   | 6.3.2.6    | COG0152  | Phosphoribosylaminoimidazole-succinocarboxamide synthase            |
+| EJCDLKNP_00591  | CDS  | 2223   | purL   | 6.3.5.3    | COG0046  | Phosphoribosylformylglycinamidine synthase subunit PurL             |
+| EJCDLKNP_00590  | CDS  | 1440   | purF   | 2.4.2.14   |          | Amidophosphoribosyltransferase                                      |
+| EJCDLKNP_00589  | CDS  | 1053   | purM   | 6.3.3.1    | COG0150  | Phosphoribosylformylglycinamidine cyclo-ligase                      |
+| EJCDLKNP_00587  | CDS  | 1536   | purH   |            |          | Bifunctional purine biosynthesis protein PurH                       |
+| EJCDLKNP_00586  | CDS  | 1275   | purD   | 6.3.4.13   | COG0151  | Phosphoribosylamine--glycine ligase                                 |
+| EJCDLKNP_00588  | CDS  | 579    | purN   | 2.1.2.2    |          | Phosphoribosylglycinamide formyltransferase                         |
+| EJCDLKNP_00314  | CDS  | 858    | gspA_1 |            | COG1442  | General stress protein A                                            |
 
 * DOWNREGULATED GENES
 
