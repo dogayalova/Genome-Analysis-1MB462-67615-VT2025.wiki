@@ -156,7 +156,7 @@ EnhancedVolcano(res,
 dev.off()
 ```
 ### RESULTS 
-I obtained a csv file from the analysis and analyzed it on RStudio. By categorizing the genes as overexpressed and underexpressed with log2FoldChange > 1 and log2FoldChange < -1, I could finally obtained what genes were down and upregulated in comparison of BH and Serum.
+I obtained a csv file from the analysis and analyzed it on RStudio. By categorizing the genes as overexpressed and underexpressed with log2FoldChange > 1 and log2FoldChange < -1, I could finally obtained what genes were down and upregulated in comparison of BH and Serum. I listed the log2FoldChange values from highest to lowest for upregulation and lowest to highest for downregulation, and then found the real gene names by comparing the codename from the "pacbio_Assembly.tsv" file. 
 
 * UPREGULATED GENES
 
@@ -177,6 +177,19 @@ I obtained a csv file from the analysis and analyzed it on RStudio. By categoriz
 * DOWNREGULATED GENES
 
 
+| Locus Tag       | Type | Length | Gene    | EC Number   | COG      | Product Description                                                   |
+|-----------------|------|--------|---------|-------------|----------|------------------------------------------------------------------------|
+| EJCDLKNP_01859  | CDS  | 1467   | lacS    |             | COG2190  | Lactose permease                                                     
+| EJCDLKNP_00196  | CDS  | 915    | lacC_1  | 2.7.1.144   | COG1105  | Tagatose-6-phosphate kinase                                          
+| EJCDLKNP_00844  | CDS  | 225    | acpA    |             | COG0236  | Acyl carrier protein                                                 
+| EJCDLKNP_00843  | CDS  | 918    | fabD    | 2.3.1.39    | COG0331  | Malonyl CoA-acyl carrier protein transacylase                        
+| EJCDLKNP_00197  | CDS  | 1932   | fruA_1  |             | COG1299  | PTS system fructose-specific EIIABC component                        
+| EJCDLKNP_00842  | CDS  | 738    | fabG_2  | 1.1.1.100   |          | 3-oxoacyl-[acyl-carrier-protein] reductase FabG                      
+| EJCDLKNP_00195  | CDS  | 753    | glcR    |             | COG1349  | HTH-type transcriptional repressor GlcR                              
+| EJCDLKNP_00839  | CDS  | 420    | fabZ_2  | 4.2.1.59    | COG0764  | 3-hydroxyacyl-[acyl-carrier-protein] dehydratase FabZ               
+| EJCDLKNP_00841  | CDS  | 1236   | fabF    | 2.3.1.179   | COG0304  | 3-oxoacyl-[acyl-carrier-protein] synthase 2                         
+| EJCDLKNP_00840  | CDS  | 477    | accB    |             |          | Biotin carboxyl carrier protein of acetyl-CoA carboxylase            
+
 
 In addition, I visualized the results with a volcano plot and a MA plot.
 
@@ -187,4 +200,5 @@ In addition, I visualized the results with a volcano plot and a MA plot.
 
 
 ### INTERPRETATION
+
 
