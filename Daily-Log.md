@@ -14,3 +14,5 @@
 * 5/5 - Corrected the scripts for HTSeq. Changed the conversion method of gff to gtf, to agat. Finally, I will work on DESeq2 tomorrow.
 * 6/5 - HTSeq doesn't give good results. So I tried using strand-reverse parameter in the analysis. 
 * 7/5 - Finally understood what the problem with HTSeq analysis is. There is a FASTA file appended in the .gff output from prokka. So I removed that and used appropriate tags for gff, so I didn't need to convert .gff to .gtf. Hope the results turn out well.
+* 8/5 - HTSeq results turned out well, and meanwhile I worked on the interpretation of my results on the wiki.
+* 9/5 - Performed the final DTSeq analysis and obtained csv file along with a volcano plot and MA plot. Now, I will make sure to interpret all the results and compare to the paper. In todays lab, I'm working on these. 
