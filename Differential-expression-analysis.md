@@ -1,39 +1,8 @@
-- In the paper, RNA-seq libraries were prepared using the ScriptSeq Complete Kit (Bacteria). This kit employs a strand-specific protocol that retains the directionality of the original RNA transcripts. Thus, to accurately count reads with HTSeq while considering strand specificity, I tried setting the --stranded parameter to reverse. Also used flags in the htseq-count command to specify other parameters. Moreover, I converted pacbio_assembly.gff to .gtf format with AGAT. Also, I had problems with disc space, so I had to direct the out and err files to the OUTDIR. This approach resulted in low quality (low no-feature count) and I had to fix this code. 
+### HTSeq ANALYSIS
 
-```python
-(base) [doya3905@rackham1 code]$ cat HTSeq-Serum.sh 
-#!/bin/bash
-#SBATCH -A uppmax2025-3-3
-#SBATCH -M snowy
-#SBATCH -p core
-#SBATCH -n 2
-#SBATCH -t 05:00:00
-#SBATCH -J htseq_count_serum
-#SBATCH -o htseq_count_serum.out
-#SBATCH -e htseq_count_serum.err
-#SBATCH --mail-user=dogayalova@gmail.com
-#SBATCH --mail-type=ALL
+In the paper, RNA-seq libraries were prepared using the ScriptSeq Complete Kit (Bacteria). This kit employs a strand-specific protocol that retains the directionality of the original RNA transcripts. Thus, to accurately count reads with HTSeq while considering strand specificity, I tried setting the --stranded parameter to reverse. Also used flags in the htseq-count command to specify other parameters. Moreover, I converted pacbio_assembly.gff to .gtf format with AGAT. Also, I had problems with disc space, so I had to direct the out and err files to the OUTDIR. This approach resulted in low quality (low no-feature count) and I had to fix this code. 
 
-
-# Load modules
-module load bioinfo-tools
-module load htseq
-
-# Define paths
-OUTDIR=/proj/uppmax2025-3-3/nobackup/work/doga
-GTF=/home/doya3905/Genome-Analysis-1MB462-67615-VT2025/results/Genome-Assembly-PacBio/Prokka-Annotation/prokka/output.gtf
-BAMDIR=/proj/uppmax2025-3-3/nobackup/work/doga
-
-
-# Serum samples
-htseq-count -f bam -r pos -s reverse -i ID $BAMDIR/ERR1797969_mapped.sorted.bam $GTF > $OUTDIR/ERR1797969_counts.txt 2>&1
-
-htseq-count -f bam -r pos -s reverse -i ID $BAMDIR/ERR1797970_mapped.sorted.bam $GTF > $OUTDIR/ERR1797970_counts.txt 2>&1
-
-htseq-count -f bam -r pos -s reverse -i ID $BAMDIR/ERR1797971_mapped.sorted.bam $GTF > $OUTDIR/ERR1797971_counts.txt 2>&1
-```
-
-- Next, I fixed the code and got it to work properly. I used the original .gff file from the prokka annotation and set the strand to yes. You can find the code and the resulting result below:
+Next, I fixed the code and got it to work properly. I used the original .gff file from the prokka annotation and set the strand to yes. You can find the code and the resulting result below:
 
 
 ```python
@@ -120,6 +89,100 @@ __too_low_aQual	139659
 __not_aligned	172093
 __alignment_not_unique	0
 ```
+
+### DESeq2 ANALYSIS
+Next, I did DESeq2 to the HTSeq count results. I used an R script for this, its as follows: 
+```python
+# Load DESeq2
+library("DESeq2")
+
+# Set working directory to where the count files are
+setwd("/proj/uppmax2025-3-3/nobackup/work/doga")
+
+# List of your HTSeq count files
+count_files <- c(
+  "ERR1797969_counts_yes.txt",
+  "ERR1797970_counts_yes.txt",
+  "ERR1797971_counts_yes.txt",
+  "ERR1797972_counts_yes.txt",
+  "ERR1797973_counts_yes.txt",
+  "ERR1797974_counts_yes.txt"
+)
+
+# Sample condition metadata
+sample_info <- data.frame(
+  sampleName = count_files,
+  fileName = count_files,
+  condition = c("Serum", "Serum", "Serum", "BH", "BH", "BH")
+)
+
+# Create DESeq2 dataset from HTSeq output
+dds <- DESeqDataSetFromHTSeqCount(
+  sampleTable = sample_info,
+  design = ~ condition
+)
+
+# Filter out low count genes
+dds <- dds[rowSums(counts(dds)) > 1, ]
+
+# Run DESeq2
+dds <- DESeq(dds)
+
+# Results
+res <- results(dds)
+res <- lfcShrink(dds, coef=2, res=res) # For accurate log2 fold change
+
+# Order by adjusted p-value
+res_ordered <- res[order(res$padj), ]
+
+# Save results
+write.csv(as.data.frame(res_ordered), file = "deseq2_results.csv")
+
+# Optional: Plot MA plot
+pdf("MA_plot.pdf")
+plotMA(res, main="DESeq2 MA-Plot", ylim=c(-5,5))
+dev.off()
+
+# Optional: Volcano plot
+library(EnhancedVolcano)
+pdf("volcano_plot.pdf")
+EnhancedVolcano(res,
+    lab = rownames(res),
+    x = 'log2FoldChange',
+    y = 'pvalue',
+    pCutoff = 0.05,
+    FCcutoff = 1.5,
+    title = 'Differential Expression: BH vs Serum')
+dev.off()
+```
+### RESULTS 
+I obtained a csv file from the analysis and analyzed it on RStudio. By categorizing the genes as overexpressed and underexpressed with log2FoldChange > 1 and log2FoldChange < -1, I could finally obtained what genes were down and upregulated in comparison of BH and Serum.
+
+* UPREGULATED GENES
+Listing in order from the highest log2FoldChange:
+EJCDLKNP_00593	CDS	255	purS	6.3.5.3	COG1828	Phosphoribosylformylglycinamidine synthase subunit PurS
+EJCDLKNP_00592	CDS	672	purQ	6.3.5.3	COG0047	Phosphoribosylformylglycinamidine synthase subunit PurQ
+EJCDLKNP_00594	CDS	729	purC	6.3.2.6	COG0152	Phosphoribosylaminoimidazole-succinocarboxamide synthase
+EJCDLKNP_00591	CDS	2223	purL	6.3.5.3	COG0046	Phosphoribosylformylglycinamidine synthase subunit PurL
+EJCDLKNP_00590	CDS	1440	purF	2.4.2.14		Amidophosphoribosyltransferase
+EJCDLKNP_00589	CDS	1053	purM	6.3.3.1	COG0150	Phosphoribosylformylglycinamidine cyclo-ligase
+EJCDLKNP_00587	CDS	1536	purH			Bifunctional purine biosynthesis protein PurH
+EJCDLKNP_00586	CDS	1275	purD	6.3.4.13	COG0151	Phosphoribosylamine--glycine ligase
+EJCDLKNP_00588	CDS	579	purN	2.1.2.2		Phosphoribosylglycinamide formyltransferase
+EJCDLKNP_00314	CDS	858	gspA_1		COG1442	General stress protein A
+
+
+* DOWNREGULATED GENES
+
+
+
+In addition, I visualized the results with a volcano plot and a MA plot.
+
+<img width="617" alt="Screenshot 2025-05-09 at 10 28 36" src="https://github.com/user-attachments/assets/3e35507f-a54f-4cee-a68a-47bc11d461dd" />
+
+
+<img width="688" alt="Screenshot 2025-05-09 at 10 28 48" src="https://github.com/user-attachments/assets/91713b90-3b05-4fa8-ba63-b7addbe25f5c" />
+
 
 ### INTERPRETATION
 
