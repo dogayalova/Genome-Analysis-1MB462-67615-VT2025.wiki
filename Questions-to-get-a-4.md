@@ -131,7 +131,10 @@ _Read counting_
 
 30. What is the distribution of the counts per gene (plot a histogram of read counts per gene)? Are most genes expressed? How many counts would indicate that a gene is expressed?  
 
+![image](https://github.com/user-attachments/assets/c7be434c-c9c4-4ded-8d53-5750bf4ceb39)
+The distribution of read counts per gene is highly skewed, with most genes showing low to moderate expression and a few genes, such as tuf2, exhibiting extremely high expression levels. Based on this, we can consider genes with ≥10 reads as being expressed at a minimal level. Most genes in the dataset are expressed to some degree, indicating overall transcriptome coverage is good. In addition, the number of reads with no feature detection were relatively low (around 4198810). 
 
+The use of tufA as a housekeeping control in the paper provides a biological benchmark for strong expression. tuf2, a housekeeping gene, showed the highest read count among all genes, which is expected due to its essential role in translation and consistent expression across all conditions. This also confirms the biological validity of the RNA-seq data.
 
 _Expression analyses_ 
 
