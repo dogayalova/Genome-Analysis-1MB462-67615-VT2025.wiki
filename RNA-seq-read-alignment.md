@@ -40,3 +40,7 @@ ERR1797974_mapped.sorted.bam : 24482454 + 0 primary mapped (98.61% : N/A)
 - I used the original reads found on /proj/uppmax2025-3-3/Genome_Analysis/1_Zhang_2017/transcriptomics_data since post-trimming quality showed no significant change. It indicated that reads are relatively good in quality.
 - Also this might be an indicator that the RNA-seq samples and the reference genome belong to the same strain.
 - Low contamination or off-target expression.
+
+
+There is a pattern in the above data that first 3 samples (Serum) have similar percentage around 98.20 while last 3 samples (BH) have a higher similar percentage of around 98.61. This indicates the very expected outcome of gene expression differences in different conditions. There are possibly some genes that are more expressed in BH medium while they are silent in Serum medium. In addition, this difference could be due to a technical aspect. While GC content of BH samples look good, the FastQC report of Serum samples show a deviation from the theoretical GC content, which might result in low coverage.   
+
