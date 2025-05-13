@@ -82,6 +82,4 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 - [Questions to get a 4](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Questions-to-get-a-4)  
 - [Questions to get a 5](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Questions-to-get-a-5)  
 
-# Pipelines for the Analyses
-
 *Page created by [Doga Yalova](https://github.com/dogayalova)*
