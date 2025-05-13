@@ -44,3 +44,5 @@ ERR1797974_mapped.sorted.bam : 24482454 + 0 primary mapped (98.61% : N/A)
 
 There is a pattern in the above data that first 3 samples (Serum) have similar percentage around 98.20 while last 3 samples (BH) have a higher similar percentage of around 98.61. This indicates the very expected outcome of gene expression differences in different conditions. There are possibly some genes that are more expressed in BH medium while they are silent in Serum medium. In addition, this difference could be due to a technical aspect. While GC content of BH samples look good, the FastQC report of Serum samples show a deviation from the theoretical GC content, which might result in low coverage.   
 
+![image](https://github.com/user-attachments/assets/4f73829f-d2d5-43bf-a84d-a09d7b8ed18e)
+
