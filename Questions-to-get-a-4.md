@@ -102,15 +102,36 @@ SAM files contain information about reads mapped to reference genome. For each r
 
 26. What percentage of your reads map back to your contigs? Why do you think that is? 
 
+```python
+ERR1797969_mapped.sorted.bam : 25670893 + 0 primary mapped (98.20% : N/A)
+ERR1797970_mapped.sorted.bam : 28887560 + 0 primary mapped (98.31% : N/A)
+ERR1797971_mapped.sorted.bam : 27583078 + 0 primary mapped (98.24% : N/A)
+ERR1797972_mapped.sorted.bam : 27116979 + 0 primary mapped (98.56% : N/A)
+ERR1797973_mapped.sorted.bam : 27018958 + 0 primary mapped (98.63% : N/A)
+ERR1797974_mapped.sorted.bam : 24482454 + 0 primary mapped (98.61% : N/A)
+```
+Across all six RNA-seq samples of BH and Serum, the primary mapping rates are very high, ranging from 98.20% to 98.63%. This indicates that over 98% of reads map back to the assembled genome. The reasons for this good result could be:
+- Genome assembly is highly complete and accurate
+- I used the original reads found on /proj/uppmax2025-3-3/Genome_Analysis/1_Zhang_2017/transcriptomics_data since post-trimming quality showed no significant change. It indicated that reads are relatively good in quality.
+- Also this might be an indicator that the RNA-seq samples and the reference genome belong to the same strain.
+- Low contamination or off-target expression.
+
 27. What do you interpret from your read coverage differences across the genome?  
 
+There is a pattern in the above data that first 3 samples (Serum) have similar percentage around 98.20 while last 3 samples (BH) have a higher similar percentage of around 98.61. This indicates the very expected outcome of gene expression differences in different conditions. There are possibly some genes that are more expressed in BH medium while they are silent in Serum medium. In addition, this difference could be due to a technical aspect. While GC content of BH samples look good, the FastQC report of Serum samples show a deviation from the theoretical GC content, which might result in low coverage.   
+
+
 28. Do you see big differences between replicates?  
+
+No, there are no big differences inside the groups and between replicates. Only observable pattern is that BH samples and Serum samples are 2 distinct groups with a small difference. 
 
 _Read counting_ 
 
 29. In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?  
 
 30. What is the distribution of the counts per gene (plot a histogram of read counts per gene)? Are most genes expressed? How many counts would indicate that a gene is expressed?  
+
+
 
 _Expression analyses_ 
 
