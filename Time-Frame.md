@@ -23,10 +23,6 @@ Day | Completion Time | Core | Process | Status | Data Type | Software | Estimat
 25/4 | 15min | 1 | Plasmid analysis | Completed | PacBio | NCBI BLAST | 15min
 28/4 | 47min | 1 | RNA-seq read alignment | Completed | Serum and BH RNA Illumina | BWA | 30min each
 5/5 | 1h | 1 | Differential expression analysis | Completed | Illumina | Ht-seq | 2h
--- | -- | 1 | Differential expression analysis | Pending | Illumina | Deseq2 | 2h
--- | -- | 1 | Tn-seq preprocessing | Pending | Illumina | Trimmomatic, FastQC | 50min/file
--- | -- | 1 | Tn-seq read alignment | Pending | Illumina | Bowtie2, BWA | 30min
--- | -- | -- | Gene essentiality analysis | Pending | Illumina | Transit, ARTIST | TBD
--- | -- | -- | Antibiotic resistance analysis | Pending | Illumina/Nanopore | ResFinder, CARD | TBD
+6/5 | 1h | 1 | Differential expression analysis | Completed | Illumina | Deseq2 | 2h
 23/5 | -- | -- | Visualization, interpretation, and final reporting | Pending | -- | R, Python, ggplot | TBD
 <p></p>
