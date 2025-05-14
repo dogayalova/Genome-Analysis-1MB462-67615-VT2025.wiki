@@ -56,10 +56,6 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 - [Plasmid Identification](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Plasmid-Identification)
 
 
-## 🧷 Tn-Seq Alignment & Expression
-
-- [Tn-seq Analysis](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Tn-seq-Analysis)  
-
 ## Visualization
 - [Visualization](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Visualization)  
 
