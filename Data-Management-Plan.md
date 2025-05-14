@@ -23,9 +23,8 @@ How my files look in UPPMAX:
 
 /home/doya3905/Genome-Analysis-1MB462-67615-VT2025---  
 
-                                                     code  
-                                                     Genome-Assembly-IlluminaNanopore	
-                                                     Genome-Assembly-PacBio	
+                                                     code
+                                                     results	
                                                      README.md  
 
 
