@@ -1,3 +1,4 @@
+## PRE-QUALITY CHECK WITH FASTQC
 All BH samples (ERR1797974, ERR1797973, and ERR1797972) showed consistent warnings/flags in FastQC reports:
 
 
@@ -32,3 +33,16 @@ Ideally, RNA-seq data should show low duplication, but high duplication in this 
 This warning is also a typical outcome for RNA-seq data, for the same reason that abundant transcripts dominate the library.
 
 It’s important to note that these flags are not critical errors like poor per base sequence quality, extreme GC bias, or adapter contamination. They should be interpreted as expected characteristics of RNA-seq data rather than red flags. If the quality doesn’t significantly improve after trimming, the original reads are still suitable for downstream analyses.
+
+## TRIMMING WITH TRIMMOMATIC
+
+- The trimming parameters for BH reads were as follows: 
+```python
+ILLUMINACLIP:/sw/bioinfo/trimmomatic/0.39/rackham/adapters/TruSeq3-PE.fa:2:30:10 \
+    LEADING:3 TRAILING:3 SLIDINGWINDOW:4:20 MINLEN:50
+```
+
+## POST-QUALITY CHECK WITH FASQC
+
+The quality check results after trimming were nearly identical to the pre-trimming FastQC results. This outcome is expected, as the Sequence Length Distribution plot in the FastQC report shows that all reads already start at 100 bp. This indicates that the raw reads were likely clean, adapter-free, and of full length to begin with, meaning the trimming step didn’t have much to remove. As a result, adjusting the MINLEN:50 parameter had no effect—since no reads were shorter than that threshold in the first place.
+
