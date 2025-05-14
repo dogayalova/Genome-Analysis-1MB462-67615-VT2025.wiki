@@ -23,9 +23,23 @@ These algorithmic features seem to have paid off: the assembly quality is high, 
 
 - Number of N’s per 100 kbp: 0.00 (indicating no ambiguous bases in the assembly)
 
-The N50 value—a widely used metric of assembly continuity—being equal to the largest contig means that a single contig accounts for over half of the total assembly length. This is usually interpreted as a sign of excellent assembly quality. Since the estimated genome size of Enterococcus faecium is about 2.8 Mb, the primary contig likely represents the entire chromosome. The remaining, smaller contigs could correspond to plasmids, as hinted by the original study.
+<img width="583" alt="Screenshot 2025-05-14 at 16 37 27" src="https://github.com/user-attachments/assets/d313691a-6e3e-48bc-8cb9-da1b57aca681" />
 
-The GC content of 37.80% is also consistent with known GC ranges for E. faecium, which typically hovers between 37% and 38%. This further confirms that the assembly is biologically plausible and not contaminated with high-GC or low-GC foreign sequences.
+- The N50 value—a widely used metric of assembly continuity—being equal to the largest contig means that a single contig accounts for over half of the total assembly length. This is usually interpreted as a sign of excellent assembly quality. Since the estimated genome size of Enterococcus faecium is about 2.8 Mb, the primary contig likely represents the entire chromosome. The remaining, smaller contigs could correspond to plasmids, as hinted by the original study.
+
+<img width="577" alt="Screenshot 2025-05-14 at 16 37 57" src="https://github.com/user-attachments/assets/fc8a650b-13e2-4d86-9740-17522ac67a14" />
+
+- One contigs covers most of the genome. 
+
+<img width="575" alt="Screenshot 2025-05-14 at 16 38 51" src="https://github.com/user-attachments/assets/a8d8fb73-32d7-48cc-a630-799646815ab5" />
+
+- Cumulative length reaches the expected 2.8 Mb sharply in the beginning, indicating a non-fragmented assembly.
+
+<img width="586" alt="Screenshot 2025-05-14 at 16 40 00" src="https://github.com/user-attachments/assets/fdfc244b-c6e2-4c43-b3c8-d822d99b67ad" />
+<img width="586" alt="Screenshot 2025-05-14 at 16 40 29" src="https://github.com/user-attachments/assets/30df33f7-5272-4d81-a6bb-55eb6935cd76" />
+
+
+- The GC content of 37.80% is also consistent with known GC ranges for E. faecium, which typically hovers between 37% and 38%. This further confirms that the assembly is biologically plausible and not contaminated with high-GC or low-GC foreign sequences.
 
 An area I could improve upon is specifying the circularity of the genome during the Canu run. While this doesn’t significantly impact downstream analyses like variant calling or annotation, it may result in edge effects in comparative plots, such as the MUMmer dot plots. In circular bacterial genomes, failing to indicate circularity may prevent the assembler from resolving the genome into a single contig, especially if the ends do not overlap perfectly.
 
