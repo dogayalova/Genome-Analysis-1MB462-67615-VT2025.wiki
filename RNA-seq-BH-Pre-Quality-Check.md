@@ -1,29 +1,34 @@
-All BH samples ERR1797974, ERR1797973 and ERR1797972 commonly showed the same warnings/flags:
+All BH samples (ERR1797974, ERR1797973, and ERR1797972) showed consistent warnings/flags in FastQC reports:
 
 
 ![Screenshot 2025-05-14 at 23 05 29](https://github.com/user-attachments/assets/828f1f30-4a52-4c93-8d1f-1ac5e82d08ba)
 
-**Per tile sequence quality:** There is a small quality drop between the 61st-66th base, while in general it looks ideal. 
+**Per tile sequence quality:**  
+A minor drop in quality is observed between base positions 61–66. Aside from that, the overall quality is excellent.
+
 
 
 ![Screenshot 2025-05-14 at 23 05 55](https://github.com/user-attachments/assets/df6cadc3-6d20-4a7f-8491-cecd2e5df723)
 
-**Per base sequence content:** This always gives a FAIL for RNA-seq data. This is because the first 10-12 bases result from the ‘random’ hexamer priming that occurs during RNA-seq library preparation. This priming is not as random as we might hope giving an enrichment in particular bases for these initial nucleotides.
+**Per base sequence content:**  
+This consistently fails for RNA-seq datasets. The initial 10–12 bases originate from ‘random’ hexamer priming during library preparation. However, this priming isn’t truly random, often causing biased enrichment of certain nucleotides at the beginning. ([source](https://hbctraining.github.io/Intro-to-rnaseq-hpc-salmon/lessons/qc_fastqc_assessment.html))
 
 
 ![Screenshot 2025-05-14 at 23 06 37](https://github.com/user-attachments/assets/a682cf97-4d9a-435a-8eb6-967f52329469)
 
-**Sequence length distribution:** The peak is sharply at 100 bp lane, whereas an ideal peak should rise slowly before 100 bp and peak at 100 bp and drop gradually after. 
+**Sequence length distribution:**  
+There’s a sharp peak at exactly 100 bp. Ideally, a gradual rise peaking at 100 bp with a slight decline afterwards is expected. A sharp spike may suggest aggressive length filtering or trimming during preprocessing.
 
 
 ![Screenshot 2025-05-14 at 23 06 55](https://github.com/user-attachments/assets/c1c0be09-746f-41f6-9efc-36c840e7acdc)
 
-**Sequence duplication levels:** This should have indicated 0 duplication all along. But there are some zigzag shape towards the end. Normally this indicates a bad quality. However, these reads are RNA reads. So highly expressed genes will naturally produce many identical or nearly identical reads. This leads to high duplication not due to PCR bias, but because those transcripts are genuinely abundant.
+**Sequence duplication levels:**  
+Ideally, RNA-seq data should show low duplication, but high duplication in this context is not necessarily bad. It reflects highly expressed transcripts being sequenced repeatedly, not PCR bias. The zigzag pattern near the end may look concerning, but it’s expected for RNA-seq.
 
 
 ![Screenshot 2025-05-14 at 23 07 17](https://github.com/user-attachments/assets/c8750d48-af8b-4d1c-b012-38c87012f53f)
 
-**Overrepresented sequences:** With the same reason above, this gives a warning.
+**Overrepresented sequences:**  
+This warning is also a typical outcome for RNA-seq data, for the same reason that abundant transcripts dominate the library.
 
-
-However, it should be noted that these features are not as deadly as per base sequence quality or GC and adapter content. Therefore these should be taken into account as flags/warnings. If the quality don't change too much after trimming, these original reads can perfectly be used in downstream analysis. 
+It’s important to note that these flags are not critical errors like poor per base sequence quality, extreme GC bias, or adapter contamination. They should be interpreted as expected characteristics of RNA-seq data rather than red flags. If the quality doesn’t significantly improve after trimming, the original reads are still suitable for downstream analyses.
