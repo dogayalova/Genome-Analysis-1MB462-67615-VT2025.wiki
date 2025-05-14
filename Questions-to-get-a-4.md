@@ -140,10 +140,16 @@ _Expression analyses_
 
 31. If your expression results differ from those in the published article, why could it be?  
 
+I could find all the pur genes in my analysis as highly upregulated in Serum. I also have manZ_3,manY_2, ptsL genes but they do not have high values for expression. This could be due to many things. Firstly, I didn't use the exact same tools and parameters for analysis and this could cause loss/additional information. 
+
 32. How do the different samples and replicates cluster together?  
+
+For both the volcano plot and the MA plot, upregulated ones are above 0 while downregulated ones are below 0 for log2FoldChange. This implicates the expression differences of genes under BH and Serum conditions. 
 
 33. How did you sort your differential expression results? Why?  
 
+I sorted them primarily according to their log2FoldChange value but also checked their padj value. The log2FoldChange value indicates the expression pattern quantitatively, higher the value higher the expression. On the other hand, padj value gives the most statistically significant genes and makes sure that the data point is not noise.
+
 34. Do you need a normalization step? What would you normalize against? Does DESeq do it?  
 
-
+Yes, I need a normalization step to address biases from total number of reads per sample and gene length. DESeq2 automatically normalizes based on the geometric mean of each gene across all samples (it assumes most genes are not differentially expressed).
