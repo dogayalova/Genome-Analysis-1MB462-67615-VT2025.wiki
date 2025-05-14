@@ -19,7 +19,7 @@ All datasets and processed data will be documented using metadata standards and 
 Upon project completion, data will be deposited in public repositories following FAIR principles and ethical guidelines.
 
 
-Here is a schema about how my files look in UPPMAX:
+How my files look in UPPMAX:
 
 /home/doya3905/Genome-Analysis-1MB462-67615-VT2025---  
 
@@ -28,4 +28,4 @@ Here is a schema about how my files look in UPPMAX:
                                                      Genome-Assembly-PacBio	
                                                      README.md  
 
-Also it should be noted that for FastQC in Illumina reads analysis and PacBio Canu Genome assembly analysis, I did not have a solid classification method for code and results. Thus, I have copied the .sh files for those 2 analyses to the **"code"** folder in the main directory, /home/doya3905/Genome-Analysis-1MB462-67615-VT2025. Just for those 2 analyses, I will leave my sh files in the results folder as it is their first path and it is the best for not raising any confusion. After that, I will directly create the scripts and codes in the code file and will be ready to be pushed to GitHub from there. 
+
