@@ -12,13 +12,13 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 - [Project Plan](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Project-Plan)  
 
 
-## 🧬 Genome Assembly
+## Genome Assembly
 
 - [Genome assembly with PacBio](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Genome-assembly-with-PacBio)
 - [Genome assembly with Illumina/Nanopore trimmed reads](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Genome-assembly-with-Illumina-Nanopore-trimmed-reads)
 - [Genome assembly with Illumina/Nanopore untrimmed reads](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Genome-assembly-with-Illumina-Nanopore-untrimmed-reads)
 
-## 🧪 Quality Control
+## Quality Control
 
 - [PacBio Assembly Quality Control](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/PacBio-Assembly-Quality-Control)
 - [Quality Check of Illumina reads for Illumina/Nanopore Assembly](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Quality-Check-of-Illumina-reads-for-Illumina-Nanopore-Assembly)
@@ -29,28 +29,28 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 - [RNA-seq-Serum Pre Quality Check](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-Serum-Pre-Quality-Check)
 - [RNA-seq-Serum Post Quality Check](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-Serum-Post-Quality-Check)
 
-## ✂️ Trimming
+## Trimming
 
 - [Trimming of Illumina reads for Illumina/Nanopore Assembly](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Trimming-of-Illumina-reads-for-Illumina-Nanopore-Assembly)
 - [RNA-seq-BH Trimming](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-BH-Trimming)
 - [RNA-seq-Serum Trimming](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-Serum-Trimming)
 
-## 🧬 Annotation & Evaluation
+## Annotation & Evaluation
 
 - [Pacbio Assembly Annotation](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Pacbio-assembly-annotation)
 
 
-## 🔬 Synteny & Dotplots
+## Synteny & Dotplots
 
 - [Pacbio Assembly Synteny with MUMmer Dotplot](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Pacbio-Assembly-Synteny-with-MUMmer-Dotplot)
 - [Pacbio Assembly Synteny with Mauve](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Pacbio-Assembly-Synteny-with-Mauve)
 
-## 🧷 RNA-Seq Alignment & Expression
+## RNA-Seq Alignment & Expression
 
 - [RNA-seq read alignment](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-read-alignment)
 - [Differential expression analysis](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Differential-expression-analysis)
 
-## 🧷 Plasmid Identification
+## Plasmid Identification
 
 - [Plasmid Identification](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Plasmid-Identification)
 
