@@ -45,3 +45,4 @@ ILLUMINACLIP:/sw/bioinfo/trimmomatic/0.39/rackham/adapters/TruSeq3-PE.fa:2:30:10
 
 The quality check results after trimming were nearly identical to the pre-trimming FastQC results. This outcome is expected, as the Sequence Length Distribution plot in the FastQC report shows that all reads already start at 100 bp. This indicates that the raw reads were likely clean, adapter-free, and of full length to begin with, meaning the trimming step didn’t have much to remove. As a result, adjusting the MINLEN:50 parameter had no effect—since no reads were shorter than that threshold in the first place.
 
+Downstream analysis will be performed with the untrimmed reads.
