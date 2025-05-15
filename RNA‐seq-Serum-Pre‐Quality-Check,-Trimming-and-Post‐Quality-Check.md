@@ -17,7 +17,7 @@ The trimmed reads demonstrated superior quality metrics compared to untrimmed sa
 * Adapter content elimination
 
 These improvements are critical for downstream analysis reliability, as both GC content distribution and adapter contamination can significantly impact mapping accuracy and expression quantification.
-Based on these comparisons, I proceeded with the pre-trimmed reads (trim_paired_ERR* files) for our analysis pipeline.
+Based on these comparisons, I proceeded with the pre-trimmed reads (trim_paired_ERR* files) for my analysis pipeline.
 
 
 NOTE: The sam pre-fastqc file was used the check quality of both untrimmed (ex:ERR1797969_pass_1_fastqc.html) and trimmed ones (ex:trim_paired_ERR1797971_pass_2.fastq.gz). The code in the github is set for untrimmed ones as it was the latest but could be changed to trimmed ones with the path change.
@@ -29,84 +29,67 @@ All folders are accessible here:
 
 
 ![Screenshot 2025-05-15 at 11 09 22](https://github.com/user-attachments/assets/cab234ab-b59b-4df2-a85b-8f64bdc69d31)
-![Screenshot 2025-05-15 at 11 09 55](https://github.com/user-attachments/assets/3655c532-6599-4bcb-9601-61b27023ae7c)
-Basic Statistics and Per Base Sequence Quality:
+![Screenshot 2025-05-15 at 11 09 55](https://github.com/user-attachments/assets/3655c532-6599-4bcb-9601-61b27023ae7c)  
 
-All samples passed basic quality thresholds
-No concerning patterns detected that would impede downstream analysis
-
-
-![Screenshot 2025-05-15 at 11 14 10](https://github.com/user-attachments/assets/98cb7945-bc6b-46b5-82a9-006f624bccca)  
-Average Read Quality (Phred Scores):
-
-Consistently high Phred scores averaging 38
-Excellent quality for reliable variant calling and expression quantification
+**Basic Statistics and Per Base Sequence Quality** 
+All samples passed basic quality thresholds and concerning patterns were not detected that would impede downstream analysis.
 
 
-![Screenshot 2025-05-15 at 11 29 56](https://github.com/user-attachments/assets/61e39ea9-c553-48b9-bf4c-fb98f4f1d0ff) 
-Per Base N Content:
-
-Zero N content throughout all reads
-Indicates excellent sequencing quality with no ambiguous base calls
+![Screenshot 2025-05-15 at 11 14 10](https://github.com/user-attachments/assets/98cb7945-bc6b-46b5-82a9-006f624bccca)    
+**Average Read Quality (Phred Scores)**
+Read consistently give high Phred scores averaging 38 which is excellent quality for reliable variant calling and expression quantification.
 
 
+![Screenshot 2025-05-15 at 11 29 56](https://github.com/user-attachments/assets/61e39ea9-c553-48b9-bf4c-fb98f4f1d0ff)   
+**Per Base N Content**
+The N content was 0 throughout all reads which indicates excellent sequencing quality with no ambiguous base calls.
 
-![Screenshot 2025-05-15 at 11 33 17](https://github.com/user-attachments/assets/cb5c51a3-cc6c-4d05-ade4-737825d21bbf)  
-Adapter Content:
 
-No detectable adapter sequences
-Confirms effective adapter removal during trimming
+![Screenshot 2025-05-15 at 11 33 17](https://github.com/user-attachments/assets/cb5c51a3-cc6c-4d05-ade4-737825d21bbf) 
+**Adapter Content**
+There were no detectable adapter sequences which confirms effective adapter removal during pre-trimming.
 
 
 The quality warnings were pretty much the same with BH samples.
 
 
-![Screenshot 2025-05-15 at 10 54 54](https://github.com/user-attachments/assets/c520eae8-4f32-4243-b429-0f2bb0eb87d2)  
-**Per tile sequence quality:**
-
-Minor quality drop observed at positions 60-61
-This localized decrease is not severe enough to affect overall analysis
+![Screenshot 2025-05-15 at 10 54 54](https://github.com/user-attachments/assets/c520eae8-4f32-4243-b429-0f2bb0eb87d2)    
+**Per tile sequence quality**
+For all reads, minor quality drop observed at positions 60-61, similar to BH samples.
+This localized decrease is not severe enough to affect overall analysis.
 
 ![Screenshot 2025-05-15 at 10 56 33](https://github.com/user-attachments/assets/25ef7c51-638f-4ae2-93d2-effaeed425a7)  
 
-**Per base sequence content:**
-Deviation from expected uniform distribution
-More pronounced in the second read of each pair
-Note: This warning is common and expected in RNA-seq data due to:
+**Per base sequence content**
+There were deviations from expected uniform distribution which were more pronounced in the second read of each pair.
+However, this warning is common and expected in RNA-seq data due to:
 
-Random hexamer priming biases
-Library preparation protocols specific to RNA-seq
-Not considered problematic for downstream analysis
+* Random hexamer priming biases
+* Library preparation protocols specific to RNA-seq
+* Not considered problematic for downstream analysis
 
 ![Screenshot 2025-05-15 at 10 57 42](https://github.com/user-attachments/assets/1eb8ec0c-87e6-41e0-ba7d-a6688e58eadf)
 ![Screenshot 2025-05-15 at 10 58 05](https://github.com/user-attachments/assets/b99ac87a-33b5-4246-91e0-68f2f70126e2)  
-
 **Per sequence GC content**
-Significant deviation from theoretical normal distribution
-More pronounced in second reads of pairs
-Biological interpretation: Likely reflects the actual transcriptome composition rather than technical bias
-Potential impact: Monitor for potential mapping biases in regions with extreme GC content
+There were deviations from expected uniform distribution which were more pronounced in the second read of each pair.
+It likely reflects the actual transcriptome composition rather than technical bias.
+The impact for downstream analysis could be mapping biases in regions with extreme GC content.
 
 ![Screenshot 2025-05-15 at 11 02 45](https://github.com/user-attachments/assets/3aa52fd9-021c-40e6-a0d1-a86499948059)  
-
 **Sequence length distribution**
-Non-uniform distribution observed
-Expected behavior for RNA-seq due to transcript length variation
-Not a quality concern for RNA-seq analysis
+Non-uniform distribution observed which was the expected behavior for RNA-seq due to transcript length variation.
+However, it is not a quality concern for RNA-seq analysis.
 
 ![Screenshot 2025-05-15 at 11 03 30](https://github.com/user-attachments/assets/21af5070-54f8-43a4-a874-f21d824a8247)  
 **Sequence duplication levels**
-Characteristic zigzag pattern observed
-Biological interpretation: Indicates presence of highly abundant transcripts
-Common in RNA-seq data where certain genes are highly expressed
-Not indicative of low library complexity or technical issues
+Characteristic zigzag pattern observed which indicates presence of highly abundant transcripts.
+This is common in RNA-seq data where certain genes are highly expressed and it is not indicative of low library complexity or technical issues.
 
 
 ![Screenshot 2025-05-15 at 11 04 43](https://github.com/user-attachments/assets/2477a451-d716-4606-9ce8-5ba6f0aac49b)  
 **Overrepresented sequences**
-Warning flags for sequence overrepresentation
-Biological relevance: Expected in RNA-seq where abundant transcripts (e.g., ribosomal RNA, highly expressed genes) naturally dominate
-Not a quality concern that requires intervention
+This is expected in RNA-seq where abundant transcripts (e.g., ribosomal RNA, highly expressed genes) naturally dominate.
+It is not a primary quality concern that requires intervention.
 
 
 It’s important to note that these flags are not critical errors like poor per base sequence quality, extreme GC bias, or adapter contamination. They should be interpreted as expected characteristics of RNA-seq data rather than red flags. If the quality doesn’t significantly improve after trimming, the original reads are still suitable for downstream analyses.
@@ -131,8 +114,7 @@ The post-trimming FastQC results were nearly identical to pre-trimming metrics, 
 * The MINLEN:50 parameter had no effect as no reads fell below this threshold
 
 ### Conclusion and Next Steps
-Based on our comprehensive quality assessment:
 
 * The pre-trimmed reads (trim_paired_ERR1797970 and related files) located in /proj/uppmax2025-3-3 demonstrate sufficient quality for reliable downstream analysis.
 * The quality warnings observed are characteristic of RNA-seq data rather than indicators of technical problems, and do not require additional quality control interventions.
-* We will proceed with the analysis pipeline using these pre-trimmed reads, as they represent the optimal balance of data quality and retention.
+* I will proceed with the analysis pipeline using these pre-trimmed reads, as they represent the optimal balance of data quality and retention.
