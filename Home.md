@@ -27,7 +27,7 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 - [Illumina/Nanopore Untrimmed Assembly Quality Control](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Illumina-Nanopore-Untrimmed-Assembly-Quality-Control)
 - [RNA-seq-BH Pre-Quality Check, Trimming and Post-Quality Check](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA%E2%80%90seq-BH-Pre%E2%80%90Quality-Check,-Trimming-and-Post%E2%80%90Quality-Check)
 - [RNA-seq-Serum Pre Quality Check](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-Serum-Pre-Quality-Check)
-- [RNA-seq-Serum Post Quality Check](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-Serum-Post-Quality-Check)
+
 
 ## Trimming
 
