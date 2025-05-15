@@ -8,7 +8,7 @@ The data obtained will be processed by trimming and assembling, as well as diffe
 
 * Storage & Security: 
 
-Raw and processed data will be stored on Uppsala University’s secure servers with daily backups. For the raw data, another copy in a private directory will not be created. Only processed data will be in the private directory. 
+Raw and processed data will be stored on Uppsala University’s secure servers with daily backups. For the raw data, another copy in a private directory will not be created. Only processed data will be in the private directory. Towards the end of the analysis, I encountered quota restrictions. Thus, I created some of my files in another directory. Detailed file system can be seen below. 
 
 * Documentation & Versioning: 
 
