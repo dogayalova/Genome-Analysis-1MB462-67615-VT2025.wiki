@@ -32,8 +32,6 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 ## Trimming
 
 - [Trimming of Illumina reads for Illumina/Nanopore Assembly](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Trimming-of-Illumina-reads-for-Illumina-Nanopore-Assembly)
-- [RNA-seq-BH Trimming](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-BH-Trimming)
-- [RNA-seq-Serum Trimming](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/RNA-seq-Serum-Trimming)
 
 ## Annotation & Evaluation
 
