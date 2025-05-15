@@ -21,10 +21,90 @@ Upon project completion, data will be deposited in public repositories following
 
 How my files look in UPPMAX:
 
-/home/doya3905/Genome-Analysis-1MB462-67615-VT2025---  
+```
+Genome-Analysis-1MB462-67615-VT2025/
+├── code/
+│   ├── Act-Pacbio-Assembly.sh
+│   ├── Act-Pacbio-Synteny.sh
+│   ├── BH-BWA.sh
+│   ├── deseq2.sh
+│   ├── deseq2_analysis.R
+│   ├── Genome-Assembly-PacBio.sh
+│   ├── HTSeq-BH-strandyes.sh
+│   ├── HTSeq-Serum-strandyes.sh
+│   ├── Illumina-PostFastQC.sh
+│   ├── Illumina-PreFastQC.sh
+│   ├── Illumina-Trimming.sh
+│   ├── IlluminaNanopore-Assembly.sh
+│   ├── IlluminaNanopore-Assembly-QUAST.sh
+│   ├── IlluminaNanopore-Assembly-Without-Trimming.sh
+│   ├── IlluminaNanopore-Assembly-Without-Trimming-QUAST.sh
+│   ├── Mauve-PacBio-Assembly.sh
+│   ├── MUMmer-Pacbio-Assembly.sh
+│   ├── Pacbio-Assembly-Prokka-Annotation.sh
+│   ├── Plasmid_Blast.sh
+│   ├── QUAST-After-PacBio-Assembly.sh
+│   ├── RNA-BH-Trim.sh
+│   ├── RNA-Seq_BH-PostFastQC.sh
+│   ├── RNA-Seq_BH-PreFastQC.sh
+│   ├── RNA-Seq_Serum-PostFastQC.sh
+│   ├── RNA-Seq_Serum-PreFastQC.sh
+│   ├── RNA-Serum-Trim.sh
+│   └── Serum-BWA.sh
+├── results/
+│   ├── Genome-Assembly-IlluminaNanopore/
+│   │   ├── Illumina-PreFastQC/
+│   │   ├── Illumina-Trimming/
+│   │   ├── Illumina-PostFastQC/
+│   │   ├── IlluminaNanopore-Assembly/
+│   │   ├── IlluminaNanopore-Assembly-QUAST/
+│   │   ├── IlluminaNanopore-Assembly-Without-Trimming/
+│   │   ├── IlluminaNanopore-Assembly-Without-Trimming-QUAST/
+│   ├── Genome-Assembly-PacBio/
+│   │   ├── Canu-Assembly/
+│   │   ├── QUAST-After-Assembly/
+│   │   ├── Prokka-Annotation/
+│   │   └── Synteny-Comparison/
+│   │   ├── Plasmid_Blast_Results/
+│   └── RNA/
+│       ├── PreFastQC-RNA-seq_BH/
+│       ├── PreFastQC-RNA-seq_Serum/
+│       ├── BH-Trimmed/
+│       └── Serum-Trimmed/
+│       ├── PostFastQC-RNA-seq_BH/
+│       ├── PostFastQC-RNA-seq_Serum/
+│       ├── BH-Mapped-BWA/
+│       ├── Serum-Mapped-BWA/
 
-                                                     code
-                                                     results	
-                                                     README.md  
 
+proj/
+  └── uppmax2025-3-3/
+      └── nobackup/
+            └── work/
+                └── doga/
+                    │   ├── ERR1797969.err
+                    │   ├── ERR1797970.err
+                    │   ├── ERR1797971.err
+                    │   ├── ERR1797972.err
+                    │   ├── ERR1797973.err
+                    │   └── ERR1797974.err
+                    │   ├── ERR1797969_counts_yes.txt
+                    │   ├── ERR1797970_counts_yes.txt
+                    │   ├── ERR1797971_counts_yes.txt
+                    │   ├── ERR1797972_counts_yes.txt
+                    │   ├── ERR1797973_counts_yes.txt
+                    │   └── ERR1797974_counts_yes.txt
+                    │   ├── htseq_count_BH.err
+                    │   ├── htseq_count_BH.out
+                    │   ├── htseq_count_serum.err
+                    │   └── htseq_count_serum.out
+                    │   ├── deseq2.err
+                    │   ├── deseq2.out
+                    │   └── deseq2_results.csv
+                    │   ├── MA_plot.pdf
+                    │   └── volcano_plot.pdf
+                    │   ├── pacbio_assembly.gff
+                    │   ├── pacbio_assembly.gtf
+                    │   └── pacbio_assembly_no_fasta.gff
+```
 
