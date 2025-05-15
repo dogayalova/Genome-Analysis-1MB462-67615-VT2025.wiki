@@ -8,11 +8,10 @@ All BH samples (ERR1797974, ERR1797973, and ERR1797972) showed consistent warnin
 A minor drop in quality is observed between base positions 61–66. Aside from that, the overall quality is excellent.
 
 
-
-![Screenshot 2025-05-14 at 23 05 55](https://github.com/user-attachments/assets/df6cadc3-6d20-4a7f-8491-cecd2e5df723)
+![Screenshot 2025-05-15 at 10 08 06](https://github.com/user-attachments/assets/8ed3165a-77cc-4bfa-9879-1ba23a3d5854)
 
 **Per base sequence content:**  
-This consistently fails for RNA-seq datasets. The initial 10–12 bases originate from ‘random’ hexamer priming during library preparation. However, this priming isn’t truly random, often causing biased enrichment of certain nucleotides at the beginning. ([source](https://hbctraining.github.io/Intro-to-rnaseq-hpc-salmon/lessons/qc_fastqc_assessment.html))
+This error is more prominent in all second pair of paired reads. This consistently fails for RNA-seq datasets so it was expected. The initial 10–12 bases originate from ‘random’ hexamer priming during library preparation. However, this priming isn’t truly random, often causing biased enrichment of certain nucleotides at the beginning. ([source](https://hbctraining.github.io/Intro-to-rnaseq-hpc-salmon/lessons/qc_fastqc_assessment.html))
 
 
 ![Screenshot 2025-05-14 at 23 06 37](https://github.com/user-attachments/assets/a682cf97-4d9a-435a-8eb6-967f52329469)
