@@ -30,7 +30,7 @@ prokka --outdir ${OUTPUT_DIR}/prokka --prefix pacbio_assembly --genus Enterococc
 
 - I obtained the following .txt file as one of the results:
 
-```python
+```
 [doya3905@rackham3 prokka]$ cat pacbio_assembly.txt 
 organism: Enterococcus faecium strain 
 contigs: 10
@@ -41,4 +41,16 @@ tRNA: 70
 tmRNA: 1
 ```
 
+Result in the paper for Enterococcus faecium strain E745, complete genome assembly annotation (GenBank: CP014529– CP014535) is: 
+
+```
+contigs: 7
+bases: 3.2 Mb
+CP014529.1
+CDS: 3076
+rRNA: 18
+tRNA: 71
+tmRNA: 1
+
+```
 - Also, the visualization created with Artemis of the annotation can be seen under the [Visualization](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Visualization) link. 
