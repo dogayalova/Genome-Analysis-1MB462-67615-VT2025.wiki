@@ -2,6 +2,8 @@ To get a 5:
 
 Reads quality control
 1. How is the quality of your data?
+
+
 2. How important is read preprocessing for downstream analyses and why?
 
 It changes the quality of the assembly completely. In my Illumina/Nanopore assembly, I trimmed the reads too short that the reads were in worse quality after trimming, and the resulting assembly didn't produce a large contig for the big genome but produced many small contigs. 
@@ -27,8 +29,13 @@ Genome and Metagenome Assembly
  
 8. What are the k-mers? What are the problems and benefits of choosing a
 small or a large k-mer?
+
+For assembly and read alignment, k-mers are small pieces of DNA/RNA that are in length k. For example 12-mer contains 12 bases. It is used as the smallest processing unit for finding overlaps between reads, building assembly graphs (like de Bruijn graphs), identifying repeats and correct sequencing errors. A small k-mer is more sensitive to sequencing errors, but it is computationally cheaper and can detect more overlaps between reads. However, it may produce misleading results in repetitive regions due to its lower specificity. In contrast, a large k-mer provides higher specificity, making it better at resolving repeats and generating more accurate overlaps. Large k-mers are more unique across the genome but require higher coverage and are computationally more demanding.
+
 9. Some assemblers can include a read-correction step before doing the
 assembly. What is this step doing?
+
+
 
 Annotation
  
