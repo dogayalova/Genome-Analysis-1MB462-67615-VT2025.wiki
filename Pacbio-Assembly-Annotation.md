@@ -1,5 +1,3 @@
-# PacBio Assembly Annotation Using Prokka
-
 In the analysis, I specified genus and species in the command. 
 
 ```python
