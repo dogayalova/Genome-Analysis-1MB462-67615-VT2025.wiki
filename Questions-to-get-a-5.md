@@ -46,7 +46,6 @@ the same number of features as the authors? How do they differ?
 My results are : 
 
 ```
-organism: Enterococcus faecium strain 
 contigs: 10
 bases: 3115044
 CDS: 3093
@@ -55,16 +54,28 @@ tRNA: 70
 tmRNA: 1
 ```
 
-Results in the paper are: 
+Result in the paper for Enterococcus faecium strain E745, complete genome assembly annotation (GenBank: CP014529– CP014535) is: 
+
+```
+contigs: 7
+bases: 3.2 Mb
+CP014529.1
+CDS: 3076
+rRNA: 18
+tRNA: 71
+tmRNA: 1
+
+```
+
+
 <img width="663" alt="Screenshot 2025-05-16 at 17 49 43" src="https://github.com/user-attachments/assets/601905b9-c553-4541-8def-3c0e98b164f9" />
 
-```
-
-
-```
+My results are extremely similar to the paper's results. However, I have 3 more contigs detected, and consequently a little increased CDS number.
 
 11. How many genes are annotated as ‘hypothetical protein’? Why is that so?
 How would you tackle that problem?
+
+
 
 Binning evaluation 
  
