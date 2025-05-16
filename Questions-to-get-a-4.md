@@ -127,8 +127,6 @@ No, there are no big differences inside the groups and between replicates. Only 
 
 _Read counting_ 
 
-29. In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?  
-
 30. What is the distribution of the counts per gene (plot a histogram of read counts per gene)? Are most genes expressed? How many counts would indicate that a gene is expressed?  
 
 ![image](https://github.com/user-attachments/assets/c7be434c-c9c4-4ded-8d53-5750bf4ceb39)
