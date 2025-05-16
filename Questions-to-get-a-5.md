@@ -75,7 +75,7 @@ My results are extremely similar to the paper's results. However, I have 3 more 
 11. How many genes are annotated as ‘hypothetical protein’? Why is that so?
 How would you tackle that problem?
 
-
+In my annotation, 1361 genes were labelled as 'hypothetical protein', indicating that no functional information was found in databases like UniProtKB/Swiss-Prot, NCBI nr, or Pfam. This is common for poorly characterized genes, especially from plasmids or strain-specific regions. To refine these annotations, tools like InterProScan (Pfam, SMART), EggNOG-mapper, or BLASTp searches against NCBI nr could be used. Advanced methods like AlphaFold structure prediction may also help to find potential functions.
 
 Binning evaluation 
  
@@ -88,9 +88,13 @@ Homology search
 
 Mapping  
 
-15. What can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic
-projects?
+15. What can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
+
+mRNA reads may fail to map to chromosomal genes due to assembly errors, incomplete genome annotation, sequencing errors, reads from unannotated transcripts, or contamination (plasmids, rRNA). Multi-copy genes and repetitive regions can also cause ambiguous mapping. In eukaryotes, splicing introduces an additional challenge. Reads that have exon-intron boundaries require spliced aligners (STAR, HISAT2). This is less of an issue in prokaryotes, where genes are typically continuous since their genomes are more compact and intron free, making mapping simpler.
+
 16. Why can there be reads that don’t align to genes? How does that relate to the type of sequencing data you are mapping?
+
+First, they might come from intergenic regions, non-coding RNAs, or novel genes that are not annotated. Additionally, sequencing errors and contaminants (plasmids, phages, other species) can prevent correct alignment. The impact also depends on the type of sequencing data. In RNA-seq, reads are expected to align mostly to expressed genes, but some reads will map to unannotated transcribed regions or noise. In genomic DNA sequencing (WGS), reads should cover the entire genome, including intergenic regions, so non-gene alignments are expected and normal.
 
 Expression analyses  
 
