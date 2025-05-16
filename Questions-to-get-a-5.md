@@ -35,12 +35,34 @@ For assembly and read alignment, k-mers are small pieces of DNA/RNA that are in 
 9. Some assemblers can include a read-correction step before doing the
 assembly. What is this step doing?
 
-
+Read-correction aims to correct the raw PacBio and/or Nanopore long reads errors before the assembly by identifying the overlapping consensus sequence. In the step before read-correction, the Canu assembler computes overlaps. In read-correction step, low quality parts of the reads are replaced with consensus sequences computed in the previous step. After that, the read trimming task trims the reads by comparing them with the consensus sequences and deciding on the parts to trim/keep on the read so that only high quality parts will remain.
+[source](https://canu.readthedocs.io/en/latest/tutorial.html)
 
 Annotation
  
 10. How many features of each kind are detected in your contigs? Do you detect
 the same number of features as the authors? How do they differ?
+
+My results are : 
+
+```
+organism: Enterococcus faecium strain 
+contigs: 10
+bases: 3115044
+CDS: 3093
+rRNA: 18
+tRNA: 70
+tmRNA: 1
+```
+
+Results in the paper are: 
+<img width="663" alt="Screenshot 2025-05-16 at 17 49 43" src="https://github.com/user-attachments/assets/601905b9-c553-4541-8def-3c0e98b164f9" />
+
+```
+
+
+```
+
 11. How many genes are annotated as ‘hypothetical protein’? Why is that so?
 How would you tackle that problem?
 
