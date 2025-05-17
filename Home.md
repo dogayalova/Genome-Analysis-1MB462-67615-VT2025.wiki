@@ -21,7 +21,7 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 
 
 
-## Illumina/Nanopore Reads Genome Assembly
+## EXTRA: Illumina/Nanopore Reads Genome Assembly
 
 - [Quality Check of Illumina reads for Illumina/Nanopore Assembly](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Quality-Check-of-Illumina-reads-for-Illumina-Nanopore-Assembly)
 - [Trimming of Illumina reads for Illumina/Nanopore Assembly](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Trimming-of-Illumina-reads-for-Illumina-Nanopore-Assembly)
@@ -56,7 +56,7 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 
 
 
-## Plasmid Identification
+## EXTRA: Plasmid Identification
 - [Plasmid Identification](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Plasmid-Identification)
 
 
