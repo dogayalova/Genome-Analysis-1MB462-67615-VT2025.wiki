@@ -204,6 +204,11 @@ The volcano plot and a MA plot of the results are shown below.
 
 The volcano plot shows 'log2FoldChange' on the x axis and 'padj' value on the y axis with pCutoff = 0.05. The significantly differentially expressed (upregulated) genes can be clearly seen as a line on the far right-hand side. 
 
+A cleaned version with more strict cutoff values (pCutoff = 0.01, FCcutoff = 3) is seen below. 
+
+![image](https://github.com/user-attachments/assets/4464aefa-91c2-4d5a-ab07-3147211a3f48)
+
+
 
 ### INTERPRETATION
 
