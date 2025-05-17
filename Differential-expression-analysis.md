@@ -175,6 +175,7 @@ The p value is chosen as 0.05 for selecting significant genes. It is a sensitive
 | EJCDLKNP_00587  | CDS  | 1536   | purH   |            |          | Bifunctional purine biosynthesis protein PurH                       |
 | EJCDLKNP_00586  | CDS  | 1275   | purD   | 6.3.4.13   | COG0151  | Phosphoribosylamine--glycine ligase                                 |
 | EJCDLKNP_00588  | CDS  | 579    | purN   | 2.1.2.2    |          | Phosphoribosylglycinamide formyltransferase                         |
+| EJCDLKNP_00533  | CDS  | 186    | hypothetical protein|   |          | hypothetical protein                        |
 | EJCDLKNP_00314  | CDS  | 858    | gspA_1 |            | COG1442  | General stress protein A                                            |
 
 * DOWNREGULATED GENES
