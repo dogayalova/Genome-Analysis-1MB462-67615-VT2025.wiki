@@ -71,19 +71,19 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 
 
 
-# Work Log and Time Frame
+## Work Log and Time Frame
 - [Time Frame](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Time-Frame)   
 - [Daily Log](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Daily-Log)  
 
 
 
-# Technical Details  
+## Technical Details  
 - [Data Management Plan](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Data-Management-Plan)  
 - [Troubleshooting](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Troubleshooting)  
 
 
 
-# Questions to get a 4 and 5
+## Questions to get a 4 and 5
 - [Questions to get a 4](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Questions-to-get-a-4)  
 - [Questions to get a 5](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Questions-to-get-a-5)  
 
