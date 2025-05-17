@@ -4,6 +4,21 @@
 
 - Canu can be used to use PacBio reads polished with Nanopore reads. While Canu does not directly support simultaneous assembly of raw PacBio and Nanopore reads due to differing error profiles, users can first correct each dataset separately and then combine corrected reads for hybrid assembly. Alternatively, hybrid assemblers like Flye or Unicycler can be used for streamlined integration.
 
+- The Canu pipeline goes as follows : 
+
+```
+Load reads into the read database, gkpStore.
+Compute k-mer counts in preparation for the overlap computation.
+Compute overlaps.
+Load overlaps into the overlap database, ovlStore.
+Do something interesting with the reads and overlaps.
+The read correction task will replace the original noisy read sequences with consensus sequences computed from overlapping reads.
+The read trimming task will use overlapping reads to decide what regions of each read are high-quality sequence, and what regions should be trimmed. After trimming, the single largest high-quality chunk of sequence is retained.
+The unitig construction task finds sets of overlaps that are consistent, and uses those to place reads into a multialignment layout. The layout is then used to generate a consensus sequence for the unitig.
+````
+
+In the paper, the Celera assembler was used :
+
 ## RNA MAPPING AND DIFFERENTIAL EXPRESSION
 - The RNA reads were mapped to the assembled genome for differential expression analysis. I would argue that since our reads are paired-ended, aligning them to the transcriptome instead of the genome could give a more accurate/higher precision result. Because the second end of paired ends are harder to align to the genome.   
 
