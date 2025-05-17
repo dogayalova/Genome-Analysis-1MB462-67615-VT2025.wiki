@@ -199,11 +199,12 @@ The volcano plot and a MA plot of the results are shown below.
 <img width="617" alt="Screenshot 2025-05-09 at 10 28 36" src="https://github.com/user-attachments/assets/3e35507f-a54f-4cee-a68a-47bc11d461dd" />
 
 
-<img width="688" alt="Screenshot 2025-05-09 at 10 28 48" src="https://github.com/user-attachments/assets/91713b90-3b05-4fa8-ba63-b7addbe25f5c" />
+![image](https://github.com/user-attachments/assets/63719dfe-d0c5-4d7d-969c-1e2ecc2d335f)
 
-The volcano plot shows 'log2FoldChange' on the x axis and 'padj' value on the y axis with pCutoff = 0.05. 
+The volcano plot shows 'log2FoldChange' on the x axis and 'padj' value on the y axis with pCutoff = 0.05. The upregulated genes can be clearly seen as a line on the far right-hand side. 
 
 
 ### INTERPRETATION
 
+The same upregulated genes were obtained from the analysis. Almost all of these genes belong to the pur family. 
 
