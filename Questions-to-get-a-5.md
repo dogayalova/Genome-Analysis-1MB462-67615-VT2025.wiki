@@ -105,5 +105,8 @@ The p-value threshold determines which genes are considered significantly differ
 
 18. What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant?
 
+q-value is the adjusted p value. As mentioned above, DESeq2 performs multiple testing correction (to control false discovery) using the Benjamini-Hochberg method by default. The adjusted p-values (padj) reported reflect false discovery rate (FDR) control across all tested genes. Thus they are more reliable and should be used to determine statistically significant results. 
 
 19. What would you do to increase the statistical power of your expression analysis?
+
+To increase the statistical power, I would add more biological replicates to reduce variability, make sure my samples are good quality, and apply proper normalization. I’d also filter out low expressed genes to avoid noise and design the experiment carefully to control for confounders. The samples should also be distributed in a balanced way. The sequencing depth of 190 is pretty high, so I assume that for the lowly expressed genes it is powerful to detect differential expression.
