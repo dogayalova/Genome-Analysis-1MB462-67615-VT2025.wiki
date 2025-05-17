@@ -64,4 +64,5 @@ Notably, only one contig (tig00000006) is flagged with suggestBubble=yes. Bubble
 
 One potential improvement would have been to specify the genome as circular during the Canu run. Although this does not affect most downstream analyses, it can cause inconsistencies when visualizing circular genomes in tools like MUMmer, particularly during whole-genome alignment with reference sequences.
 
+The assembly has 190.64 times coverage, ensuring a high-quality and accurate assembly.
 
