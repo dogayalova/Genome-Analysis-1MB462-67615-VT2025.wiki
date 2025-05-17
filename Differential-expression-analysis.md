@@ -150,6 +150,12 @@ The differential expression results of the paper. Additional file 4. E745 genes 
 | EfmE745_01881   | Chromosome         | -      | hypothetical protein                                | 202.95                   | 0                     |
 | EfmE745_01665   | Chromosome         | gspA_2 | General stress protein A                             | 197.50                   | 0                     |
 | EfmE745_01664   | Chromosome         | gspA_1 | General stress protein A                             | 196.00                   | 0                     |
+...
+| EfmE745_01547   | Chromosome         | lacC_1 | Tagatose-6-phosphate kinase                          | 0.01                   | 0                     |
+
+
+
+
 
 
 
