@@ -58,7 +58,6 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 
 # Results & Discussion  
 - [Findings](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Findings)  
-- [Discussion](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Discussion)  
 - [Speculation & Future Work](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Speculation-Future-Work)  
 
 # Work Log and Time Frame
