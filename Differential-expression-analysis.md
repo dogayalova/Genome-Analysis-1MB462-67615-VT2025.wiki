@@ -198,6 +198,8 @@ In addition, I visualized the results with a volcano plot and a MA plot.
 
 <img width="688" alt="Screenshot 2025-05-09 at 10 28 48" src="https://github.com/user-attachments/assets/91713b90-3b05-4fa8-ba63-b7addbe25f5c" />
 
+The volcano plot     x = 'log2FoldChange', y = 'pvalue', pCutoff = 0.05,
+
 
 ### INTERPRETATION
 
