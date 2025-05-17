@@ -1,5 +1,11 @@
 ## ASSEMBLY
 
 - While running the Canu assembly, k-mer size could be specified. 
+
 - Canu can be used to use PacBio reads polished with Nanopore reads. While Canu does not directly support simultaneous assembly of raw PacBio and Nanopore reads due to differing error profiles, users can first correct each dataset separately and then combine corrected reads for hybrid assembly. Alternatively, hybrid assemblers like Flye or Unicycler can be used for streamlined integration.
 
+## RNA MAPPING AND DIFFERENTIAL EXPRESSION
+- The RNA reads were mapped to the assembled genome for differential expression analysis. I would argue that since our reads are paired-ended, aligning them to the transcriptome instead of the genome could give a more accurate/higher precision result. Because the second end of paired ends are harder to align to the genome.   
+
+![Screenshot 2025-05-17 at 15 59 28](https://github.com/user-attachments/assets/0b2f4387-9bc3-45db-bec9-1e4205d9ba71)    
+_[Source of the image](https://uppsala.instructure.com/courses/102097/files/8488025/download?download_frd=1)_
