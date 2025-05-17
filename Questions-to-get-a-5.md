@@ -99,5 +99,11 @@ First, they might come from intergenic regions, non-coding RNAs, or novel genes 
 Expression analyses  
 
 17. What effect and implications does the p-value selection have on the expression results?
+
+The p-value threshold determines which genes are considered significantly differentially expressed, and the chosen p-value cutoff directly affects the number of significant genes reported and how biologically meaningful the results are. A strict threshold (p < 0.01) reduces false positives but may miss true differences (false negatives). A looser threshold (p < 0.05 or p < 0.1) increases sensitivity but risks including false positives. DESeq2 performs multiple testing correction (to control false discovery) using the Benjamini-Hochberg method by default. The adjusted p-values (padj) reported reflect false discovery rate (FDR) control across all tested genes, thus they are more reliable. 
+
+
 18. What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant?
+
+
 19. What would you do to increase the statistical power of your expression analysis?
