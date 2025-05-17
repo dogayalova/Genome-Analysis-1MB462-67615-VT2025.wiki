@@ -156,7 +156,10 @@ EnhancedVolcano(res,
 dev.off()
 ```
 ### RESULTS 
-I obtained a csv file from the analysis and analyzed it on RStudio. By categorizing the genes as overexpressed and underexpressed with log2FoldChange > 1 and log2FoldChange < -1, I could finally obtained what genes were down and upregulated in comparison of BH and Serum. I listed the log2FoldChange values from highest to lowest for upregulation and lowest to highest for downregulation, and then found the real gene names by comparing the codename from the "pacbio_Assembly.tsv" file. 
+Obtained csv file from the DESeq2 analysis is further analysed on RStudio. By categorizing the genes regarding log2FoldChange > 1 and log2FoldChange < -1, down and upregulated genes in comparison of BH and Serum were obtained. Then the original gene names were found by comparing the codename from the "pacbio_Assembly.tsv" file. 
+
+The p value is chosen as 0.05 for selecting significant genes. It is a sensitive parameter since a strict threshold (p < 0.01) reduces false positives but may miss true differences (false negatives). A looser threshold (p < 0.05 or p < 0.1) increases sensitivity but risks including false positives. At this point, multiple testing correction (FDR-adjusted p-values) is essential to control false discovery because the chosen p-value cutoff directly affects the number of significant genes reported and how biologically meaningful the results are. In that sense, DESeq2 performs multiple testing correction using the Benjamini-Hochberg method by default and reports the adjusted p-values (padj) which reflects false discovery rate (FDR) control across all tested genes. The volcano plot below is created using padj values, and the upregulated/downregulated genes list is created regarding primarily log2FoldChange values and then padj values. 
+
 
 * UPREGULATED GENES
 
@@ -191,14 +194,14 @@ I obtained a csv file from the analysis and analyzed it on RStudio. By categoriz
 | EJCDLKNP_00840  | CDS  | 477    | accB    |             |          | Biotin carboxyl carrier protein of acetyl-CoA carboxylase            
 
 
-In addition, I visualized the results with a volcano plot and a MA plot.
+The volcano plot and a MA plot of the results are shown below.
 
 <img width="617" alt="Screenshot 2025-05-09 at 10 28 36" src="https://github.com/user-attachments/assets/3e35507f-a54f-4cee-a68a-47bc11d461dd" />
 
 
 <img width="688" alt="Screenshot 2025-05-09 at 10 28 48" src="https://github.com/user-attachments/assets/91713b90-3b05-4fa8-ba63-b7addbe25f5c" />
 
-The volcano plot     x = 'log2FoldChange', y = 'pvalue', pCutoff = 0.05,
+The volcano plot shows 'log2FoldChange' on the x axis and 'padj' value on the y axis with pCutoff = 0.05. 
 
 
 ### INTERPRETATION
