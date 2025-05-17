@@ -183,5 +183,7 @@ A cleaned version with more strict cutoff values used in the paper (pCutoff = 0.
 
 ### INTERPRETATION
 
-The same upregulated genes were obtained from the analysis. Almost all of these genes belong to the pur family. 
+The same upregulated genes were obtained from the analysis. Almost all of these genes belong to the pur family. The pur family is known to...
+
+The least differentially expressed gene (still significant) is lacC_1 in both my results and in the paper's. The function of lacC_1 is...
 
