@@ -20,6 +20,6 @@ You can compare the read quality [before trimming](https://github.com/dogayalova
 
 My initial hypothesis was that this hybrid assembly—combining high-accuracy short Illumina reads with long Nanopore reads for structural continuity—would outperform the PacBio-only assembly in terms of quality and contiguity. Hybrid strategies often provide complementary strengths: Illumina reads help correct base errors, while long reads resolve repetitive and complex regions.
 
-However, the results did not support this expectation. The overall quality of the hybrid assembly was lower than that of the PacBio-only assembly. This could be due to several factors, including suboptimal read quality, insufficient coverage, or limitations in the SPAdes hybrid assembly algorithm when handling complex bacterial genomes.
+However, the results did not support this expectation. The overall quality of the hybrid assembly was lower than that of the PacBio-only assembly. This could be due to several factors, including suboptimal trimmed read quality, insufficient coverage, or limitations in the SPAdes hybrid assembly algorithm when handling complex bacterial genomes.
 
 
