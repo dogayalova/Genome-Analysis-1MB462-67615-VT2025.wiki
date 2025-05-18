@@ -29,7 +29,7 @@ The overall quality is excellent.
 
 ![Screenshot 2025-04-07 at 21 55 46](https://github.com/user-attachments/assets/6d941649-0639-4da3-8b4f-45588dd4f4e7)   
 **Phred Score:**  
-Very good score with the value of 38. It is suitable for downstream analysis. ([source](https://doi.org/10.1016/B978-0-12-816548-5.00004-6.))
+Very good score with the value of 38. It is suitable for downstream analysis. ([source](https://doi.org/10.1016/B978-0-12-816548-5.00004-6))
 
 
 ![Screenshot 2025-04-07 at 21 56 06](https://github.com/user-attachments/assets/0ba1880b-5a78-49dd-b7a5-3d1864ebf2d9)    
