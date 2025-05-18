@@ -62,12 +62,6 @@ Methods, results and discussion parts are found in each corresponding page.
 - [Plasmid Identification](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Plasmid-Identification)
 
 
-
-## Visualization
-- [Visualization](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Visualization)  
-
-
-
 ## Discussion & Future Work
 - [Discussion & Future Work](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Discussion-and-Future-Work)  
 
