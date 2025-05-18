@@ -2,7 +2,9 @@
 ![image](https://github.com/user-attachments/assets/46b31b8d-9333-42d0-bce6-65f34b155d15)
 _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 
-*Enterococcus faecium* is a Gram-positive bacterium found in the intestines of humans and animals. It has been a focus of research due to its role in human infections, especially in hospital settings.
+*Enterococcus faecium* is a Gram-positive bacterium found in the intestines of humans and animals. It has been a focus of research due to its role in human infections, especially in hospital settings. 
+
+Methods, results and discussion parts are found in each corresponding page.
 
 
 [Home](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki)  
@@ -17,7 +19,6 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 ## PacBio Reads Genome Assembly
 
 - [Genome assembly with PacBio](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Genome-assembly-with-PacBio)
-- [PacBio Assembly Quality Control](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/PacBio-Assembly-Quality-Control)
 
 
 
@@ -37,6 +38,7 @@ _Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
 ## Annotation & Evaluation
 
 - [Pacbio Assembly Annotation](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Pacbio-assembly-annotation)
+- [PacBio Assembly Quality Control](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/PacBio-Assembly-Quality-Control)
 
 
 
