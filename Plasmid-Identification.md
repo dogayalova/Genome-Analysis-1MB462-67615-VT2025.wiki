@@ -1,6 +1,9 @@
-- For the plasmid identification, the small contigs that are not the main genome obtained from the Canu assembly were gathered in a file and BLASTed on the NCBI website with Standard Nucleotide BLAST. The organism was specified as E.faecium and under the parameter *Program Selection*, it was chosen to be optimized for Somewhat similar sequences (blastn).
+## METHODS
+
+For the plasmid identification, the small contigs that are not the main genome obtained from the Canu assembly were gathered in a file and BLASTed on the NCBI website with Standard Nucleotide BLAST. The organism was specified as E.faecium and under the parameter *Program Selection*, it was chosen to be optimized for Somewhat similar sequences (blastn).
 
 
+## RESULTS
 
 | Contig   | Description                                                | Scientific Name   | Common Name | Taxid | Max Score | Total Score | Query Cover | E Value | % Ident | Length  | Accession    |
 |----------|------------------------------------------------------------|-------------------|-------------|-------|-----------|-------------|-------------|---------|---------|---------|--------------|
@@ -14,5 +17,8 @@
 | tig9     | E. faecium strain E745 plasmid pl6, complete sequence      | E.faecium   | NA          | 1352  | 44784     | 45602       | 100%        | 0.0     | 99.87   | 65558   | CP014535.1    |
 | tig12     | E. faecium strain E745 plasmid pl6, complete sequence      | E.faecium   | NA          | 1352  | 7522      | 7522        | 100%        | 0.0     | 99.62   | 65558   | CP014535.1    |
 
+
+## DISCUSSION
+The exact plasmids as in the paper are successfully found.
 
 
