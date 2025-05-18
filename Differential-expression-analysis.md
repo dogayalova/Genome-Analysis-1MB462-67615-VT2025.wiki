@@ -126,23 +126,22 @@ There are in total 683 genes I found that exhibited significantly (q < 0.001, fo
 The volcano plot and a MA plot of the results are shown below.
 
 <img width="617" alt="Screenshot 2025-05-09 at 10 28 36" src="https://github.com/user-attachments/assets/3e35507f-a54f-4cee-a68a-47bc11d461dd" />
-
+Figure 1.
 
 ![image](https://github.com/user-attachments/assets/63719dfe-d0c5-4d7d-969c-1e2ecc2d335f)
+Figure 2.
 
 The volcano plot shows 'log2FoldChange' on the x axis and 'padj' value on the y axis with pCutoff = 0.05. The significantly differentially expressed (upregulated) genes can be clearly seen as a line on the far right-hand side. 
 
 A cleaned version with more strict cutoff values used in the paper (pCutoff = 0.001, FCcutoff = 2) is seen below. 
 
 ![image](https://github.com/user-attachments/assets/e26925f6-c805-4ab1-94b6-bb91e88b7814)
+Figure 3.
 
 
 
-
-
-
-
-
+![igv_snapshot2](https://github.com/user-attachments/assets/1a84f9d0-41e2-4808-9a1c-ff2bfb18dc3b)   
+Figure 4. Coverage plots of my RNA-seq data aligning to the assembled chromosome and plasmids are shown. The y-axis of each track represents read coverage on a log scale, and the x-axis indicates genomic position. Light blue (BHI) and orange (serum) tracks correspond to sequencing reads aligned to the assembly. A serum-induced region is highlighted as a gene cluster related to nucleotide biosynthesis (pur genes), visualized using three biological replicates. This plot replicates the original visualization from the corresponding study using my own data.
 
 
 ### INTERPRETATION
