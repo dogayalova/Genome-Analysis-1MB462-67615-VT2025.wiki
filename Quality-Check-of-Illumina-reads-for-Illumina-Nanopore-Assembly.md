@@ -1,13 +1,58 @@
-### Quality Control of Illumina Reads Before Trimming
+## METHODS  
 Before proceeding with hybrid assembly, I performed a quality check on the raw Illumina reads using FastQC. 
 
+```python
+fastqc /proj/uppmax2025-3-3/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/*\
+       --outdir /home/doya3905/Genome-Analysis-1MB462-67615-VT2025/Genome-Assembly-IlluminaNanopore/Illumina-PreFastQC
+```
 
-### Results
-For E745-1.L500_SZAXPI015146-56_1_clean.fq.gz, the FastQC report (HTML format) is available [here](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/E745-1.L500_SZAXPI015146-56_1_clean_fastqc.html).
-Below are selected screenshots from the report.
+## RESULTS
+For E745-1.L500_SZAXPI015146-56_1_clean.fq.gz, the FastQC report (HTML format) is available [here](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/E745-1.L500_SZAXPI015146-56_1_clean_fastqc.html).  
+Below are selected screenshots from the report.  
+The results are evaluated with the ideal reports and interpretations found on the [manual](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/).
+
+![Screenshot 2025-04-07 at 21 54 46](https://github.com/user-attachments/assets/c08dbaa1-0fd3-4498-948d-8db6f82588f1)   
+**Basic statistics:**
+Good in quality, regarding the GC content and no sequences were flagged as poor quality. 
+
+![Screenshot 2025-04-07 at 21 54 57](https://github.com/user-attachments/assets/fc1773e9-4caa-4363-a632-43fdff5ab008)
+![Screenshot 2025-05-18 at 19 40 45](https://github.com/user-attachments/assets/3abcf71d-79c7-4d6d-80c2-f2d3c0e9a06e)   
+**Per base sequence quality:**  
+It is better in pair 1 while it gets lower in quality towards the end of the pair 2 read.
+
+![Screenshot 2025-04-07 at 21 55 32](https://github.com/user-attachments/assets/ea265c39-8249-4837-ad1e-a8b8a31b9a11)    
+**Per tile sequence quality:**  
+The overall quality is excellent.
 
 
-### Interpretation
+![Screenshot 2025-04-07 at 21 55 46](https://github.com/user-attachments/assets/6d941649-0639-4da3-8b4f-45588dd4f4e7)   
+**Phred Score**  
+Very good score with the value of 38. It is suitable for downstream analysis. ([source](https://doi.org/10.1016/B978-0-12-816548-5.00004-6.))
+
+
+![Screenshot 2025-04-07 at 21 56 06](https://github.com/user-attachments/assets/0ba1880b-5a78-49dd-b7a5-3d1864ebf2d9)    
+**Per base sequence content:**   
+A-T and G-C contents align perfectly in a straight line, with no deviations. It also indicates no overrepresented sequences.
+
+
+![Screenshot 2025-04-07 at 21 56 22](https://github.com/user-attachments/assets/554fb309-caa4-4775-90f6-a48797491d8f)   
+**Per base GC content:**   
+GC content is perfectly around 39 as expected for E.faecium ([source]([10.1186/1471-2180-12-135](https://doi.org/10.1186/1471-2180-12-135))).
+
+
+![Screenshot 2025-04-07 at 21 56 33](https://github.com/user-attachments/assets/22931232-e8b1-4c44-90cb-bd020770b5a4)   
+**Per base N content**   
+There is no base calls with insufficient confidence, thus no substitutions to N.
+
+
+![Screenshot 2025-04-07 at 21 56 50](https://github.com/user-attachments/assets/7986e094-81b4-4fc8-9268-7941f9d3c0db)   
+**Sequence length distribution**   
+Nearly all sequences are around 90 bp long. It would give an error/warning if there were with zero length.
+![Screenshot 2025-04-07 at 21 57 04](https://github.com/user-attachments/assets/d2ad09ac-f419-41dc-affd-04129c8c8f05)
+![Screenshot 2025-04-07 at 21 57 16](https://github.com/user-attachments/assets/68b8554c-6a0e-40a0-8fe1-3f092435a023)
+![Screenshot 2025-04-07 at 21 57 28](https://github.com/user-attachments/assets/89312a3b-28bf-4e71-8ab5-cd53c9d8384c)
+
+
 The raw Illumina reads display generally good quality, with most base positions falling within acceptable Phred score ranges—especially in the early portions of the reads. However, there is a noticeable drop in quality toward the ends, particularly in the file E745-1.L500_SZAXPI015146-56_2_clean.fq.gz. This decline is a well-known characteristic of Illumina sequencing and, if left uncorrected, can increase the likelihood of sequencing errors that negatively impact downstream processes such as genome assembly and variant calling.
 
 Trimming these low-quality ends is a common strategy to improve data reliability, but it comes with a trade-off: excessive trimming can shorten the reads too much, potentially leading to the loss of valuable information—especially in regions with already limited coverage.
@@ -17,16 +62,6 @@ In the context of hybrid assemblies, where high-accuracy short reads are used to
 To account for this, I decided to perform assemblies using both trimmed and untrimmed Illumina reads, in combination with Nanopore data. This comparative approach allows for a better evaluation of how trimming impacts the overall assembly quality and ensures that the most reliable assembly outcome is achieved.
 
 
-![Screenshot 2025-04-07 at 21 54 46](https://github.com/user-attachments/assets/c08dbaa1-0fd3-4498-948d-8db6f82588f1)
-![Screenshot 2025-04-07 at 21 54 57](https://github.com/user-attachments/assets/fc1773e9-4caa-4363-a632-43fdff5ab008)
-![Screenshot 2025-04-07 at 21 55 32](https://github.com/user-attachments/assets/ea265c39-8249-4837-ad1e-a8b8a31b9a11)
-![Screenshot 2025-04-07 at 21 55 46](https://github.com/user-attachments/assets/6d941649-0639-4da3-8b4f-45588dd4f4e7)
-![Screenshot 2025-04-07 at 21 56 06](https://github.com/user-attachments/assets/0ba1880b-5a78-49dd-b7a5-3d1864ebf2d9)
-![Screenshot 2025-04-07 at 21 56 22](https://github.com/user-attachments/assets/554fb309-caa4-4775-90f6-a48797491d8f)
-![Screenshot 2025-04-07 at 21 56 33](https://github.com/user-attachments/assets/22931232-e8b1-4c44-90cb-bd020770b5a4)
-![Screenshot 2025-04-07 at 21 56 50](https://github.com/user-attachments/assets/7986e094-81b4-4fc8-9268-7941f9d3c0db)
-![Screenshot 2025-04-07 at 21 57 04](https://github.com/user-attachments/assets/d2ad09ac-f419-41dc-affd-04129c8c8f05)
-![Screenshot 2025-04-07 at 21 57 16](https://github.com/user-attachments/assets/68b8554c-6a0e-40a0-8fe1-3f092435a023)
-![Screenshot 2025-04-07 at 21 57 28](https://github.com/user-attachments/assets/89312a3b-28bf-4e71-8ab5-cd53c9d8384c)
 
 
+## DISCUSSION
