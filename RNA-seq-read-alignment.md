@@ -1,6 +1,6 @@
 ## METHODS
 
-- For both BH and Serum, original reads found on /proj/uppmax2025-3-3/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_BH were mapped to the contigs file. In the script, SAM files were also converted to BAM files and sorted. 
+For both BH and Serum, original reads found on /proj/uppmax2025-3-3/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_BH were mapped to the contigs file. In the script, SAM files were also converted to BAM files and sorted. 
 
 ```python
 # === Paths ===
@@ -30,7 +30,7 @@ do
 done
 ```
 
-- The quality of the BAM files were inspected with the following commands:
+The quality of the BAM files were inspected with the following commands:
 
 ```python
 $ samtools flagstat ERR1797969_mapped.sorted.bam
@@ -81,7 +81,7 @@ Across all six RNA-seq samples of BH and Serum, the primary mapping rates are ve
 There is a pattern in the above data that first 3 samples (Serum) have similar percentage around 98.20 while last 3 samples (BH) have a higher similar percentage of around 98.61. This indicates the very expected outcome of gene expression differences in different conditions. There are possibly some genes that are more expressed in BH medium while they are silent in Serum medium or vice versa. In addition, this difference could be due to a technical aspect. While GC content of BH samples look good, the FastQC report of Serum samples show a deviation from the theoretical GC content, which might result in low coverage.   
 
 ![image](https://github.com/user-attachments/assets/4f73829f-d2d5-43bf-a84d-a09d7b8ed18e)
-_Figure._ Average read count calculated on RStudio, using ERR1797969-ERR1797974 read data per gene.
+_Figure._ Average read counts calculated on RStudio, using ERR1797969-ERR1797974 read data per gene.
 
 The distribution of read counts per gene is highly skewed, with most genes showing low to moderate expression and a few genes, such as tuf2, exhibiting extremely high expression levels. Based on this, we can consider genes with ≥10 reads as being expressed at a minimal level. Most genes in the dataset are expressed to some degree, indicating overall transcriptome coverage is good. In addition, the number of reads with no feature detection were relatively low (around 4198810).
 
