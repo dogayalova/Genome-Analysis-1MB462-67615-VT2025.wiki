@@ -9,7 +9,7 @@ spades.py --pe1-1 /proj/uppmax2025-3-3/Genome_Analysis/1_Zhang_2017/genomics_dat
 
 I repeated the assembly using untrimmed Illumina reads alongside the same Nanopore data. Both versions of this analysis are documented and accessible through the Home page.
 
-You can check the read quality [before trimming](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Quality-Check-of-Illumina-reads-for-Illumina-Nanopore-Assembly). The QUAST report evaluating the quality of the untrimmed-read hybrid assembly is available [here](https://github.com/user-attachments/files/19679683/report.pdf).
+You can check the read quality [before trimming](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Quality-Check-of-Illumina-reads-for-Illumina-Nanopore-Assembly). The QUAST report evaluating the quality of the untrimmed-read hybrid assembly and the interpretation of the results are accessible [here](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Illumina-Nanopore-Untrimmed-Assembly-Quality-Control).
 
 ## DISCUSSION
 
