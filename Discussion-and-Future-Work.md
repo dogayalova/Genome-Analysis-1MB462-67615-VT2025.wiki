@@ -24,3 +24,5 @@ In the paper, the Celera assembler was used :
 
 ![Screenshot 2025-05-17 at 15 59 28](https://github.com/user-attachments/assets/0b2f4387-9bc3-45db-bec9-1e4205d9ba71)    
 _[Source of the image](https://uppsala.instructure.com/courses/102097/files/8488025/download?download_frd=1)_
+
+- There are in total 683 genes I found that exhibited significantly (q < 0.001, fold change in expression of >2 or <0.5 and hypothetical proteins not included) different expression between BH and heat-inactivated serum conditions. However, in the paper they found 860 genes under that condition.
