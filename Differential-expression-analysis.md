@@ -120,7 +120,7 @@ The differential expression results of the paper. Additional file 4. E745 genes 
 
 
 
-There are in total 683 genes I found that exhibited significantly (q < 0.001, fold change in expression of >2 or <0.5 and hypothetical proteins not included) different expression between BH and heat-inactivated serum conditions. However, in the paper they found 860 genes under that condition.
+There are in total 683 genes I found that exhibited significantly (q < 0.001, fold change in expression of >2 or <0.5 and hypothetical proteins not included) different expression between BH and heat-inactivated serum conditions. However, in the paper they found 860 genes under that condition. The .csv file of my filtered results is accessible here [filtered_results.csv](https://github.com/user-attachments/files/20272770/filtered_results.csv).
 
 
 The volcano plot and a MA plot of the results are shown below.
