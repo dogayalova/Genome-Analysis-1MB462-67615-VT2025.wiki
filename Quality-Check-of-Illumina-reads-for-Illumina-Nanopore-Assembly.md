@@ -8,11 +8,13 @@ fastqc /proj/uppmax2025-3-3/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/
 
 ## RESULTS
 For E745-1.L500_SZAXPI015146-56_1_clean.fq.gz, the FastQC report (HTML format) is available [here](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/E745-1.L500_SZAXPI015146-56_1_clean_fastqc.html).  
+
 Below are selected screenshots from the report.  
+
 The results are evaluated with the ideal reports and interpretations found on the [manual](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/).
 
 ![Screenshot 2025-04-07 at 21 54 46](https://github.com/user-attachments/assets/c08dbaa1-0fd3-4498-948d-8db6f82588f1)   
-**Basic statistics:**
+**Basic statistics:**   
 Good in quality, regarding the GC content and no sequences were flagged as poor quality. 
 
 ![Screenshot 2025-04-07 at 21 54 57](https://github.com/user-attachments/assets/fc1773e9-4caa-4363-a632-43fdff5ab008)
@@ -26,7 +28,7 @@ The overall quality is excellent.
 
 
 ![Screenshot 2025-04-07 at 21 55 46](https://github.com/user-attachments/assets/6d941649-0639-4da3-8b4f-45588dd4f4e7)   
-**Phred Score**  
+**Phred Score:**  
 Very good score with the value of 38. It is suitable for downstream analysis. ([source](https://doi.org/10.1016/B978-0-12-816548-5.00004-6.))
 
 
@@ -41,27 +43,35 @@ GC content is perfectly around 39 as expected for E.faecium ([source]([10.1186/1
 
 
 ![Screenshot 2025-04-07 at 21 56 33](https://github.com/user-attachments/assets/22931232-e8b1-4c44-90cb-bd020770b5a4)   
-**Per base N content**   
+**Per base N content:**   
 There is no base calls with insufficient confidence, thus no substitutions to N.
 
 
 ![Screenshot 2025-04-07 at 21 56 50](https://github.com/user-attachments/assets/7986e094-81b4-4fc8-9268-7941f9d3c0db)   
-**Sequence length distribution**   
+**Sequence length distribution:**   
 Nearly all sequences are around 90 bp long. It would give an error/warning if there were with zero length.
-![Screenshot 2025-04-07 at 21 57 04](https://github.com/user-attachments/assets/d2ad09ac-f419-41dc-affd-04129c8c8f05)
-![Screenshot 2025-04-07 at 21 57 16](https://github.com/user-attachments/assets/68b8554c-6a0e-40a0-8fe1-3f092435a023)
-![Screenshot 2025-04-07 at 21 57 28](https://github.com/user-attachments/assets/89312a3b-28bf-4e71-8ab5-cd53c9d8384c)
+
+![Screenshot 2025-04-07 at 21 57 04](https://github.com/user-attachments/assets/d2ad09ac-f419-41dc-affd-04129c8c8f05)   
+**Sequence duplication level:**   
+The low level of duplication indicates a very high level of coverage of the target sequence. There would be a warning if non-unique sequences make up more than 20% of the total. Thus, the quality is confirmed.
 
 
-The raw Illumina reads display generally good quality, with most base positions falling within acceptable Phred score ranges—especially in the early portions of the reads. However, there is a noticeable drop in quality toward the ends, particularly in the file E745-1.L500_SZAXPI015146-56_2_clean.fq.gz. This decline is a well-known characteristic of Illumina sequencing and, if left uncorrected, can increase the likelihood of sequencing errors that negatively impact downstream processes such as genome assembly and variant calling.
+![Screenshot 2025-04-07 at 21 57 16](https://github.com/user-attachments/assets/68b8554c-6a0e-40a0-8fe1-3f092435a023)   
+**Overrepresented sequences:**   
+The absence of overrepresented sequences suggests that the sequencing library is diverse and free from technical biases such as adapter contamination or PCR duplicates, which is favorable for uniform assembly coverage.
 
-Trimming these low-quality ends is a common strategy to improve data reliability, but it comes with a trade-off: excessive trimming can shorten the reads too much, potentially leading to the loss of valuable information—especially in regions with already limited coverage.
-
-In the context of hybrid assemblies, where high-accuracy short reads are used to correct long-read errors, maintaining a balance between quality and read length is crucial. Over-trimming could reduce the effectiveness of the polishing step, while under-trimming could propagate sequencing errors into the final assembly.
-
-To account for this, I decided to perform assemblies using both trimmed and untrimmed Illumina reads, in combination with Nanopore data. This comparative approach allows for a better evaluation of how trimming impacts the overall assembly quality and ensures that the most reliable assembly outcome is achieved.
-
-
+![Screenshot 2025-04-07 at 21 57 28](https://github.com/user-attachments/assets/89312a3b-28bf-4e71-8ab5-cd53c9d8384c)  
+**Adapter content:**   
+Indicates that the adapters were removed successfully from the reads and it is ready for downstream analysis. 
 
 
 ## DISCUSSION
+
+The raw Illumina reads display excellent quality. Only problem could be the drop in quality toward the ends, particularly at the second pairs of reads, such as in E745-1.L500_SZAXPI015146-56_2_clean.fq.gz. This decline is a well-known characteristic of Illumina sequencing and, if left uncorrected, can increase the likelihood of sequencing errors that negatively impact downstream processes such as genome assembly and variant calling.
+
+Trimming these low-quality ends is a common strategy to improve data reliability, but it comes with a trade-off. Excessive trimming can shorten the reads too much, potentially leading to the loss of valuable information. 
+
+In the context of hybrid assemblies, where high-accuracy short reads (Illumina) are used to correct long-read (Nanopore) errors, maintaining a balance between quality and read length is crucial. Over-trimming could reduce the effectiveness of the polishing step, while under-trimming could propagate sequencing errors into the final assembly.
+
+To account for this and since the read qualities are already ideal, I decided to perform assemblies using both trimmed and untrimmed Illumina reads, in combination with Nanopore data. This comparative approach allows for a better evaluation of how trimming impacts the overall assembly quality and ensures that the most reliable assembly outcome is achieved.
+
