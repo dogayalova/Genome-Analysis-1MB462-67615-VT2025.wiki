@@ -24,9 +24,16 @@ NOTE: The sam pre-fastqc file was used the check quality of both untrimmed (ex:E
 
 
 ## PRE-QUALITY CHECK WITH FASTQC
-All folders are accessible here:
 
+### METHODS
 
+```python
+fastqc --outdir /home/doya3905/Genome-Analysis-1MB462-67615-VT2025/results/RNA/PreFastQC-RNA-seq_Serum \
+/proj/uppmax2025-3-3/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_Serum/untrimmed/*
+
+```
+
+### RESULTS
 
 ![Screenshot 2025-05-15 at 11 09 22](https://github.com/user-attachments/assets/cab234ab-b59b-4df2-a85b-8f64bdc69d31)
 ![Screenshot 2025-05-15 at 11 09 55](https://github.com/user-attachments/assets/3655c532-6599-4bcb-9601-61b27023ae7c)  
@@ -39,7 +46,7 @@ All samples passed basic quality thresholds and concerning patterns were not det
 ![Screenshot 2025-05-15 at 11 14 10](https://github.com/user-attachments/assets/98cb7945-bc6b-46b5-82a9-006f624bccca)    
 **Average Read Quality (Phred Scores)**  
 
-Read consistently give high Phred scores averaging 38 which is excellent quality for reliable variant calling and expression quantification.
+Read consistently give high Phred scores averaging 38 which is excellent quality for reliable variant calling and expression quantification for E.faecium. 
 
 
 ![Screenshot 2025-05-15 at 11 29 56](https://github.com/user-attachments/assets/61e39ea9-c553-48b9-bf4c-fb98f4f1d0ff)   
@@ -115,6 +122,16 @@ It’s important to note that these flags are not critical errors like poor per 
 ```
 
 ## POST-QUALITY CHECK WITH FASTQC
+
+### METHODS
+
+```python
+
+fastqc --outdir /home/doya3905/Genome-Analysis-1MB462-67615-VT2025/results/RNA/PostFastQC-RNA-seq_Serum \
+/home/doya3905/Genome-Analysis-1MB462-67615-VT2025/results/RNA/Serum-Trimmed/*
+```
+
+### RESULTS
 
 The post-trimming FastQC results were nearly identical to pre-trimming metrics, suggesting:
 
