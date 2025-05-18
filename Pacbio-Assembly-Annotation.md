@@ -1,8 +1,12 @@
+## METHODS
+
 In the analysis, I specified genus and species in the command. 
 
 ```python
 prokka --outdir ${OUTPUT_DIR}/prokka --prefix pacbio_assembly --genus Enterococcus --species faecium ${GENOME_FILE} 
 ```
+
+## RESULTS
 
 Prokka performs both structural and functional annotation of prokaryotic genomes and produces corresponding output files. Structural annotation results, such as feature locations and sequences, are provided in files like .gff (GFF3), .fna (nucleotide sequences), .ffn (gene sequences), and .sqn (Sequin file). Functional annotations, indicating the predicted roles of genes and proteins, are given in .faa (protein sequences), .tbl (functional table), and .txt (summary report). Some files, like .gbk (GenBank) and .gff, combine both structural information and functional annotations.
 
@@ -35,4 +39,8 @@ tmRNA: 1
 
 The results were nearly identical. Only difference was that I found 3 more contigs and consequently higher number of CDS. 
 
-Artemis visualization of the annotation can be seen under the [Visualization](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Visualization) link. 
+![Visualization of Prokka Annotation of PacBio Assembly on Artemis](https://github.com/user-attachments/assets/3e1b707e-438f-4634-afb5-8a7a54f96821)
+Figure 1.Artemis visualization of the annotation.
+
+
+## INTERPRETATION
