@@ -1,28 +1,8 @@
-# Synteny Comparison for PacBio Assembly, E.faecium vs. E.faecalis using MUMmer Dotplot
+## METHODS
+
 - Preview of the script for running the analysis:
 
 ```python
-#!/bin/bash
-#SBATCH -A uppmax2025-3-3
-#SBATCH -M snowy
-#SBATCH -p core
-#SBATCH -n 1
-#SBATCH -t 01:00:00
-#SBATCH -J synteny_mummer
-#SBATCH -o synteny.out
-#SBATCH -e synteny.err
-#SBATCH --mail-user=dogayalova@gmail.com
-#SBATCH --mail-type=ALL
-
-
-module load bioinfo-tools
-module load MUMmer/4.0.0rc1
-
-QUERY_GENOME="/home/doya3905/Genome-Analysis-1MB462-67615-VT2025/results/Genome-Assembly-PacBio/Prokka-Annotation/prokka/pacbio_assembly.fna"     
-REF_GENOME="/home/doya3905/Genome-Analysis-1MB462-67615-VT2025/results/Genome-Assembly-PacBio/Synteny-Comparison/Efaecalis.fna"      
-
-
-OUT_PREFIX="faecium_vs_faecalis"
 
 # Step 1: Align genomes
 nucmer --prefix=$OUT_PREFIX $REF_GENOME $QUERY_GENOME
@@ -33,4 +13,13 @@ delta-filter -1 ${OUT_PREFIX}.delta > ${OUT_PREFIX}.filtered.delta
 # Step 3: Create dot plot
 mummerplot --png --layout -p $OUT_PREFIX ${OUT_PREFIX}.filtered.delta
 ```
-- The synteny dot plot can be accessed from the link [Visualization](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Visualization).
+
+## RESULTS
+
+![Synteny Comparison with MUMmer dotplot, E faecium vs  E faecalis](https://github.com/user-attachments/assets/9f5b4d25-0da9-4438-b06a-e639ece741f8)
+
+Figure 1. Synteny Comparison with MUMmer dotplot, E faecium vs  E faecalis.
+
+## DISCUSSION
+
+Since I haven't specified "circular genome" while performing the assembly with Canu, it is treated as a linear genome in MUMmer Dotplot. Thus, it didn't produce any meaningful results. Even when compared with the reference genome ([E.faecium vs. E.faecium MUMmer Dotplot](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/PacBio-Assembly-Quality-Control)), it failed to produce a linear plot. 
