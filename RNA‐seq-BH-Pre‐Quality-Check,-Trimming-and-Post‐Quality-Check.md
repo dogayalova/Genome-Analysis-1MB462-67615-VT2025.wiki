@@ -1,4 +1,15 @@
 ## PRE-QUALITY CHECK WITH FASTQC
+
+### METHODS
+
+```python
+
+fastqc --outdir /home/doya3905/Genome-Analysis-1MB462-67615-VT2025/results/RNA/PreFastQC-RNA-seq_BH \
+/proj/uppmax2025-3-3/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_BH/*
+```
+
+### RESULTS
+
 All BH samples (ERR1797974, ERR1797973, and ERR1797972) showed consistent warnings/flags in FastQC reports:
 
 
@@ -41,8 +52,16 @@ ILLUMINACLIP:/sw/bioinfo/trimmomatic/0.39/rackham/adapters/TruSeq3-PE.fa:2:30:10
     LEADING:3 TRAILING:3 SLIDINGWINDOW:4:20 MINLEN:50
 ```
 
-## POST-QUALITY CHECK WITH FASQC
+## POST-QUALITY CHECK WITH FASTQC
 
+### METHODS
+
+```python
+fastqc --outdir /home/doya3905/Genome-Analysis-1MB462-67615-VT2025/results/RNA/PostFastQC-RNA-seq_BH \
+/home/doya3905/Genome-Analysis-1MB462-67615-VT2025/results/RNA/BH-Trimmed/*
+```
+
+### RESULTS
 The quality check results after trimming were nearly identical to the pre-trimming FastQC results. This outcome is expected, as the Sequence Length Distribution plot in the FastQC report shows that all reads already start at 100 bp. This indicates that the raw reads were likely clean, adapter-free, and of full length to begin with, meaning the trimming step didn’t have much to remove. As a result, adjusting the MINLEN:50 parameter had no effect—since no reads were shorter than that threshold in the first place.
 
 Downstream analysis will be performed with the untrimmed reads.
