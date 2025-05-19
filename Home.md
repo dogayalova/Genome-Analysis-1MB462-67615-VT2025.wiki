@@ -1,6 +1,6 @@
 # Welcome to Project 1 Wiki!
 ![image](https://github.com/user-attachments/assets/46b31b8d-9333-42d0-bce6-65f34b155d15)
-_Source: https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/_
+_[Source](https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/)_
 
 *Enterococcus faecium* is a Gram-positive bacterium found in the intestines of humans and animals. It has been a focus of research due to its role in human infections, especially in hospital settings. 
 
