@@ -1,24 +1,42 @@
 To get a 5:  
 
 Reads quality control
+
 1. How is the quality of your data?
 
+Results and interpretation can be found [here](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Quality-Check-of-Illumina-reads-for-Illumina-Nanopore-Assembly). The raw Illumina reads display excellent quality. Only problem could be the drop in quality toward the ends, particularly at the second pairs of reads, such as in E745-1.L500_SZAXPI015146-56_2_clean.fq.gz.
 
 2. How important is read preprocessing for downstream analyses and why?
 
-It changes the quality of the assembly completely. In my Illumina/Nanopore assembly, I trimmed the reads too short that the reads were in worse quality after trimming, and the resulting assembly didn't produce a large contig for the big genome but produced many small contigs. 
+It changes the quality of the assembly completely. In my Illumina/Nanopore assembly, I trimmed the reads too short that the reads were in worse quality after trimming, and the resulting assembly was fragmented, meaning it didn't produce a large contig for the big genome but produced many small contigs. 
 
 3. What can generate the “fails” in FastQC that you observe in your data? Can these cause any problems during subsequent analyses?
 
-For my Illumina trimmed reads, Sequence Length Distribution was the main erroneous feature. The reason for that was reads were trimmed unevenly that reads are a mixture of varying lengths.
+For my Illumina trimmed reads, Sequence Length Distribution was the main erroneous feature. The reason for that was the trimming step eliminated all variations of lengths in the reads, and all reads were uniformly 90 bp long. However, the primary concern was with the R2 reads, which showed a clear decline in quality. For R2 reads, modules like per tile sequence quality, per sequence GC content, overrepresented sequences, and per sequence quality scores flagged additional warnings/errors. These likely stem from the relatively harsh trimming parameters—particularly MINLEN=36—which may have led to the loss of shorter but potentially valuable reads and introduced imbalances in sequence composition. This analysis clearly illustrates the delicate balance between cleaning the data and preserving biological information. Trimming too much can compromise read depth and coverage, especially in hybrid assemblies where short reads play a key role in polishing.
 
 Reads preprocessing 
 
 4. How many reads have been discarded after trimming?
+
+From trim.err file:
+```
+Input Read Pairs: 1666667 
+Both Surviving: 1594759 (95.69%) 
+Forward Only Surviving: 70803 (4.25%) 
+Reverse Only Surviving: 432 (0.03%) 
+Dropped: 673 (0.04%)
+```
+Thus, 673 reads have been discarded.
+
+
 5. How can this affect your future analyses and results?
+
+Discarding too many reads after trimming can negatively impact downstream analyses by reducing read coverage, which may lead to missing low-abundance genes or transcripts. It can also affect the accuracy of gene expression quantification, decrease statistical power, and introduce bias during normalization. This, in turn, may reduce the reliability and biological relevance of the results.
+
 6. How is the quality of your data after trimming?
 
-Paired ones were poor in Sequence Length Distribution quality and unpaired ones were poor in quality for every single feature. 
+Paired ones were poor in Sequence Length Distribution quality and unpaired ones were poor in quality for every single feature. so it was worse.  
+
 
 7. What quality threshold did you choose for the leading/trailing/sliding window parameters, and why? 
 
