@@ -147,7 +147,7 @@ _Figure 3._ A cleaned version of the volcano plot with more strict cutoff values
 
 
 ![igv_snapshot2](https://github.com/user-attachments/assets/1a84f9d0-41e2-4808-9a1c-ff2bfb18dc3b)   
-_Figure 4._ Coverage plots of my RNA-seq data aligning to the assembled chromosome and plasmids are shown. The y-axis of each track represents read coverage on a log scale, and the x-axis indicates genomic position. Light blue (BHI) and orange (serum) tracks correspond to sequencing reads aligned to the assembly. A serum-induced region is highlighted as a gene cluster related to nucleotide biosynthesis (pur genes), visualized using three biological replicates. This plot replicates the original visualization from the corresponding study using my own data.
+_Figure 4._ Coverage plots of my RNA-seq data aligning to the assembled chromosome and plasmids are shown. The y-axis of each track represents read coverage on a log scale, and the x-axis indicates genomic position. Light blue (BHI) and orange (serum) tracks correspond to sequencing reads aligned to the assembly. A serum-induced region is highlighted as a gene cluster related to nucleotide biosynthesis (pur genes), visualized using three biological replicates. This plot replicates the original visualization from the corresponding study using my own data. Made with IGV.
 
 
 <img width="703" alt="Screenshot 2025-05-19 at 11 56 42" src="https://github.com/user-attachments/assets/1ef960da-1ae6-44a8-8d5f-cd1752055e2a" />    ,
