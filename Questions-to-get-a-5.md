@@ -1,6 +1,4 @@
-To get a 5:  
-
-Reads quality control
+_Reads quality control_
 
 1. How is the quality of your data?
 
@@ -14,7 +12,7 @@ It changes the quality of the assembly completely. In my Illumina/Nanopore assem
 
 For my Illumina trimmed reads, Sequence Length Distribution was the main erroneous feature. The reason for that was the trimming step eliminated all variations of lengths in the reads, and all reads were uniformly 90 bp long. However, the primary concern was with the R2 reads, which showed a clear decline in quality. For R2 reads, modules like per tile sequence quality, per sequence GC content, overrepresented sequences, and per sequence quality scores flagged additional warnings/errors. These likely stem from the relatively harsh trimming parameters—particularly MINLEN=36—which may have led to the loss of shorter but potentially valuable reads and introduced imbalances in sequence composition. This analysis clearly illustrates the delicate balance between cleaning the data and preserving biological information. Trimming too much can compromise read depth and coverage, especially in hybrid assemblies where short reads play a key role in polishing.
 
-Reads preprocessing 
+_Reads preprocessing_
 
 4. How many reads have been discarded after trimming?
 
@@ -43,7 +41,7 @@ As discussed above in question 3, the paired reads showed poor quality in the Se
  I followed the standard protocol in the Trimmomatic manual. Parameters are: ILLUMINACLIP:TruSeq3-PE.fa:2:30:10 LEADING:3
 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36. This resulted in a dramatic trim, so the original reads were better in quality and the assembly was created with those. However, Illumina assembly quality was not as good as the PacBio assembly, so the downstream analysis were performed on the latter one. 
 
-Genome and Metagenome Assembly
+_Genome and Metagenome Assembly_
  
 8. What are the k-mers? What are the problems and benefits of choosing a
 small or a large k-mer?
@@ -56,7 +54,7 @@ assembly. What is this step doing?
 Read-correction aims to correct the raw PacBio and/or Nanopore long reads errors before the assembly by identifying the overlapping consensus sequence. In the step before read-correction, the Canu assembler computes overlaps. In read-correction step, low quality parts of the reads are replaced with consensus sequences computed in the previous step. After that, the read trimming task trims the reads by comparing them with the consensus sequences and deciding on the parts to trim/keep on the read so that only high quality parts will remain.
 [source](https://canu.readthedocs.io/en/latest/tutorial.html)
 
-Annotation
+_Annotation_
  
 10. How many features of each kind are detected in your contigs? Do you detect
 the same number of features as the authors? How do they differ?
@@ -92,16 +90,16 @@ How would you tackle that problem?
 
 In my annotation, 1361 genes were labelled as 'hypothetical protein', indicating that no functional information was found in databases like UniProtKB/Swiss-Prot, NCBI nr, or Pfam. This is common for poorly characterized genes, especially from plasmids or strain-specific regions. To refine these annotations, tools like InterProScan (Pfam, SMART), EggNOG-mapper, or BLASTp searches against NCBI nr could be used. Advanced methods like AlphaFold structure prediction may also help to find potential functions.
 
-Binning evaluation 
+_Binning evaluation_
  
 12. What is the difference between the estimates of “contamination” and “heterogeneity”?
 13. Is it useful to have a rough ID of your assembled genome? Why?  
 
-Homology search  
+_Homology search_
 
 14. What is the e-value and the bitscore? How do they relate to your database’s size? Do we expect low or high values of e-values and bitscores for the best blast matches?  
 
-Mapping  
+_Mapping_  
 
 15. What can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
 
@@ -111,7 +109,7 @@ mRNA reads may fail to map to chromosomal genes due to assembly errors, incomple
 
 First, they might come from intergenic regions, non-coding RNAs, or novel genes that are not annotated. Additionally, sequencing errors and contaminants (plasmids, phages, other species) can prevent correct alignment. The impact also depends on the type of sequencing data. In RNA-seq, reads are expected to align mostly to expressed genes, but some reads will map to unannotated transcribed regions or noise. In genomic DNA sequencing (WGS), reads should cover the entire genome, including intergenic regions, so non-gene alignments are expected and normal.
 
-Expression analyses  
+_Expression analyses_
 
 17. What effect and implications does the p-value selection have on the expression results?
 
