@@ -2,7 +2,7 @@
 
 ### METHODS
 
-In the paper, RNA-seq libraries were prepared using the ScriptSeq Complete Kit (Bacteria). This kit employs a strand-specific protocol that retains the directionality of the original RNA transcripts. Thus, to accurately count reads with HTSeq while considering strand specificity, I tried setting the --stranded parameter to reverse. Also used flags in the htseq-count command to specify other parameters. Moreover, I converted pacbio_assembly.gff to .gtf format with AGAT. Also, I had problems with disc space, so I had to direct the out and err files to the OUTDIR. This approach resulted in low quality (low no-feature count) and I had to fix this code. 
+HTSeq was used to count the number of reads mapping to genomic features. In the paper, RNA-seq libraries were prepared using the ScriptSeq Complete Kit (Bacteria). This kit employs a strand-specific protocol that retains the directionality of the original RNA transcripts. Thus, to accurately count reads with HTSeq while considering strand specificity, I tried setting the --stranded parameter to reverse. Also used flags in the htseq-count command to specify other parameters. Moreover, I converted pacbio_assembly.gff to .gtf format with AGAT. Also, I had problems with disc space, so I had to direct the out and err files to the OUTDIR. This approach resulted in low quality (low no-feature count) and I had to fix this code. 
 
 Next, I fixed the code and got it to work properly. I used the original .gff file from the prokka annotation and set the strand to yes. 
 
@@ -77,7 +77,7 @@ The use of tufA as a housekeeping control in the paper provides a biological ben
 
 ## METHODS
 
-Next, I did DESeq2 to the HTSeq count results. I used an R script for this. Also, I plotted a volcano and a MA plot. The code can be found [here](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/blob/main/code/deseq2_analysis.R).
+Next, I performed DESeq2 analysis with the HTSeq count results to analyze which genes are significantly up- or downregulated between different experimental conditions. I used an R script for this. Also, I plotted a volcano and a MA plot. The code can be found [here](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/blob/main/code/deseq2_analysis.R).
 
 The p value is chosen as 0.05 for selecting significant genes. It is a sensitive parameter since a strict threshold (p < 0.01) reduces false positives but may miss true differences (false negatives). A looser threshold (p < 0.05 or p < 0.1) increases sensitivity but risks including false positives. At this point, multiple testing correction (FDR-adjusted p-values) is essential to control false discovery because the chosen p-value cutoff directly affects the number of significant genes reported and how biologically meaningful the results are. In that sense, DESeq2 performs multiple testing correction using the Benjamini-Hochberg method by default and reports the adjusted p-values (padj) which reflects false discovery rate (FDR) control across all tested genes. The volcano plot below is created using padj values, and the upregulated/downregulated genes list is created regarding primarily log2FoldChange values and then padj values. 
 
