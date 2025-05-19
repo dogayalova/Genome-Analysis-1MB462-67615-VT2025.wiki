@@ -62,7 +62,27 @@ According to the MUMmer dotplot results, several diagonal lines indicate exact m
 
 14. Do you think your assembly is better/worse than the public one?
 
-Regarding the [quality](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/PacBio-Assembly-Quality-Control), I can say it is a good assembly. Although my assembly has fewer contigs, the lack of polishing with shorter reads and not specifying circularization may affect its completeness and accuracy compared to theirs.
+Public one:    
+
+<img width="663" alt="Screenshot 2025-05-16 at 17 49 43" src="https://github.com/user-attachments/assets/601905b9-c553-4541-8def-3c0e98b164f9" />
+
+My results:
+
+```python
+[doya3905@rackham3 Canu-Assembly]$ grep ">" E745.contigs.fasta 
+>tig00000001 len=2762476 reads=10775 class=contig suggestRepeat=no suggestBubble=no suggestCircular=no trim=0-2762476
+>tig00000002 len=199383 reads=580 class=contig suggestRepeat=no suggestBubble=no suggestCircular=no trim=0-199383
+>tig00000003 len=22773 reads=36 class=contig suggestRepeat=no suggestBubble=no suggestCircular=no trim=0-22773
+>tig00000004 len=14735 reads=7 class=contig suggestRepeat=no suggestBubble=no suggestCircular=no trim=0-14735
+>tig00000005 len=40014 reads=124 class=contig suggestRepeat=no suggestBubble=no suggestCircular=yes trim=5972-38394
+>tig00000006 len=15014 reads=14 class=contig suggestRepeat=no suggestBubble=yes suggestCircular=no trim=0-15014
+>tig00000007 len=16045 reads=9 class=contig suggestRepeat=no suggestBubble=no suggestCircular=yes trim=2415-13170
+>tig00000008 len=15429 reads=21 class=contig suggestRepeat=no suggestBubble=no suggestCircular=yes trim=3410-12727
+>tig00000009 len=24949 reads=28 class=contig suggestRepeat=no suggestBubble=no suggestCircular=no trim=0-24949
+>tig00000012 len=4226 reads=6 class=contig suggestRepeat=no suggestBubble=no suggestCircular=no trim=0-4226
+```
+
+Regarding the [quality](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/PacBio-Assembly-Quality-Control), the assembly can be considered good. The largest contig, covering the 2.7 Mbp chromosome, is present in both my results and the original paper. However, the absence of polishing with short reads and the omission of circularization may have affected the assembly’s completeness and accuracy. Additionally, while I successfully identified the [plasmids](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Plasmid-Identification), there were discrepancies in plasmid contig lengths between my assembly and theirs. 
 
 
 _Annotation_
@@ -73,6 +93,7 @@ Structural annotation aims to define the structural elements like introns,exons,
 
 19. What types of features are detected by the software? Would you trust the prediction of some features over others and why?  
 
+```
 organism: Enterococcus faecium strain 
 contigs: 10
 bases: 3115044
@@ -80,6 +101,7 @@ CDS: 3093
 rRNA: 18
 tRNA: 70
 tmRNA: 1
+```
 
 Generally, predictions for rRNA and tRNA genes tend to be very reliable because these regions are highly conserved and have distinct sequence patterns. CDS predictions can be more variable since they depend on gene models and homology, and sometimes small or novel genes might be missed or wrongly predicted. So, I would trust rRNA and tRNA predictions more confidently, while CDS predictions may need further validation.
 
