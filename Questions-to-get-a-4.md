@@ -25,9 +25,11 @@ From PacBio Assembly report: Histogram of raw reads, [CORRECTION/READS], [CORREC
 
 6. What intermediate steps generate informative output about the assembly?
 
+During genome assembly with Canu, intermediate steps that generate informative outputs include read correction, read trimming, and unitigging. Canu produces several important files during the assembly process that provide informative outputs. These include correctedReads.fasta.gz (corrected reads), trimmedReads.fasta.gz (trimmed high-quality reads), contigs.fasta (final assembled contigs), and unassembled.fasta (reads that didn’t assemble). There are also layout files like contigs.layout.tigInfo and contigs.layout.readToTig, which describe how reads are organized into contigs. Additionally, log files (canu.out, canu.err) and a detailed report file help track the assembly progress and quality at each stage.
+
 7. How many contigs do you expect? How many do you obtain?
 
-In the paper, they found 15 contigs including one contig covering the entire 2.77 Mbp chromosome. They obtained this result by using PacBio reads with Calera assembler, polished with Illumina reads using BWA with default parameters for indexing and BWA MEM algorithm with-M option. I obtained 10 contigs including the large contig covering the entire chromosome. I used Canu with PacBio reads, but haven't performed the polishing step. Also, in the script, I didn't specify the tag for circularized genome. 
+In the paper, they found 15 contigs including one contig covering the entire 2.77 Mbp chromosome. They obtained this result by using PacBio reads with Celera assembler, polished with Illumina reads using BWA with default parameters for indexing and BWA MEM algorithm with-M option. I obtained 10 contigs including the large contig covering the entire chromosome. I used Canu with PacBio reads, but haven't performed the polishing step. Also, in the script, I didn't specify the tag for circularized genome. 
 
 
 8. What are “contigs”, “unitigs” and “scaffolds”?  
@@ -55,9 +57,12 @@ _Assembly evaluation_.
 3-N50. It evaluates if the assembly is too fragmented or long enough. The N50 names comes from the technique that the ordered (short to long) fragments are add up until half of the genome size is reached. 
 
 13. How does your assembly compare with the reference assembly? What could have caused the differences?  
-According to the MUMmer dotplot result, some diagonal lines can be seen which indicated exact matches. The difference might be because of some errors in the G-C rich regions, repetitive sequences, Canu assembly algorithm limitations, and mostly because of the reference genome was sequenced by Oxford Nanopore MiniION and assembled with Unicycler, which are different techniques then we used (PacBio reads with Canu assembler). 
+
+According to the MUMmer dotplot results, several diagonal lines indicate exact matches between the assemblies. Differences observed may be due to errors in GC-rich regions, repetitive sequences, and limitations of the Canu assembly algorithm. Additionally, the reference genome was sequenced using Oxford Nanopore MinION and assembled with Unicycler which is a different technologies from the PacBio reads and Canu assembler used in my analysis. Despite these differences, the largest contig and plasmids are present in my assembly with nearly identical lengths, and the overall quality scores are high.
 
 14. Do you think your assembly is better/worse than the public one?
+
+Regarding the [quality](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/PacBio-Assembly-Quality-Control), I can say it is a good assembly. Although my assembly has fewer contigs, the lack of polishing with shorter reads and not specifying circularization may affect its completeness and accuracy compared to theirs.
 
 
 _Annotation_
@@ -68,13 +73,23 @@ Structural annotation aims to define the structural elements like introns,exons,
 
 19. What types of features are detected by the software? Would you trust the prediction of some features over others and why?  
 
+organism: Enterococcus faecium strain 
+contigs: 10
+bases: 3115044
+CDS: 3093
+rRNA: 18
+tRNA: 70
+tmRNA: 1
+
+Generally, predictions for rRNA and tRNA genes tend to be very reliable because these regions are highly conserved and have distinct sequence patterns. CDS predictions can be more variable since they depend on gene models and homology, and sometimes small or novel genes might be missed or wrongly predicted. So, I would trust rRNA and tRNA predictions more confidently, while CDS predictions may need further validation.
+
 20. Why is it more difficult to do the functional annotation in eukaryotic genomes?
 
 Because eukaryotic genomes are more complex with introns, exons, regulatory regions and low gene density in their genomes. Also, events like alternative splicing and post translational modifications make the prediction harder since they don't only depend on the genome. 
 
 21. How can you evaluate the quality of the obtained functional annotation?  
 
-We can check the results by comparing with the databases like UniProt or Pfam (Prokka uses these databases for annotation). Low hypothetical proteins indicate a good annotation. 
+We can evaluate the annotation by comparing results with databases like UniProt or Pfam, which Prokka uses for its predictions. Tools such as BUSCO and BLAST help assess completeness and accuracy. A low number of hypothetical proteins usually indicates a high-quality annotation.
 
 _Homology search_
 
@@ -92,6 +107,7 @@ tblastx – Translates both the nucleotide query and nucleotide database into pr
 
 
 23. How relevant is the output format that you choose?  
+
 
 
 _Mapping_
