@@ -17,12 +17,19 @@ The read trimming task will use overlapping reads to decide what regions of each
 The unitig construction task finds sets of overlaps that are consistent, and uses those to place reads into a multialignment layout. The layout is then used to generate a consensus sequence for the unitig.
 ````
 
-In the paper, the Celera assembler was used :
+In the paper, the Celera Assembler was used for the assembly of PacBio reads. Celera and Canu share a common origin—Canu is actually a successor of the Celera Assembler, optimized for handling long-read sequencing technologies like PacBio and Oxford Nanopore. While both pipelines follow a similar structure of overlap-layout-consensus (OLC), Canu introduces improved error correction, adaptive trimming, and more sophisticated repeat handling specifically tailored for noisy long reads.
+
+Unlike Canu, Celera may require more manual parameter tuning and is less automated in terms of read correction and trimming. Canu, on the other hand, integrates these steps into a streamlined workflow, providing corrected, trimmed, and assembled reads with minimal user intervention.
+
+Therefore, although both assemblers are capable of producing high-quality assemblies, Canu’s improvements allow for more robust handling of long-read data with better error tolerance—making it a natural evolution from Celera for modern datasets.
+
+These differences between the assemblers could explain why my assembly resulted in a different number of contigs, as Canu handles correction and trimming differently than Celera.
 
 ## RNA MAPPING AND DIFFERENTIAL EXPRESSION
-- The RNA reads were mapped to the assembled genome for differential expression analysis. I would argue that since our reads are paired-ended, aligning them to the transcriptome instead of the genome could give a more accurate/higher precision result. Because the second end of paired ends are harder to align to the genome.   
+- The RNA reads were mapped to the assembled genome for differential expression analysis. I would argue that since our reads are paired-end, aligning them to the transcriptome rather than the genome could improve mapping accuracy and precision, especially for reads that span exon junctions or contain sequencing artifacts. The second end of paired reads is often harder to align directly to the genome, and transcriptome mapping could help in resolving these alignments more effectively.
 
 ![Screenshot 2025-05-17 at 15 59 28](https://github.com/user-attachments/assets/0b2f4387-9bc3-45db-bec9-1e4205d9ba71)    
 _[Source of the image](https://uppsala.instructure.com/courses/102097/files/8488025/download?download_frd=1)_
 
-- There are in total 683 genes I found that exhibited significantly (q < 0.001, fold change in expression of >2 or <0.5 and hypothetical proteins not included) different expression between BH and heat-inactivated serum conditions. However, in the paper they found 860 genes under that condition.
+- I used BWA-MEM for mapping, which is a general-purpose aligner optimized for longer reads and genomic DNA. The original paper used Rockhopper, which is designed specifically for bacterial RNA-seq and can better handle operons, small RNAs, and UTRs. This difference in tools may partly explain the discrepancy in the number of differentially expressed genes identified: I found 683 genes (q < 0.001, fold change >2 or <0.5, excluding hypothetical proteins), whereas the paper reported 860 genes. Using Rockhopper might increase sensitivity for bacterial gene expression nuances and could be explored in future analyses to improve gene expression detection accuracy.
+
