@@ -146,7 +146,7 @@ There are in total 683 genes I found that exhibited significantly (q < 0.001, fo
 
 <img width="617" alt="Screenshot 2025-05-09 at 10 28 36" src="https://github.com/user-attachments/assets/3e35507f-a54f-4cee-a68a-47bc11d461dd" />    
 
-_Figure 1._ The MA Plot.
+_Figure 1._ The MA Plot. The y axis shows the log fold change between two conditions (how much a gene’s expression goes up or down). The x axis shows the average expression level of a gene across those conditions. Genes that are differentially expressed, those that stand out far from the middle line (where log fold change is zero) are genes with significant changes. The MA plot also shows if there’s any bias related to expression level, for example if low-expressed genes behave differently.
 
 ![image](https://github.com/user-attachments/assets/63719dfe-d0c5-4d7d-969c-1e2ecc2d335f)  
 _Figure 2._ The volcano plot shows 'log2FoldChange' on the x axis and 'padj' value on the y axis with pCutoff = 0.05. The significantly differentially expressed (upregulated) genes can be clearly seen as a line on the far right-hand side. 
