@@ -168,7 +168,8 @@ _Figure 5._ Results of the transcriptome analysis of E. faecium E745 in the pape
 
 ### DISCUSSION
 
-The same upregulated genes were obtained from the analysis. Almost all of these genes belong to the pur family. The pur family is known to...  
+The same set of upregulated genes was identified in my analysis, with the majority belonging to the pur gene family. The pur family encodes enzymes involved in the de novo purine biosynthesis pathway, which is crucial for the synthesis of nucleotides required for DNA and RNA production. Given that E. faecium must adapt to nutrient-limited and stressful environments such as serum, the upregulation of purine biosynthesis genes likely reflects a metabolic adjustment to support increased nucleotide demand for survival and growth under these conditions.
 
-The least differentially expressed gene (still significant) is lacC_1 in both my results and in the paper's. The function of lacC_1 is...
+The gene lacC_1 was the least differentially expressed gene (yet still significant) in both my results and those reported in the paper. lacC_1 encodes an enzyme involved in lactose catabolism, specifically in the breakdown of lactose derivatives. Its significant downregulation (largest negative log2 fold change) in serum suggests a reduced reliance on lactose metabolism when E. faecium is exposed to serum, where alternative carbon sources may predominate.
 
+From a methodological standpoint, my top differentially expressed genes within the pur family differed slightly from the original study. I identified purS, purQ, and purC as the most significantly upregulated, while the original study highlighted purL, purM, and purH, which appeared subsequently in my ranked list. These discrepancies likely arise from the use of different computational pipelines; I employed BWA for read alignment and Canu for genome assembly, whereas the paper used Rockhopper and Celera, respectively. Differences in algorithmic approaches can affect read mapping accuracy, assembly contiguity, and downstream gene expression quantification, thereby influencing differential expression results.
