@@ -35,7 +35,7 @@ Discarding too many reads after trimming can negatively impact downstream analys
 
 6. How is the quality of your data after trimming?
 
-Paired ones were poor in Sequence Length Distribution quality and unpaired ones were poor in quality for every single feature. so it was worse.  
+As discussed above in question 3, the paired reads showed poor quality in the Sequence Length Distribution, while the unpaired reads performed poorly across all quality metrics, making their overall quality worse. 
 
 
 7. What quality threshold did you choose for the leading/trailing/sliding window parameters, and why? 
@@ -84,9 +84,6 @@ tRNA: 71
 tmRNA: 1
 
 ```
-
-
-<img width="663" alt="Screenshot 2025-05-16 at 17 49 43" src="https://github.com/user-attachments/assets/601905b9-c553-4541-8def-3c0e98b164f9" />
 
 My results are extremely similar to the paper's results. However, I have 3 more contigs detected, and consequently a little increased CDS number.
 
