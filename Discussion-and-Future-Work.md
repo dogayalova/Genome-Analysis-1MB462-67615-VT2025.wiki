@@ -2,7 +2,7 @@
 
 - While running the Canu assembly, k-mer size could be specified. 
 
-- Canu can be used to use PacBio reads polished with Nanopore reads. While Canu does not directly support simultaneous assembly of raw PacBio and Nanopore reads due to differing error profiles, users can first correct each dataset separately and then combine corrected reads for hybrid assembly. Alternatively, hybrid assemblers like Flye or Unicycler can be used for streamlined integration.
+- Canu can be used to use PacBio reads polished with Nanopore reads. While Canu does not directly support simultaneous assembly of raw PacBio and Nanopore reads due to differing error profiles, users can first correct each dataset separately and then combine corrected reads for hybrid assembly. Alternatively, hybrid assemblers like Flye or Unicycler could be used.
 
 - The Canu pipeline goes as follows : 
 
@@ -17,13 +17,7 @@ The read trimming task will use overlapping reads to decide what regions of each
 The unitig construction task finds sets of overlaps that are consistent, and uses those to place reads into a multialignment layout. The layout is then used to generate a consensus sequence for the unitig.
 ````
 
-In the paper, the Celera Assembler was used for the assembly of PacBio reads. Celera and Canu share a common origin—Canu is actually a successor of the Celera Assembler, optimized for handling long-read sequencing technologies like PacBio and Oxford Nanopore. While both pipelines follow a similar structure of overlap-layout-consensus (OLC), Canu introduces improved error correction, adaptive trimming, and more sophisticated repeat handling specifically tailored for noisy long reads.
-
-Unlike Canu, Celera may require more manual parameter tuning and is less automated in terms of read correction and trimming. Canu, on the other hand, integrates these steps into a streamlined workflow, providing corrected, trimmed, and assembled reads with minimal user intervention.
-
-Therefore, although both assemblers are capable of producing high-quality assemblies, Canu’s improvements allow for more robust handling of long-read data with better error tolerance—making it a natural evolution from Celera for modern datasets.
-
-These differences between the assemblers could explain why my assembly resulted in a different number of contigs, as Canu handles correction and trimming differently than Celera.
+* In the paper, the Celera Assembler was used for the assembly of PacBio reads. Celera and Canu share a common origin that Canu is actually a successor of the Celera Assembler, optimized for handling long-read sequencing technologies like PacBio and Oxford Nanopore. While both pipelines follow a similar structure of overlap-layout-consensus (OLC), Canu introduces improved error correction, adaptive trimming, and more sophisticated repeat handling specifically tailored for noisy long reads. Unlike Canu, Celera may require more manual parameter tuning and is less automated in terms of read correction and trimming. Canu, on the other hand, integrates these steps into a streamlined workflow, providing corrected, trimmed, and assembled reads with minimal user intervention. Therefore, although both assemblers are capable of producing high-quality assemblies, Canu’s improvements allow for more robust handling of long-read data with better error tolerance—making it a natural evolution from Celera for modern datasets. These differences between the assemblers could explain why my assembly resulted in a different number of contigs, as Canu handles correction and trimming differently than Celera.
 
 ## RNA MAPPING AND DIFFERENTIAL EXPRESSION
 - The RNA reads were mapped to the assembled genome for differential expression analysis. I would argue that since our reads are paired-end, aligning them to the transcriptome rather than the genome could improve mapping accuracy and precision, especially for reads that span exon junctions or contain sequencing artifacts. The second end of paired reads is often harder to align directly to the genome, and transcriptome mapping could help in resolving these alignments more effectively.
