@@ -6,8 +6,7 @@
 
 ```
 
-Although the raw Illumina reads were of acceptable quality, I decided to perform trimming as an extra step to explore whether it could further improve the dataset for hybrid assembly. The trimming parameters were based on the guidelines provided in the [Trimmomatic manual](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf) (see page 11). This script performs paired-end trimming and outputs both paired and unpaired reads, which can be useful for downstream tools that support mixed input.
-
+Although the raw Illumina reads were of acceptable quality, I decided to perform trimming as an extra step to explore whether it could further improve the dataset for hybrid assembly. The trimming parameters were based on the guidelines provided in the [Trimmomatic manual](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf) (see page 11). This script performs paired-end trimming and outputs both paired and unpaired reads.
 
 ## RESULTS
 
