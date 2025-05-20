@@ -130,7 +130,7 @@ tblastx – Translates both the nucleotide query and nucleotide database into pr
 
 23. How relevant is the output format that you choose?  
 
-
+-outfmt 6 (Format 6) is a tabular format with no headers. It is convenient for parsing and downstream analysis, while also not wasting the disc space. Thus, using -outfmt 6 in a homology search is ideal because it provides all the key statistics such as percent identity, alignment length, e-value, and bitscore in a clean, tab-delimited format. 
 
 _Mapping_
 
