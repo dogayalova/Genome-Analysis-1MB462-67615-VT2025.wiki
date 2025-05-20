@@ -26,7 +26,7 @@ It is better in read 1 while it gets lower in quality towards the end of the rea
 
 ![Screenshot 2025-04-07 at 21 55 32](https://github.com/user-attachments/assets/ea265c39-8249-4837-ad1e-a8b8a31b9a11)    
 **Per tile sequence quality:**  
-The overall quality is excellent.
+The overall quality is excellent. It shows Phred quality scores by flowcell tile. Tiles with lower quality than average are shown in warm colors, while good tiles appear blue. The module warns if any tile’s mean Phred score is significantly lower than the overall average.
 
 
 ![Screenshot 2025-04-07 at 21 55 46](https://github.com/user-attachments/assets/6d941649-0639-4da3-8b4f-45588dd4f4e7)   
@@ -36,7 +36,9 @@ Very good score with the value of 38. It is suitable for downstream analysis. ([
 
 ![Screenshot 2025-04-07 at 21 56 06](https://github.com/user-attachments/assets/0ba1880b-5a78-49dd-b7a5-3d1864ebf2d9)    
 **Per base sequence content:**   
-A-T and G-C contents align perfectly in a straight line, with no deviations. It also indicates no overrepresented sequences.
+A-T and G-C contents align perfectly in a straight line, with no deviations. It also indicates no overrepresented sequences. This module will fail if the difference between A and T, or G and C is greater than 20% in any position.
+
+
 
 
 ![Screenshot 2025-04-07 at 21 56 22](https://github.com/user-attachments/assets/554fb309-caa4-4775-90f6-a48797491d8f)   
