@@ -22,4 +22,4 @@ Figure 1. Synteny Comparison with Mauve, E.faecium vs. E.faecalis
 
 ## DISCUSSION
 
-Again, as happened for MUMmer plot, not specifying the genome as circular in the Canu assembly step creates some problems in the synteny part. The comparison tools process the genome as linear, and thus to compare and see the synteny is difficult.
+E.faecium could be compared to a closer species to detect a better visual for synteny comparison. [MUMmer plot](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Pacbio-Assembly-Synteny-with-MUMmer-Dotplot) results are better in that sense. 
