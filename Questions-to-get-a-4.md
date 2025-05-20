@@ -11,7 +11,7 @@ It is cleaning and preparing the raw sequence data before analysis. Involves the
 
 3. What parameters are of interest when looking into read quality?  
 
-Quality of each base, Quality of each sequence, Adapter sequences, GC content, Sequence length distribution, Sequence duplication levels, Overrepresented sequences, Kmer content. 
+Per base sequence quality, per sequence quality, per base N content, adapter content, per tile sequence quality, per base sequence content, per sequence GC content, sequence length distribution, sequence duplication levels, overrepresented sequences.
 
 _Genome and Metagenome Assembly_
 
@@ -38,7 +38,7 @@ Contigs are contigous sequences made up from overlapping reads. Unitigs are uniq
 
 9. Do you expect the same result between different assemblers, for the same data?  
 
-No. Different assemblers have different algorithms, different error corrections, and different methods of reading. Thus, I expect that different contigs will be produced with different length and amount.
+No. Different assemblers have different algorithms, different error corrections, and different methods of reading. Thus, I expect that different contigs will be produced with different length and amount. While the overall assembly may be similar, the details are unlikely to be perfectly identical.
 
 10. What does it mean that coverage of a genome is 98% at depth of 40X? 
 
@@ -46,7 +46,7 @@ It means that 98% of the genome was assembled with each nucleotide in the sequen
 
 11. Would you expect to see other letters than A, T, G, C in the DNA sequence of an assembly? If so, what would they mean?  
 
-Yes. They mean that those positions are nucleotide-wise uncertain positions. However, different letters indicate different possibilities of bases even if its unknown. 
+Yes, such as N, R, Y, S, W, K, M, B, D, H, and V. They mean that those positions are nucleotide-wise uncertain positions. However, different letters indicate different possibilities of bases even if its unknown, such as N for any base and R for purine. 
 
 _Assembly evaluation_. 
 
@@ -58,7 +58,7 @@ _Assembly evaluation_.
 
 13. How does your assembly compare with the reference assembly? What could have caused the differences?  
 
-According to the MUMmer dotplot results, several diagonal lines indicate exact matches between the assemblies. Differences observed may be due to errors in GC-rich regions, repetitive sequences, and limitations of the Canu assembly algorithm. Additionally, the reference genome was sequenced using Oxford Nanopore MinION and assembled with Unicycler which is a different technologies from the PacBio reads and Canu assembler used in my analysis. Despite these differences, the largest contig and plasmids are present in my assembly with nearly identical lengths, and the overall quality scores are high.
+According to the [MUMmer dotplot results](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Pacbio-Assembly-Synteny-with-MUMmer-Dotplot), several diagonal lines indicate exact matches between the assemblies. Although there are inverted regions, the overall order of the regions are conserved, but just flipped in direction. Differences observed may be due to errors in GC-rich regions, repetitive sequences, and limitations of the Canu assembly algorithm. Additionally, the reference genome was assembled using Celera which is a slightly different technology from the Canu assembler I used in my analysis. Despite these differences, the largest contig and plasmids are present in my assembly, and the overall quality scores are high.
 
 14. Do you think your assembly is better/worse than the public one?
 
