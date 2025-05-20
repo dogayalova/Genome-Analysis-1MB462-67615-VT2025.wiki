@@ -58,7 +58,7 @@ _Assembly evaluation_.
 
 13. How does your assembly compare with the reference assembly? What could have caused the differences?  
 
-According to the [MUMmer dotplot results](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Pacbio-Assembly-Synteny-with-MUMmer-Dotplot), several diagonal lines indicate exact matches between the assemblies. Although there are inverted regions, the overall order of the regions are conserved, but just flipped in direction. Differences observed may be due to errors in GC-rich regions, repetitive sequences, and limitations of the Canu assembly algorithm. Additionally, the reference genome was assembled using Celera which is a slightly different technology from the Canu assembler I used in my analysis. Despite these differences, the largest contig and plasmids are present in my assembly, and the overall quality scores are high.
+According to the [MUMmer dot plot results](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Pacbio-Assembly-Synteny-with-MUMmer-Dotplot), several diagonal lines indicate exact matches between the assemblies. Although there are inverted regions, the overall order of the regions are conserved, but just flipped in direction. They identified 15 contigs and among them 6 plasmids while I had 10 contigs. However, the largest contig and the same plasmids are present in my assembly, and the overall [quality scores](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/PacBio-Assembly-Quality-Control) are high. Small differences observed may be due to errors in GC-rich regions, repetitive sequences, and differences of the Canu - Celera assembly algorithms. 
 
 14. Do you think your assembly is better/worse than the public one?
 
@@ -82,14 +82,16 @@ My results:
 >tig00000012 len=4226 reads=6 class=contig suggestRepeat=no suggestBubble=no suggestCircular=no trim=0-4226
 ```
 
-Regarding the [quality](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/PacBio-Assembly-Quality-Control), the assembly can be considered good. The largest contig, covering the 2.7 Mbp chromosome, is present in both my results and the original paper. However, the absence of polishing with short reads and the omission of circularization may have affected the assembly’s completeness and accuracy. Additionally, while I successfully identified the [plasmids](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Plasmid-Identification), there were discrepancies in plasmid contig lengths between my assembly and theirs. 
+Regarding the [quality](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/PacBio-Assembly-Quality-Control), the assembly can be considered good. The largest contig, covering the 2.7 Mbp chromosome, is present in both my results and the original paper. However, the absence of polishing with short reads may have affected the assembly’s completeness and accuracy regarding the plasmids. While I successfully identified the [plasmids](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Plasmid-Identification), there were discrepancies in plasmid contig lengths between my assembly and theirs. This is because some contigs align to the same plasmids and the sum of the lengths are closer values to the ones in the paper. For example, tig2 and tig4 align to CP014530.1 while tig3 and tig6 align to CP014534.1. 
+
+<br class="Apple-interchange-newline">
 
 
 _Annotation_
 
 18. What is the difference between structural and functional annotation?  
 
-Structural annotation aims to define the structural elements like introns,exons,regulatory elements etc. Functional annotation aims to define the function, biological processes and pathways of the structural elements in the genome.
+Structural annotation focuses on identifying and mapping the physical elements of the genome, such as genes, exons, introns, start and stop codons, and regulatory regions. Functional annotation aims to define the function, biological processes and pathways of the structural elements in the genome. 
 
 19. What types of features are detected by the software? Would you trust the prediction of some features over others and why?  
 
