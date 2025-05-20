@@ -2,15 +2,17 @@ _Reads quality control_
 
 1. How is the quality of your data?
 
-Results and interpretation can be found [here](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Quality-Check-of-Illumina-reads-for-Illumina-Nanopore-Assembly). The raw Illumina reads display excellent quality. Only problem could be the drop in quality toward the ends, particularly at the second pairs of reads, such as in E745-1.L500_SZAXPI015146-56_2_clean.fq.gz.
+Results and interpretation can be found [here](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Quality-Check-of-Illumina-reads-for-Illumina-Nanopore-Assembly). The raw Illumina reads display excellent quality. Only problem could be the drop in quality toward the ends, particularly at the second pairs of reads, such as in E745-1.L500_SZAXPI015146-56_2_clean.fq.gz. However, read 2 generally shows lower quality towards the end because it is sequenced after Read 1. As the sequencing run progresses, the overall accuracy can decrease due to signal decay and reagent wear, leading to reduced quality in the second read.
 
 2. How important is read preprocessing for downstream analyses and why?
 
-It changes the quality of the assembly completely. In my Illumina/Nanopore assembly, I trimmed the reads too short that the reads were in worse quality after trimming, and the resulting assembly was fragmented, meaning it didn't produce a large contig for the big genome but produced many small contigs. 
+Read preprocessing is a critical step in RNA-seq and genome assembly workflows because it directly impacts the accuracy and reliability of downstream analyses. Poor-quality bases, adapter contamination, or overly short reads can lead to errors in mapping, misassemblies, or incorrect quantification. Trimming improves overall read quality and ensures that only high confidence data is used in alignment, assembly, and annotation. However, over-trimming can remove valuable sequence information and result in fragmented assemblies or reduced coverage. Therefore, careful preprocessing with well-chosen parameters is essential to maintain a balance between quality and data retention.
+
+
 
 3. What can generate the “fails” in FastQC that you observe in your data? Can these cause any problems during subsequent analyses?
 
-For my Illumina trimmed reads, Sequence Length Distribution was the main erroneous feature. The reason for that was the trimming step eliminated all variations of lengths in the reads, and all reads were uniformly 90 bp long. However, the primary concern was with the R2 reads, which showed a clear decline in quality. For R2 reads, modules like per tile sequence quality, per sequence GC content, overrepresented sequences, and per sequence quality scores flagged additional warnings/errors. These likely stem from the relatively harsh trimming parameters—particularly MINLEN=36—which may have led to the loss of shorter but potentially valuable reads and introduced imbalances in sequence composition. This analysis clearly illustrates the delicate balance between cleaning the data and preserving biological information. Trimming too much can compromise read depth and coverage, especially in hybrid assemblies where short reads play a key role in polishing.
+For my Illumina trimmed paired reads, Sequence Length Distribution was the main erroneous feature. The reason for that was the trimming step eliminated all variations of lengths in the reads, and all reads were uniformly 90 bp long. However, the most fails were with the R2 unpaired reads: modules like per tile sequence quality, per sequence GC content, overrepresented sequences, and per sequence quality scores flagged additional warnings/errors. These likely stem from the relatively harsh trimming parameters (particularly SLIDINGWINDOW:4:15 and MINLEN=36) which may have led to the loss of shorter but potentially valuable reads and introduced imbalances in sequence composition. This analysis clearly illustrates the delicate balance between cleaning the data and preserving biological information. Trimming too much can compromise read depth and coverage, especially in hybrid assemblies where short reads play a key role in polishing. However, paired reads had only one warning mentioned above, and assembly was performed with them. 
 
 _Reads preprocessing_
 
@@ -33,13 +35,13 @@ Discarding too many reads after trimming can negatively impact downstream analys
 
 6. How is the quality of your data after trimming?
 
-As discussed above in question 3, the paired reads showed poor quality in the Sequence Length Distribution, while the unpaired reads performed poorly across all quality metrics, making their overall quality worse. 
+As discussed above in question 3, the paired reads showed poor quality in the sequence length distribution, while the R2 unpaired reads performed poorly across all quality metrics, making their overall quality worse. Thus, the untrimmed reads were better in quality than the trimmed ones. Results and more interpretation can be found [here](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Quality-Check-of-Illumina-reads-for-Illumina-Nanopore-Assembly-after-trimming). 
 
 
 7. What quality threshold did you choose for the leading/trailing/sliding window parameters, and why? 
 
  I followed the standard protocol in the Trimmomatic manual. Parameters are: ILLUMINACLIP:TruSeq3-PE.fa:2:30:10 LEADING:3
-TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36. This resulted in a dramatic trim, so the original reads were better in quality and the assembly was created with those. However, Illumina assembly quality was not as good as the PacBio assembly, so the downstream analysis were performed on the latter one. 
+TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36. The SLIDINGWINDOW trims reads by cutting when the average quality in a small window drops below a threshold, removing low-quality regions. The MINLEN sets the shortest length a read must have after trimming to be kept. If reads become too short, they’re discarded to avoid poor mapping or assembly. The parameters I used resulted in reads with very bad quality for unpaired ones and decreased quality for paired reads. I could maybe use SLIDINGWINDOW:4:20 MINLEN:30. So the original reads were better in quality then the trimmed ones. I tried assembling with both trimmed and untrimmed reads, could be found on the home page. However, Illumina assembly quality was not as good as the PacBio assembly, so the downstream analysis were performed on the latter one. 
 
 _Genome and Metagenome Assembly_
  
@@ -52,7 +54,7 @@ For assembly and read alignment, k-mers are small pieces of DNA/RNA that are in 
 assembly. What is this step doing?
 
 Read-correction aims to correct the raw PacBio and/or Nanopore long reads errors before the assembly by identifying the overlapping consensus sequence. In the step before read-correction, the Canu assembler computes overlaps. In read-correction step, low quality parts of the reads are replaced with consensus sequences computed in the previous step. After that, the read trimming task trims the reads by comparing them with the consensus sequences and deciding on the parts to trim/keep on the read so that only high quality parts will remain.
-[source](https://canu.readthedocs.io/en/latest/tutorial.html)
+
 
 _Annotation_
  
@@ -83,7 +85,7 @@ tmRNA: 1
 
 ```
 
-My results are extremely similar to the paper's results. However, I have 3 more contigs detected, and consequently a little increased CDS number.
+My results are extremely similar to the paper's results. However, I have 3 more contigs detected, and consequently a little increased CDS number. This is mostly because of a bit fragmented contigs found for plasmids. For example, contig3 and contig6 align to the same plasmid.
 
 11. How many genes are annotated as ‘hypothetical protein’? Why is that so?
 How would you tackle that problem?
