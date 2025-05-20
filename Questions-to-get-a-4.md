@@ -105,7 +105,7 @@ tRNA: 70
 tmRNA: 1
 ```
 
-Generally, predictions for rRNA and tRNA genes tend to be very reliable because these regions are highly conserved and have distinct sequence patterns. CDS predictions can be more variable since they depend on gene models and homology, and sometimes small or novel genes might be missed or wrongly predicted. So, I would trust rRNA and tRNA predictions more confidently, while CDS predictions may need further validation.
+Generally, predictions for rRNA and tRNA genes tend to be very reliable because these regions are highly conserved and have distinct sequence patterns. CDS predictions can be more variable since they depend on gene models (Prokka uses Prodigal as its default gene prediction tool, which applies an ab initio gene model) and homology, and sometimes small or novel genes might be missed or wrongly predicted. So, I would trust rRNA and tRNA predictions more confidently, while CDS predictions may need further validation. However, Prodigal is trained on general prokaryotic gene models, which are quite accurate for bacteria like Enterococcus faecium. But still, it might miss very short genes or ones with unusual structures.
 
 20. Why is it more difficult to do the functional annotation in eukaryotic genomes?
 
@@ -113,7 +113,7 @@ Because eukaryotic genomes are more complex with introns, exons, regulatory regi
 
 21. How can you evaluate the quality of the obtained functional annotation?  
 
-We can evaluate the annotation by comparing results with databases like UniProt or Pfam, which Prokka uses for its predictions. Tools such as BUSCO and BLAST help assess completeness and accuracy. A low number of hypothetical proteins usually indicates a high-quality annotation.
+We can evaluate the annotation by comparing results with databases like UniProt or Pfam. Tools such as BUSCO calculates conserved single-copy genes (orthologs) to assess the completeness and accuracy of the annotation. A low number of hypothetical proteins usually indicates a high-quality annotation.
 
 _Homology search_
 
@@ -170,9 +170,7 @@ _Read counting_
 30. What is the distribution of the counts per gene (plot a histogram of read counts per gene)? Are most genes expressed? How many counts would indicate that a gene is expressed?  
 
 ![image](https://github.com/user-attachments/assets/c7be434c-c9c4-4ded-8d53-5750bf4ceb39)
-The distribution of read counts per gene is highly skewed, with most genes showing low to moderate expression and a few genes, such as tuf2, exhibiting extremely high expression levels. Based on this, we can consider genes with ≥10 reads as being expressed at a minimal level. Most genes in the dataset are expressed to some degree, indicating overall transcriptome coverage is good. In addition, the number of reads with no feature detection were relatively low (around 4198810). 
-
-The use of tufA as a housekeeping control in the paper provides a biological benchmark for strong expression. tuf2, a housekeeping gene, showed the highest read count among all genes, which is expected due to its essential role in translation and consistent expression across all conditions. This also confirms the biological validity of the RNA-seq data.
+The distribution of read counts per gene is highly skewed, with most genes showing low to moderate expression and a few genes, such as tuf2, exhibiting extremely high expression levels. Based on this, we can consider genes with ≥10 reads as being expressed at a minimal level. Most genes in the dataset are expressed to some degree, indicating overall transcriptome coverage is good. In addition, the number of reads with no feature detection were relatively low (around 4198810). However, it is difficult to give a certain number for counts that would indicate a gene is expressed. Additionally, the use of tufA as a housekeeping control in the paper provides a biological benchmark for strong expression. tuf2, a housekeeping gene, showed the highest read count among all genes, which is expected due to its essential role in translation and consistent expression across all conditions. This also confirms the biological validity of the RNA-seq data.
 
 _Expression analyses_ 
 
