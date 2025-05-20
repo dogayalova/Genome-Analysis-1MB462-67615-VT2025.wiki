@@ -20,7 +20,9 @@ Good in quality, regarding the GC content and no sequences were flagged as poor 
 ![Screenshot 2025-04-07 at 21 54 57](https://github.com/user-attachments/assets/fc1773e9-4caa-4363-a632-43fdff5ab008)
 ![Screenshot 2025-05-18 at 19 40 45](https://github.com/user-attachments/assets/3abcf71d-79c7-4d6d-80c2-f2d3c0e9a06e)   
 **Per base sequence quality:**  
-It is better in pair 1 while it gets lower in quality towards the end of the pair 2 read.
+It is better in read 1 while it gets lower in quality towards the end of the read 2. However, read 2 generally shows lower quality towards the end because it is sequenced after Read 1. As the sequencing run progresses, the overall accuracy can decrease due to signal decay and reagent wear, leading to reduced quality in the second read.
+
+
 
 ![Screenshot 2025-04-07 at 21 55 32](https://github.com/user-attachments/assets/ea265c39-8249-4837-ad1e-a8b8a31b9a11)    
 **Per tile sequence quality:**  
