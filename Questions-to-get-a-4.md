@@ -138,7 +138,7 @@ _Mapping_
 
 25. What are SAM files and what information can we find in them? How are BAM files different from SAM files and why do we always want to have BAM instead of SAM files?  
 
-SAM files contain information about reads mapped to reference genome. For each read, there is information about Name, Flag (info about pairing, mapping, strand etc.), Reference name and position, Mapping quality, CIGAR string (shows match/mismatch/gaps in alignment), Mate info (if paired-end), Sequence and quality score. Thus, it is a very large file. BAM stores the exact same information in binary system. So it is more convenient and practical to process BAM format compared to SAM. 
+SAM files contain information about reads mapped to a reference genome. For each read, they include details such as the read name, flag (which encodes information about pairing, mapping status, strand, etc.), reference name and position, mapping quality, CIGAR string (which indicates matches, mismatches, and gaps in the alignment), mate information (for paired-end reads), sequence, and quality score. Because this data is stored in plain text, SAM files can become very large. BAM stores the exact same information in binary system. So it is more convenient and practical to process BAM format compared to SAM. 
 
 26. What percentage of your reads map back to your contigs? Why do you think that is? 
 
@@ -151,19 +151,19 @@ ERR1797973_mapped.sorted.bam : 27018958 + 0 primary mapped (98.63% : N/A)
 ERR1797974_mapped.sorted.bam : 24482454 + 0 primary mapped (98.61% : N/A)
 ```
 Across all six RNA-seq samples of BH and Serum, the primary mapping rates are very high, ranging from 98.20% to 98.63%. This indicates that over 98% of reads map back to the assembled genome. The reasons for this good result could be:
-- Genome assembly is highly complete and accurate
+- Genome assembly is highly complete and accurate.
 - I used the original reads found on /proj/uppmax2025-3-3/Genome_Analysis/1_Zhang_2017/transcriptomics_data since post-trimming quality showed no significant change. It indicated that reads are relatively good in quality.
 - Also this might be an indicator that the RNA-seq samples and the reference genome belong to the same strain.
 - Low contamination or off-target expression.
 
 27. What do you interpret from your read coverage differences across the genome?  
 
-There is a pattern in the above data that first 3 samples (Serum) have similar percentage around 98.20 while last 3 samples (BH) have a higher similar percentage of around 98.61. This indicates the very expected outcome of gene expression differences in different conditions. There are possibly some genes that are more expressed in BH medium while they are silent in Serum medium. In addition, this difference could be due to a technical aspect. While GC content of BH samples look good, the FastQC report of Serum samples show a deviation from the theoretical GC content, which might result in low coverage.   
+The overall read coverage across the genome is quite consistent between the two conditions (Serum and BHI), with mapping percentages all around 98%, indicating high-quality and reliable alignments. The total number of mapped reads per sample is also fairly balanced, though there is some variation—Serum samples (ERR1797969–71) range from ~25–29 million reads, and BHI samples (ERR1797972–74) from ~24–27 million. These differences are relatively small and likely reflect technical variation such as slight differences in library size or sequencing depth. In addition, GC content of BH samples look good while the FastQC report of Serum samples show a deviation from the theoretical GC content, which might result in low coverage.   
 
 
 28. Do you see big differences between replicates?  
 
-No, there are no big differences inside the groups and between replicates. Only observable pattern is that BH samples and Serum samples are 2 distinct groups with a small difference. 
+No, there are no big differences between replicates. 
 
 _Read counting_ 
 
@@ -178,7 +178,7 @@ _Expression analyses_
 
 31. If your expression results differ from those in the published article, why could it be?  
 
-I could find all the pur genes in my analysis as highly upregulated in Serum. I also have manZ_3,manY_2, ptsL genes but they do not have high values for expression. This could be due to many things. Firstly, I didn't use the exact same tools and parameters for analysis and this could cause loss/additional information. 
+In my RNA-seq analysis, I found that all pur genes were highly upregulated in the Serum condition, which is consistent with findings from the original study. Additionally, I detected the manZ_3, manY_2, and ptsL genes in my dataset; however, these did not show high expression levels.There are several possible reasons for this difference. Firstly, I did not use exactly the same tools, parameters, or pipeline as the reference study. Even minor differences at each step such as read trimming, assembly, mapping, or expression quantification can accumulate and lead to changes in the final results. These technical variations may explain the differences in expression levels observed for certain genes.
 
 32. How do the different samples and replicates cluster together?  
 
