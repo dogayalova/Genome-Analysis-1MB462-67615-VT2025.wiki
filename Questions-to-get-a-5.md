@@ -90,14 +90,14 @@ How would you tackle that problem?
 
 In my annotation, 1361 genes were labelled as 'hypothetical protein', indicating that no functional information was found in databases like UniProtKB/Swiss-Prot, NCBI nr, or Pfam. This is common for poorly characterized genes, especially from plasmids or strain-specific regions. To refine these annotations, tools like InterProScan (Pfam, SMART), EggNOG-mapper, or BLASTp searches against NCBI nr could be used. Advanced methods like AlphaFold structure prediction may also help to find potential functions.
 
-_Binning evaluation_
- 
-12. What is the difference between the estimates of “contamination” and “heterogeneity”?
-13. Is it useful to have a rough ID of your assembled genome? Why?  
 
 _Homology search_
 
 14. What is the e-value and the bitscore? How do they relate to your database’s size? Do we expect low or high values of e-values and bitscores for the best blast matches?  
+
+E-value : How many times we expect to see a match by chance in a database of that size. Lower e-value is a better score. But for larger databases larger e-value is expected.
+
+Bitscore : It's a value describing the quality of the alignment. It is independent of database size. Higher score is better. 
 
 _Mapping_  
 
