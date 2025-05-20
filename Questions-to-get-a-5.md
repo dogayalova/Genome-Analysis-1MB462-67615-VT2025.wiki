@@ -90,7 +90,8 @@ My results are extremely similar to the paper's results. However, I have 3 more 
 11. How many genes are annotated as ‘hypothetical protein’? Why is that so?
 How would you tackle that problem?
 
-In my annotation, 1361 genes were labelled as 'hypothetical protein', indicating that no functional information was found in databases like UniProtKB/Swiss-Prot, NCBI nr, or Pfam. This is common for poorly characterized genes, especially from plasmids or strain-specific regions. To refine these annotations, tools like InterProScan (Pfam, SMART), EggNOG-mapper, or BLASTp searches against NCBI nr could be used. Advanced methods like AlphaFold structure prediction may also help to find potential functions.
+In my annotation, 1361 genes were labeled as "hypothetical protein," meaning their sequences are recognized as genes, but we don’t know what they do because no known function could be matched in databases. This is common when genes are new, unique to a specific strain, or just not well studied. To better understand these genes, I could use tools like InterProScan or EggNOG-mapper to look for conserved domains or distant similarities. BLASTp searches might also help find related proteins. If those don’t help, structure prediction tools like AlphaFold can give clues based on the shape of the protein.
+
 
 
 _Homology search_
@@ -109,7 +110,7 @@ mRNA reads may fail to map to chromosomal genes due to assembly errors, incomple
 
 16. Why can there be reads that don’t align to genes? How does that relate to the type of sequencing data you are mapping?
 
-First, they might come from intergenic regions, non-coding RNAs, or novel genes that are not annotated. Additionally, sequencing errors and contaminants (plasmids, phages, other species) can prevent correct alignment. The impact also depends on the type of sequencing data. In RNA-seq, reads are expected to align mostly to expressed genes, but some reads will map to unannotated transcribed regions or noise. In genomic DNA sequencing (WGS), reads should cover the entire genome, including intergenic regions, so non-gene alignments are expected and normal.
+When mapping RNA-seq reads to the E. faecium genome assembly, some reads may fail to align due to incomplete or missing genome annotation, particularly for strain-specific genes or those with low expression levels. Since RNA-seq data represent expressed transcripts, while the assembly corresponds to genomic DNA, reads may originate from regions that are not annotated as genes or are poorly assembled. In eukaryotic organisms, reads can also fail to align because of splicing events, or simply because they derive from non-coding regions; however, these factors are not relevant for E. faecium, which is a prokaryote mostly lacking introns and splicing events. Additionally, sequencing errors, gaps in the assembly, or structural variations between the sample and the reference genome can further contribute to unmapped reads.
 
 _Expression analyses_
 
