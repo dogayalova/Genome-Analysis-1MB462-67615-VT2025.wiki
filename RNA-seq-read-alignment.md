@@ -70,7 +70,7 @@ ERR1797974_mapped.sorted.bam : 24482454 + 0 primary mapped (98.61% : N/A)
 
 ## DISCUSSION
 
-As can be seen, there are no duplicates present. Also, 98.27% of the reads were map which is a good percentage. Moreover, many reads were mapped onto a single contig, which in this case is the largest genome (not plasmid), contig 1. 
+As can be seen, there are no duplicates present. Also, 98.27% of the reads were mapped which is a good percentage. Moreover, many reads were mapped onto a single contig, which in this case is the largest genome (not plasmid), contig 1. 
 Across all six RNA-seq samples of BH and Serum, the primary mapping rates are very high, ranging from 98.20% to 98.63%. This indicates that over 98% of reads map back to the assembled genome. The reasons for this good result could be:
 - Genome assembly is highly complete and accurate.
 - I used the original reads found on /proj/uppmax2025-3-3/Genome_Analysis/1_Zhang_2017/transcriptomics_data since post-trimming quality showed no significant change. It indicated that reads are relatively good in quality.
@@ -78,6 +78,6 @@ Across all six RNA-seq samples of BH and Serum, the primary mapping rates are ve
 - Low contamination or off-target expression.
 
 
-Interestingly, a subtle pattern is observed: the first three samples (Serum) show slightly lower mapping percentages (~98.20%) compared to the last three (BH), which are around 98.61%. This difference reflects the expected real biological variation that certain genes are likely more actively expressed in BH medium and suppressed in Serum, or vice versa. Additionally, technical factors may also play a role: FastQC reports indicate a deviation from theoretical GC content in the Serum samples, which may result in slightly reduced coverage or mapping efficiency.
+Additionally, FastQC reports indicate a deviation from theoretical GC content in the Serum samples, which may result in slightly reduced coverage or mapping efficiency compared to BH samples.
 
-In the original paper, the authors used Rockhopper for RNA-seq read alignment and transcript quantification. Compared to BWA-MEM, which is a general-purpose aligner optimized for high-performance mapping of short reads to a reference genome, Rockhopper is specifically designed for bacterial transcriptomics. It incorporates operon structure, considers transcript boundaries, and performs differential expression analysis internally. Therefore, algorithmic differences in splice-awareness, transcript detection, and read handling may account for some variation in the results.
+In the original paper, the authors used Rockhopper for RNA-seq read alignment and transcript quantification. Compared to BWA-MEM, which is a general-purpose aligner optimized for high-performance mapping of short reads to a reference genome, Rockhopper is specifically designed for bacterial transcriptomics. It incorporates operon structure, considers transcript boundaries, and performs differential expression analysis internally. Therefore, algorithmic differences in splice-awareness, transcript detection, and read handling may account for some variation in the results in the downstream analyses.
