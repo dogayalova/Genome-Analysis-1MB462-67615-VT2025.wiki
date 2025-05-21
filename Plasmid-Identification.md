@@ -19,6 +19,6 @@ For the plasmid identification, the small contigs that are not the main genome o
 
 
 ## DISCUSSION
-The exact plasmids as in the paper are successfully found.
+The exact plasmids as in the paper are successfully found. However, some contigs were aligned to the same plasmids, such as contig2-contig4 and contig3-contig6. This shows a small fragmentation in the assembly for the plasmids part. This difference explains the contig number difference between my project and the original study. They assembled PacBio reads along with other reads and techniques to polish while I only used PacBio reads alone. However, I could still manage to find the correct plasmids. 
 
 
