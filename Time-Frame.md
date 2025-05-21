@@ -24,5 +24,5 @@ Day | Completion Time | Core | Process | Status | Data Type | Software | Estimat
 28/4 | 47min | 1 | RNA-seq read alignment | Completed | Serum and BH RNA Illumina | BWA | 30min each
 5/5 | 1h | 1 | Differential expression analysis | Completed | Illumina | Ht-seq | 2h
 6/5 | 1h | 1 | Differential expression analysis | Completed | Illumina | Deseq2 | 2h
-23/5 | -- | -- | Visualization, interpretation, and final reporting | Pending | -- | R, Python, ggplot | TBD
+21/5 | -- | -- | Visualization, interpretation, and final reporting | Completed | -- | R, Python, ggplot | --
 <p></p>
