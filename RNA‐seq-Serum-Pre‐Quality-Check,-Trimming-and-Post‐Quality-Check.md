@@ -20,7 +20,7 @@ These improvements are critical for downstream analysis reliability, as both GC 
 Based on these comparisons, I proceeded with the pre-trimmed reads (trim_paired_ERR* files) for my analysis pipeline.
 
 
-NOTE: The sam pre-fastqc file was used the check quality of both untrimmed (ex:ERR1797969_pass_1_fastqc.html) and trimmed ones (ex:trim_paired_ERR1797971_pass_2.fastq.gz). The code in the github is set for untrimmed ones as it was the latest but could be changed to trimmed ones with the path change.
+NOTE: The same pre-fastqc file was used the check quality of both untrimmed (ex:ERR1797969_pass_1_fastqc.html) and trimmed ones (ex:trim_paired_ERR1797971_pass_2.fastq.gz). The code in the github is set for untrimmed ones as it was the latest but could be changed to trimmed ones with the path change.
 
 
 ## PRE-QUALITY CHECK WITH FASTQC
@@ -46,7 +46,7 @@ All samples passed basic quality thresholds and concerning patterns were not det
 ![Screenshot 2025-05-15 at 11 14 10](https://github.com/user-attachments/assets/98cb7945-bc6b-46b5-82a9-006f624bccca)    
 **Average Read Quality (Phred Scores)**  
 
-Read consistently give high Phred scores averaging 38 which is excellent quality for reliable variant calling and expression quantification for E.faecium. 
+Read consistently give high Phred scores averaging 38 which is excellent quality for reliable variant calling and expression quantification.
 
 
 ![Screenshot 2025-05-15 at 11 29 56](https://github.com/user-attachments/assets/61e39ea9-c553-48b9-bf4c-fb98f4f1d0ff)   
@@ -58,7 +58,7 @@ The N content was 0 throughout all reads which indicates excellent sequencing qu
 ![Screenshot 2025-05-15 at 11 33 17](https://github.com/user-attachments/assets/cb5c51a3-cc6c-4d05-ade4-737825d21bbf)   
 **Adapter Content**  
 
-There were no detectable adapter sequences which confirms effective adapter removal during pre-trimming.
+There were no (just slightly) detectable adapter sequences which confirms effective adapter removal during pre-trimming.
 
 
 The quality warnings were pretty much the same with BH samples.
@@ -79,14 +79,14 @@ However, this warning is common and expected in RNA-seq data due to:
 
 * Random hexamer priming biases
 * Library preparation protocols specific to RNA-seq
-* Not considered problematic for downstream analysis
+
+Thus, not considered problematic for downstream analysis.
 
 ![Screenshot 2025-05-15 at 10 57 42](https://github.com/user-attachments/assets/1eb8ec0c-87e6-41e0-ba7d-a6688e58eadf)
 ![Screenshot 2025-05-15 at 10 58 05](https://github.com/user-attachments/assets/b99ac87a-33b5-4246-91e0-68f2f70126e2)  
 **Per sequence GC content**  
 
 There were deviations from expected uniform distribution which were more pronounced in the second read of each pair.
-It likely reflects the actual transcriptome composition rather than technical bias.
 The impact for downstream analysis could be mapping biases in regions with extreme GC content.
 
 ![Screenshot 2025-05-15 at 11 02 45](https://github.com/user-attachments/assets/3aa52fd9-021c-40e6-a0d1-a86499948059)  
