@@ -9,17 +9,34 @@ fastqc /home/doya3905/Genome-Analysis-1MB462-67615-VT2025/Genome-Assembly-Illumi
 
 Trimming did not improve the quality of the reads as they were already ideal. In contrast, nearly all of the paired reads had a warning for sequence length distribution as seen below.
 
-![Screenshot 2025-05-18 at 21 31 46](https://github.com/user-attachments/assets/25b5a053-17f5-4620-8ebb-0a5fcc6f2b93)   
 
-This indicates that many short reads were trimmed or discarded, resulting in a remaining set of reads that are more uniformly distributed around 90 bp in length.
+<img src="https://github.com/user-attachments/assets/25b5a053-17f5-4620-8ebb-0a5fcc6f2b93" alt="Screenshot" width="500"/>   
+
+_Figure 1._ R1 reads only show sequence length distribution warning. This indicates that many short reads were trimmed or discarded, resulting in a remaining set of reads that are more uniformly distributed around 90 bp in length.
 
 However, the major warnings/errors were with the R2 unpaired reads, which showed a clear decline in quality, as illustrated below. Before trimming quality and the interpretation of these plots can be found [here](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Quality-Check-of-Illumina-reads-for-Illumina-Nanopore-Assembly) for comparison.
 
-![Screenshot 2025-05-18 at 21 40 23](https://github.com/user-attachments/assets/a6803379-3df3-44c9-88f6-9ead35c07ce6)
-![Screenshot 2025-05-18 at 21 40 35](https://github.com/user-attachments/assets/b5d45c08-0d05-45c8-bdb8-5f15b619bcbd)
-![Screenshot 2025-05-18 at 21 40 48](https://github.com/user-attachments/assets/183edf68-496d-4d27-ac05-205a5679f38a)
-![Screenshot 2025-05-18 at 21 41 19](https://github.com/user-attachments/assets/a67b0da8-0929-4eb7-82f7-867f731a969d)
-![Screenshot 2025-05-18 at 21 41 35](https://github.com/user-attachments/assets/62cea568-8f9f-46ec-b360-81458c236770)
+<img src="https://github.com/user-attachments/assets/a6803379-3df3-44c9-88f6-9ead35c07ce6" alt="Screenshot" width="500"/>
+
+_Figure 2._ Per tile sequence quality for R2 reads were low in quality, warning the tiles with mean Phred score more than 5 less than the mean for that base across all tiles. This is common for R2 reads since the flow tile problems or reagent wear can accumulate after R1 read processing. 
+
+<img src="https://github.com/user-attachments/assets/b5d45c08-0d05-45c8-bdb8-5f15b619bcbd" alt="Screenshot" width="500"/>
+
+_Figure 3._ Phred scores are inconsistent and low in quality, in accordance with per tile sequence quality. 
+
+<img src="https://github.com/user-attachments/assets/183edf68-496d-4d27-ac05-205a5679f38a" alt="Screenshot" width="500"/>
+
+_Figure 4._ Per base sequence content warning indicates difference between A and T, or G and C is greater than 10% in any position.
+
+<img src="https://github.com/user-attachments/assets/a67b0da8-0929-4eb7-82f7-867f731a969d" alt="Screenshot" width="500"/>
+
+_Figure 5._ Per sequence GC content shows an interesting sharp peak. This may be due to the overrepresented sequences or contamination.
+
+<img src="https://github.com/user-attachments/assets/62cea568-8f9f-46ec-b360-81458c236770" alt="Screenshot" width="500"/>
+
+_Figure 6._ There are many overrepresented sequences detected for R2 reads, further strengthening the idea that towards the ends R2 reads are poor in quality as expected. 
+
+
 
 
 
