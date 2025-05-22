@@ -13,7 +13,7 @@ Methods, results and discussion parts along with references are found in each co
 
 - [Paper Overview, Dataset and Goals](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Paper-Overview)  
 - [Project Plan](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Project-Plan)  
-
+- [References](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/References)  
 
 
 ## PacBio Reads Genome Assembly
