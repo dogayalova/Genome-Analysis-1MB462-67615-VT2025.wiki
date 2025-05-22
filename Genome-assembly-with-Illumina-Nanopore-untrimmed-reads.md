@@ -13,4 +13,4 @@ You can check the read quality [before trimming](https://github.com/dogayalova/G
 
 ## DISCUSSION
 
-Even with untrimmed reads, the assembly quality remained low, suggesting that trimming was not the main issue. One possible reason could be sequencing artifacts, especially from Nanopore reads, which can have higher error rates if not properly corrected. Additionally, if the coverage is uneven or too low in some regions, SPAdes may struggle to assemble them correctly. Finally, if Illumina and Nanopore reads are not well balanced or synchronized in hybrid mode (one dominating in coverage), the hybrid assembly may become fragmented or inconsistent.
+Even with untrimmed reads, the assembly quality remained low, suggesting that trimming was not the main issue. One possible reason could be sequencing artifacts, maybe from Nanopore reads, which can also have errors. Additionally, the coverage is uneven or too low in some regions, which SPAdes may struggle to assemble them correctly. Finally, if Illumina and Nanopore reads are not well balanced or synchronized in hybrid mode (one dominating in coverage), the hybrid assembly may become fragmented or inconsistent.
