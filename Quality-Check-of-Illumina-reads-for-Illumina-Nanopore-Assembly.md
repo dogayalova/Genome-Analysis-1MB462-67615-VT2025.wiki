@@ -9,7 +9,7 @@ fastqc /proj/uppmax2025-3-3/Genome_Analysis/1_Zhang_2017/genomics_data/Illumina/
 ## RESULTS
 For E745-1.L500_SZAXPI015146-56_1_clean.fq.gz, the FastQC report (HTML format) is available [here](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/E745-1.L500_SZAXPI015146-56_1_clean_fastqc.html).  
 
-Below are selected screenshots from the report.  
+Below are selected screenshots from the report. Both reads 1 and 2 showed the same quality, except for the per base sequence quality for R2.
 
 The results are evaluated with the ideal reports and interpretations found on the [manual](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/).
 
