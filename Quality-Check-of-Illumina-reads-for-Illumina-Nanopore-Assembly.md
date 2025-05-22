@@ -13,58 +13,68 @@ Below are selected screenshots from the report.
 
 The results are evaluated with the ideal reports and interpretations found on the [manual](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/).
 
-![Screenshot 2025-04-07 at 21 54 46](https://github.com/user-attachments/assets/c08dbaa1-0fd3-4498-948d-8db6f82588f1)   
+<img src="https://github.com/user-attachments/assets/c08dbaa1-0fd3-4498-948d-8db6f82588f1" alt="Screenshot 2025-04-07 at 21 54 46" width="500"/>
+
 **Basic statistics:**   
 Good in quality, regarding the GC content and no sequences were flagged as poor quality. 
 
-![Screenshot 2025-04-07 at 21 54 57](https://github.com/user-attachments/assets/fc1773e9-4caa-4363-a632-43fdff5ab008)
-![Screenshot 2025-05-18 at 19 40 45](https://github.com/user-attachments/assets/3abcf71d-79c7-4d6d-80c2-f2d3c0e9a06e)   
+<img src="https://github.com/user-attachments/assets/fc1773e9-4caa-4363-a632-43fdff5ab008" alt="Screenshot 2025-04-07 at 21 54 46" width="500"/>
+
+<img src="https://github.com/user-attachments/assets/3abcf71d-79c7-4d6d-80c2-f2d3c0e9a06e" alt="Screenshot 2025-04-07 at 21 54 46" width="500"/>
+
 **Per base sequence quality:**  
 It is better in read 1 while it gets lower in quality towards the end of the read 2. However, read 2 generally shows lower quality towards the end because it is sequenced after Read 1. As the sequencing run progresses, the overall accuracy can decrease due to signal decay and reagent wear, leading to reduced quality in the second read.
 
 
 
-![Screenshot 2025-04-07 at 21 55 32](https://github.com/user-attachments/assets/ea265c39-8249-4837-ad1e-a8b8a31b9a11)    
+<img src="https://github.com/user-attachments/assets/ea265c39-8249-4837-ad1e-a8b8a31b9a11" alt="Screenshot 2025-04-07 at 21 54 46" width="500"/>
+
 **Per tile sequence quality:**  
 The overall quality is excellent. It shows Phred quality scores by flowcell tile. Tiles with lower quality than average are shown in warm colors, while good tiles appear blue. The module warns if any tile’s mean Phred score is significantly lower than the overall average.
 
 
-![Screenshot 2025-04-07 at 21 55 46](https://github.com/user-attachments/assets/6d941649-0639-4da3-8b4f-45588dd4f4e7)   
+<img src="https://github.com/user-attachments/assets/6d941649-0639-4da3-8b4f-45588dd4f4e7" alt="Screenshot 2025-04-07 at 21 54 46" width="500"/>
+
 **Phred Score:**  
 Very good score with the value of 38. It is suitable for downstream analysis. ([source](https://doi.org/10.1016/B978-0-12-816548-5.00004-6))
 
 
-![Screenshot 2025-04-07 at 21 56 06](https://github.com/user-attachments/assets/0ba1880b-5a78-49dd-b7a5-3d1864ebf2d9)    
+<img src="https://github.com/user-attachments/assets/0ba1880b-5a78-49dd-b7a5-3d1864ebf2d9" alt="Screenshot 2025-04-07 at 21 54 46" width="500"/>
+
 **Per base sequence content:**   
 A-T and G-C contents align perfectly in a straight line, with no deviations. It also indicates no overrepresented sequences. This module will fail if the difference between A and T, or G and C is greater than 20% in any position.
 
 
-
-
-![Screenshot 2025-04-07 at 21 56 22](https://github.com/user-attachments/assets/554fb309-caa4-4775-90f6-a48797491d8f)   
+<img src="https://github.com/user-attachments/assets/554fb309-caa4-4775-90f6-a48797491d8f" alt="Screenshot 2025-04-07 at 21 54 46" width="500"/>
+   
 **Per base GC content:**   
 GC content is perfectly around 39 as expected for E.faecium ([source]([10.1186/1471-2180-12-135](https://doi.org/10.1186/1471-2180-12-135))).
 
 
-![Screenshot 2025-04-07 at 21 56 33](https://github.com/user-attachments/assets/22931232-e8b1-4c44-90cb-bd020770b5a4)   
+<img src="https://github.com/user-attachments/assets/22931232-e8b1-4c44-90cb-bd020770b5a4" alt="Screenshot 2025-04-07 at 21 54 46" width="500"/>
+   
 **Per base N content:**   
 There is no base calls with insufficient confidence, thus no substitutions to N.
 
 
-![Screenshot 2025-04-07 at 21 56 50](https://github.com/user-attachments/assets/7986e094-81b4-4fc8-9268-7941f9d3c0db)   
+<img src="https://github.com/user-attachments/assets/7986e094-81b4-4fc8-9268-7941f9d3c0db" alt="Screenshot 2025-04-07 at 21 54 46" width="500"/>
+   
 **Sequence length distribution:**   
 Nearly all sequences are around 90 bp long. It would give an error/warning if there were with zero length.
 
-![Screenshot 2025-04-07 at 21 57 04](https://github.com/user-attachments/assets/d2ad09ac-f419-41dc-affd-04129c8c8f05)   
+<img src="https://github.com/user-attachments/assets/d2ad09ac-f419-41dc-affd-04129c8c8f05" alt="Screenshot 2025-04-07 at 21 54 46" width="500"/>
+   
 **Sequence duplication level:**   
 The low level of duplication indicates a very high level of coverage of the target sequence. There would be a warning if non-unique sequences make up more than 20% of the total. Thus, the quality is confirmed.
 
 
-![Screenshot 2025-04-07 at 21 57 16](https://github.com/user-attachments/assets/68b8554c-6a0e-40a0-8fe1-3f092435a023)   
+<img src="https://github.com/user-attachments/assets/68b8554c-6a0e-40a0-8fe1-3f092435a023" alt="Screenshot 2025-04-07 at 21 54 46" width="500"/>
+   
 **Overrepresented sequences:**   
 The absence of overrepresented sequences suggests that the sequencing library is diverse and free from technical biases such as adapter contamination or PCR duplicates, which is favorable for uniform assembly coverage.
 
-![Screenshot 2025-04-07 at 21 57 28](https://github.com/user-attachments/assets/89312a3b-28bf-4e71-8ab5-cd53c9d8384c)  
+<img src="https://github.com/user-attachments/assets/89312a3b-28bf-4e71-8ab5-cd53c9d8384c" alt="Screenshot 2025-04-07 at 21 54 46" width="500"/>
+  
 **Adapter content:**   
 Indicates that the adapters were removed successfully from the reads and it is ready for downstream analysis. 
 
