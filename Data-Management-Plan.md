@@ -108,3 +108,18 @@ proj/
                     │   └── pacbio_assembly_no_fasta.gff
 ```
 
+Metadata for the paper is retrieved from the source : [SraRunTable.csv](https://github.com/user-attachments/files/19780886/SraRunTable.csv). Preview of the metadata can be seen below.
+
+|Run       |Assay Type|AvgSpotLen|Bases       |BioProject |BioSample   |Center Name |Collection Date|Instrument          |LibLayout|Organism           |Platform |Sample Name      |SRA Study|Strain|Submitter_Id    |
+|----------|----------|----------|------------|-----------|------------|------------|---------------|--------------------|---------|------------------|---------|-----------------|---------|------|----------------|
+|ERR1797969|RNA-Seq   |200       |5187473600  |PRJEB19025 |SAMEA50749168|UMC UTRECHT |2000-01-01     |Illumina HiSeq 2500 |PAIRED   |Enterococcus faecium|ILLUMINA|RNA-Seq_Serum_1  |ERP021008|E745  |RNA-Seq_Serum_1 |
+|ERR1797970|RNA-Seq   |200       |5326876000  |PRJEB19025 |SAMEA50749918|UMC UTRECHT |2000-01-01     |Illumina HiSeq 2500 |PAIRED   |Enterococcus faecium|ILLUMINA|RNA-Seq_Serum_2  |ERP021008|E745  |RNA-Seq_Serum_2 |
+|ERR1797971|RNA-Seq   |200       |5521923000  |PRJEB19025 |SAMEA50750668|UMC UTRECHT |2000-01-01     |Illumina HiSeq 2500 |PAIRED   |Enterococcus faecium|ILLUMINA|RNA-Seq_Serum_3  |ERP021008|E745  |RNA-Seq_Serum_3 |
+|ERR1797972|RNA-Seq   |200       |5415776800  |PRJEB19025 |SAMEA50751418|UMC UTRECHT |2000-01-01     |Illumina HiSeq 2500 |PAIRED   |Enterococcus faecium|ILLUMINA|RNA-Seq_BHI_1    |ERP021008|E745  |RNA-Seq_BHI_1   |
+|ERR1797973|RNA-Seq   |200       |4790668000  |PRJEB19025 |SAMEA50752168|UMC UTRECHT |2000-01-01     |Illumina HiSeq 2500 |PAIRED   |Enterococcus faecium|ILLUMINA|RNA-Seq_BHI_2    |ERP021008|E745  |RNA-Seq_BHI_2   |
+|ERR1797974|RNA-Seq   |200       |4648035400  |PRJEB19025 |SAMEA50752918|UMC UTRECHT |2000-01-01     |Illumina HiSeq 2500 |PAIRED   |Enterococcus faecium|ILLUMINA|RNA-Seq_BHI_3    |ERP021008|E745  |RNA-Seq_BHI_3   |
+|ERR1800787|Tn-Seq    |51        |357402237   |PRJEB19025 |SAMEA52152418|UMC UTRECHT |2000-01-01     |Illumina HiSeq 2500 |SINGLE   |Enterococcus faecium|ILLUMINA|Tn-Seq_BHI-1     |ERP021008|E745  |Tn-Seq_BHI-1    |
+|ERR1800788|Tn-Seq    |51        |339829575   |PRJEB19025 |SAMEA52153168|UMC UTRECHT |2000-01-01     |Illumina HiSeq 2500 |SINGLE   |Enterococcus faecium|ILLUMINA|Tn-Seq_BHI-2     |ERP021008|E745  |Tn-Seq_BHI-2    |
+|ERR1800789|Tn-Seq    |51        |338547588   |PRJEB19025 |SAMEA52153918|UMC UTRECHT |2000-01-01     |Illumina HiSeq 2500 |SINGLE   |Enterococcus faecium|ILLUMINA|Tn-Seq_BHI-3     |ERP021008|E745  |Tn-Seq_BHI-3    |
+|ERR1800790|Tn-Seq    |51        |907348038   |PRJEB19025 |SAMEA52154668|UMC UTRECHT |2000-01-01     |Illumina HiSeq 2500 |SINGLE   |Enterococcus faecium|ILLUMINA|Tn-Seq_BHI-4     |ERP021008|E745  |Tn-Seq_BHI-4    |
+|ERR1800791|Tn-Seq    |51        |508878765   |PRJEB19025 |SAMEA52155418|UMC UTRECHT |2000-01-01     |Illumina HiSeq 2500 |SINGLE   |Enterococcus faecium|ILLUMINA|Tn-Seq_BHI-5     |ERP021008|E745  |Tn-Seq_BHI-5    |
