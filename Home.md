@@ -2,9 +2,22 @@
 ![image](https://github.com/user-attachments/assets/46b31b8d-9333-42d0-bce6-65f34b155d15)
 _[Source](https://prevent-and-protect.com/pathogen/enterococcus-faecium-en/)_
 
-*Enterococcus faecium* is a Gram-positive bacterium found in the intestines of humans and animals. It has been a focus of research due to its role in human infections, especially in hospital settings. 
+**RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum**
 
-Methods, results and discussion parts along with references are found in each corresponding page. 
+_Xinglin Zhang, Vincent de Maat , Ana M. Guzmán Prieto , Tomasz K. Prajsnar , Jumamurat R._
+_Bayjanov, Mark de Been , Malbert R. C. Rogers , Marc J. M. Bonten , Stéphane Mesnage , Rob J. L._
+_Willems and Willem van Schaik_
+
+Enterococcus faecium is a commensal bacterium in the human gut that is associated with
+opportunistic bloodstream infections in immunocompromised hospitalized patients.
+Moreover, it has recently acquired resistance to multiple antibiotics, which represents a big
+public health concern. However, the growth and survival mechanisms of this opportunistic
+pathogen in the bloodstream have not been characterized. In this study, I identify and compare my results with the original paper about what
+genes allow E. faecium to grow in human blood by different profiling techniques based on RNA-Seq.   
+
+
+
+_Methods, results and discussion parts are found in each corresponding page._
 
 
 [Home](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki)  
