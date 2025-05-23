@@ -143,7 +143,10 @@ fastqc --outdir /home/doya3905/Genome-Analysis-1MB462-67615-VT2025/results/RNA/P
 
 ### RESULTS
 
-The [post-trimming FastQC results]() were nearly identical to pre-trimming metrics, suggesting:
+All results are available at the [code](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/tree/main/results/RNA) section. 
+
+The [Post-FastQC Report for Serum Sample](https://dogayalova.github.io/Genome-Analysis-1MB462-67615-VT2025/results/RNA/PostFastQC-RNA-seq_Serum/trim_paired_ERR1797969_pass_1_v2_fastqc.html)
+ were nearly identical to pre-trimming metrics, suggesting:
 
 * The original reads were already of high quality
 * Minimal adapter contamination was present in the raw data
