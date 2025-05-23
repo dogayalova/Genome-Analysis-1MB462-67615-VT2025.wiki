@@ -149,7 +149,7 @@ The [Post-FastQC Report for Serum Sample](https://dogayalova.github.io/Genome-An
  were nearly identical to pre-trimming metrics, suggesting:
 
 * The original reads were already of high quality
-* Minimal adapter contamination was present in the raw data
+* Minimal/no adapter contamination was present in the raw data
 * Read length distribution (100bp) remained consistent before and after trimming
 * The MINLEN:50 parameter had no effect as no reads fell below this threshold
 
