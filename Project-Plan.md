@@ -10,14 +10,11 @@ RNA-seq Analysis
 * 	Process: Quality control (FastQC), trimming (Trimmomatic), alignment (BWA), differential expression analysis (HTSeq, DESeq2)
 * 	Output: List of differentially expressed genes between serum and rich medium 
 
-Tn-seq Analysis
-* 	Input: Tn-seq reads from mutant library (Illumina)
-* 	Process: Quality control (FastQC), trimming (Trimmomatic), read alignment (BWA, Bowtie 2 was used in the paper), gene essentiality analysis (TRANSIT).
-* 	Output: List of genes required for growth in serum
 
+<img src="https://github.com/user-attachments/assets/eeabb1e2-a7c5-4067-8a28-f9e2f3a0e363" alt="Screenshot" width="500"/>
 
-![diagram-export-4-6-2025-9_37_53-PM](https://github.com/user-attachments/assets/f12c714c-7e5a-4234-810c-6355c5bbb576)
-*Quality check is before and after trimming. 
+*Quality check is before 
+and after trimming. 
 
 
 # Step 1: Basic Analyses 
@@ -57,14 +54,3 @@ Tn-seq Analysis
 * Detect genetic variations (SNPs) in different conditions (Snippy, GATK pipeline).
 * Check for antibiotic resistance genes in the assembled genome sequence of E. faecium E745 with ResFinder. According to the paper, we expect vanA type and are carried on the 32.4-kbp plasmid pE745-2. Additional antibiotic resistance genes are trimethoprim resistance gene dfrG, which is located on plasmid pE745-6, and the chromosomally encoded macrolide resistance gene msrC.
 
-## Tn-seq Analysis
-
-* Perform quality check of Tn-seq reads from mutant library (Illumina) before and after trimming (FastQC).
-* Trim low-quality reads and adapters (Trimmomatic).
-* Perform read mapping with BWA (Bowtie 2 was used in the paper).
-* Identify transposon insertion sites, count insertions per gene, normalize insertion counts, compare transposon insertion frequencies between conditions and identify essential genes using Tn5Gaps or TRANSIT. 
-* Identify essential genes required for growth in human serum based on Tn-Seq data analysis. Compare results with the paper. 
-
-## Also in the paper
-
-* Generate a maximum likelihood phylogenetic tree based on the core genome of E. faecium E745 and an additional 72 E. faecium strains using ParSNP with settings -c (forcing inclusion of all genome sequences) and-x (enabling recombination detection and filtering). Visualize the tree using MEGA 7.0.26. We expect that E.faecium E745 is a clade A-1 strain.
