@@ -16,11 +16,12 @@ mummerplot --png --layout -p $OUT_PREFIX ${OUT_PREFIX}.filtered.delta
 
 ## RESULTS
 
-![Synteny Comparison with MUMmer dotplot, E faecium vs  E faecalis](https://github.com/user-attachments/assets/9f5b4d25-0da9-4438-b06a-e639ece741f8)
+<img src="https://github.com/user-attachments/assets/9f5b4d25-0da9-4438-b06a-e639ece741f8" width="400"/>
 
 Figure 1. Synteny Comparison with MUMmer dotplot, E.faecium vs  E.faecalis.
 
-![Synteny Comparison with MUMmer dotplot, E faecium vs  Ref Genome](https://github.com/user-attachments/assets/544e387b-ec00-4596-9c00-5929c896136d)
+<img src="https://github.com/user-attachments/assets/544e387b-ec00-4596-9c00-5929c896136d" width="400"/>
+
 
 Fİgure 2. Synteny Comparison with MUMmer dotplot, E.faecium vs  E.faecium reference.
 
