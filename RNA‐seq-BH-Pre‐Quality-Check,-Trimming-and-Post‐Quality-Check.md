@@ -93,6 +93,9 @@ fastqc --outdir /home/doya3905/Genome-Analysis-1MB462-67615-VT2025/results/RNA/P
 ```
 
 ### RESULTS
-The quality check results after trimming were nearly identical to the pre-trimming FastQC results and one example can be seen [here](). This outcome is expected, as the Sequence Length Distribution plot in the FastQC report shows that all reads already start at 100 bp and I set MINLEN:50. This indicates that the raw reads were likely clean, adapter-free, and of full length to begin with, meaning the trimming step didn’t have much to remove. As a result, trimming had no effect—since no reads were shorter than that threshold after trimming. To be more restrict, I could set MINLEN:100 to get rid of the even slight poor quality reads; however, this would result in loss of information and not the optimal approach here. 
+
+All results are available at the [code](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/tree/main/results/RNA) section. 
+
+The quality check results after trimming were nearly identical to the pre-trimming FastQC results and one example can be seen [here](https://dogayalova.github.io/Genome-Analysis-1MB462-67615-VT2025/results/RNA/PostFastQC-RNA-seq_BH/trim_paired_ERR1797972_pass_1_v2_fastqc.html). This outcome is expected, as the Sequence Length Distribution plot in the FastQC report shows that all reads already start at 100 bp and I set MINLEN:50. This indicates that the raw reads were likely clean, adapter-free, and of full length to begin with, meaning the trimming step didn’t have much to remove. As a result, trimming had no effect—since no reads were shorter than that threshold after trimming. To be more restrict, I could set MINLEN:100 to get rid of the even slight poor quality reads; however, this would result in loss of information and not the optimal approach here. 
 
 Downstream analysis will be performed with the untrimmed reads.
