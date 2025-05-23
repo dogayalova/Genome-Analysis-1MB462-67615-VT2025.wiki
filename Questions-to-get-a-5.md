@@ -12,7 +12,13 @@ Read preprocessing is a critical step in RNA-seq and genome assembly workflows b
 
 3. What can generate the “fails” in FastQC that you observe in your data? Can these cause any problems during subsequent analyses?
 
-For my Illumina trimmed paired reads, Sequence Length Distribution was the main erroneous feature. The reason for that was the trimming step eliminated all variations of lengths in the reads, and all reads were uniformly 90 bp long. However, the most fails were with the R2 unpaired reads: modules like per tile sequence quality, per sequence GC content, overrepresented sequences, and per sequence quality scores flagged additional warnings/errors. These likely stem from the relatively harsh trimming parameters (particularly SLIDINGWINDOW:4:15 and MINLEN=36) which may have led to the loss of shorter but potentially valuable reads and introduced imbalances in sequence composition. This analysis clearly illustrates the delicate balance between cleaning the data and preserving biological information. Trimming too much can compromise read depth and coverage, especially in hybrid assemblies where short reads play a key role in polishing. However, paired reads had only one warning mentioned above, and assembly was performed with them. 
+For my Illumina trimmed paired reads, Sequence Length Distribution was the main erroneous feature. The reason for that was the trimming step eliminated all variations of lengths in the reads, and all reads were uniformly 90 bp long. The major problems they can cause is lowering the assembly coverage depth, and resulting in poor alignment in the further analysis. However, the most fails were with the R2 unpaired reads with modules like:
+* per tile sequence quality -> can cause misalignment or false variants in reads from those tiles
+* per sequence GC content -> can cause misleading biological interpretations (over- or under-representing GC-rich/poor genes)
+* overrepresented sequences -> can cause misleading sequencing depth, reduced effective read count, poor mapping and quantification
+* per sequence quality scores -> can cause less reliable mapping, inaccurate expression estimates or variant calls
+
+These likely stem from the relatively harsh trimming parameters (particularly SLIDINGWINDOW:4:15 and MINLEN=36) which may have led to the loss of shorter but potentially valuable reads and introduced imbalances in sequence composition. Trimming too much can compromise read depth and coverage, especially in hybrid assemblies where short reads play a key role in polishing. Also, R2 reads are more prone to errors as mentioned in the wiki. However, paired reads had fewer warnings, and assembly was performed with them. I previously commented on all fails/warnings and they can be found in the wiki for both Illumina and RNA reads.
 
 _Reads preprocessing_
 
