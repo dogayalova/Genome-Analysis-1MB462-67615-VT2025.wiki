@@ -14,7 +14,7 @@ Trimming did not improve the quality of the reads as they were already ideal. In
 
 _Figure 1._ R1 and R2 paired reads only show sequence length distribution warning. This indicates that many short reads were trimmed or discarded, resulting in a remaining set of reads that are more uniformly distributed around 90 bp in length.
 
-Paired reads were otherwise fine in quality in terms of basic statistics, per base sequence quality, per tile sequence quality, per base sequence content, GC content, N content, duplication levels, overrepresented sequences and adapter content. But they didn't improve compared to the untrimmed versions. Thus, downstream analysis were done with both trimmed and untrimmed versions.
+Paired reads were otherwise fine in quality in terms of basic statistics, per base sequence quality, per tile sequence quality, per base sequence content, GC content, N content, duplication levels, overrepresented sequences and adapter content. But they didn't improve compared to the untrimmed versions. Thus, downstream analysis were done with both trimmed and untrimmed paired reads.
 
 However, to observe how it looks like to have bad quality reads, I inspected R2 unpaired read quality. The major warnings/errors were with the R2 unpaired reads, which showed a clear decline in quality, as illustrated below. Before trimming quality and the interpretation of these plots can be found [here](https://github.com/dogayalova/Genome-Analysis-1MB462-67615-VT2025/wiki/Quality-Check-of-Illumina-reads-for-Illumina-Nanopore-Assembly) for comparison.
 
