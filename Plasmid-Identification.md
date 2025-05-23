@@ -5,6 +5,8 @@ For the plasmid identification, the small contigs that are not the main genome o
 
 ## RESULTS
 
+Table 1. Plasmids found.
+
 | Contig   | Description                                                | Scientific Name   | Common Name | Taxid | Max Score | Total Score | Query Cover | E Value | % Ident | Length  | Accession    |
 |----------|------------------------------------------------------------|-------------------|-------------|-------|-----------|-------------|-------------|---------|---------|---------|--------------|
 | tig2 | E. faecium strain E745 plasmid pl1, complete sequence      | E.faecium | NA          | 1352  | 295500    | 295500      | 99%         | 0.0     | 99.79   | 223688  | CP014530.1    |
@@ -16,6 +18,11 @@ For the plasmid identification, the small contigs that are not the main genome o
 | tig8     | E. faecium strain E745 plasmid pl3, complete sequence      | E.faecium   | NA          | 1352  | 16652     | 27939       | 100%        | 0.0     | 99.75   | 9310    | CP014532.1    |
 | tig9     | E. faecium strain E745 plasmid pl6, complete sequence      | E.faecium   | NA          | 1352  | 44784     | 45602       | 100%        | 0.0     | 99.87   | 65558   | CP014535.1    |
 | tig12     | E. faecium strain E745 plasmid pl6, complete sequence      | E.faecium   | NA          | 1352  | 7522      | 7522        | 100%        | 0.0     | 99.62   | 65558   | CP014535.1    |
+
+
+Table 1. Plasmids by the original study.
+
+<img width="663" alt="Screenshot 2025-05-16 at 17 49 43" src="https://github.com/user-attachments/assets/601905b9-c553-4541-8def-3c0e98b164f9" />
 
 
 ## DISCUSSION
