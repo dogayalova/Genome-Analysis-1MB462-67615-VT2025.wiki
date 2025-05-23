@@ -7,8 +7,8 @@ I performed a comparative analysis of both trimmed and untrimmed reads available
 
 
 
-![Screenshot 2025-05-15 at 10 37 50](https://github.com/user-attachments/assets/7a122100-9666-4c7c-a2c5-3f12b7586f4b)
-![Screenshot 2025-05-15 at 10 38 33](https://github.com/user-attachments/assets/a264b199-e30d-4c54-a099-547e1e12f531) 
+<img src="https://github.com/user-attachments/assets/7a122100-9666-4c7c-a2c5-3f12b7586f4b" width="500"/>
+<img src="https://github.com/user-attachments/assets/a264b199-e30d-4c54-a099-547e1e12f531" width="500"/> 
 
 The trimmed reads demonstrated superior quality metrics compared to untrimmed samples, particularly in:
 
@@ -35,27 +35,31 @@ fastqc --outdir /home/doya3905/Genome-Analysis-1MB462-67615-VT2025/results/RNA/P
 
 ### RESULTS
 
-![Screenshot 2025-05-15 at 11 09 22](https://github.com/user-attachments/assets/cab234ab-b59b-4df2-a85b-8f64bdc69d31)
-![Screenshot 2025-05-15 at 11 09 55](https://github.com/user-attachments/assets/3655c532-6599-4bcb-9601-61b27023ae7c)  
+<img src="https://github.com/user-attachments/assets/cab234ab-b59b-4df2-a85b-8f64bdc69d31" width="500"/>
+
+<img src="https://github.com/user-attachments/assets/3655c532-6599-4bcb-9601-61b27023ae7c" width="500"/>
 
 **Basic Statistics and Per Base Sequence Quality**    
 
 All samples passed basic quality thresholds and concerning patterns were not detected that would impede downstream analysis.
 
 
-![Screenshot 2025-05-15 at 11 14 10](https://github.com/user-attachments/assets/98cb7945-bc6b-46b5-82a9-006f624bccca)    
+<img src="https://github.com/user-attachments/assets/98cb7945-bc6b-46b5-82a9-006f624bccca" width="500"/>    
+
 **Average Read Quality (Phred Scores)**  
 
 Read consistently give high Phred scores averaging 38 which is excellent quality for reliable variant calling and expression quantification.
 
 
-![Screenshot 2025-05-15 at 11 29 56](https://github.com/user-attachments/assets/61e39ea9-c553-48b9-bf4c-fb98f4f1d0ff)   
+<img src="https://github.com/user-attachments/assets/61e39ea9-c553-48b9-bf4c-fb98f4f1d0ff" width="500"/>   
+
 **Per Base N Content**  
 
 The N content was 0 throughout all reads which indicates excellent sequencing quality with no ambiguous base calls.
 
 
-![Screenshot 2025-05-15 at 11 33 17](https://github.com/user-attachments/assets/cb5c51a3-cc6c-4d05-ade4-737825d21bbf)   
+<img src="https://github.com/user-attachments/assets/cb5c51a3-cc6c-4d05-ade4-737825d21bbf" width="500"/>   
+
 **Adapter Content**  
 
 There were no (just slightly) detectable adapter sequences which confirms effective adapter removal during pre-trimming.
@@ -64,13 +68,14 @@ There were no (just slightly) detectable adapter sequences which confirms effect
 The quality warnings were pretty much the same with BH samples.
 
 
-![Screenshot 2025-05-15 at 10 54 54](https://github.com/user-attachments/assets/c520eae8-4f32-4243-b429-0f2bb0eb87d2)    
+<img src="https://github.com/user-attachments/assets/c520eae8-4f32-4243-b429-0f2bb0eb87d2" width="500"/> 
+   
 **Per tile sequence quality**  
 
 For all reads, minor quality drop observed at positions 60-61, similar to BH samples.
 This localized decrease is not severe enough to affect overall analysis.
 
-![Screenshot 2025-05-15 at 10 56 33](https://github.com/user-attachments/assets/25ef7c51-638f-4ae2-93d2-effaeed425a7)  
+<img src="https://github.com/user-attachments/assets/25ef7c51-638f-4ae2-93d2-effaeed425a7" width="500"/>  
 
 **Per base sequence content**  
 
@@ -82,27 +87,32 @@ However, this warning is common and expected in RNA-seq data due to:
 
 Thus, not considered problematic for downstream analysis.
 
-![Screenshot 2025-05-15 at 10 57 42](https://github.com/user-attachments/assets/1eb8ec0c-87e6-41e0-ba7d-a6688e58eadf)
-![Screenshot 2025-05-15 at 10 58 05](https://github.com/user-attachments/assets/b99ac87a-33b5-4246-91e0-68f2f70126e2)  
+<img src="https://github.com/user-attachments/assets/1eb8ec0c-87e6-41e0-ba7d-a6688e58eadf" width="500"/>
+
+<img src="https://github.com/user-attachments/assets/b99ac87a-33b5-4246-91e0-68f2f70126e2" width="500"/>  
+
 **Per sequence GC content**  
 
 There were deviations from expected uniform distribution which were more pronounced in the second read of each pair.
 The impact for downstream analysis could be mapping biases in regions with extreme GC content.
 
-![Screenshot 2025-05-15 at 11 02 45](https://github.com/user-attachments/assets/3aa52fd9-021c-40e6-a0d1-a86499948059)  
+<img src="https://github.com/user-attachments/assets/3aa52fd9-021c-40e6-a0d1-a86499948059" width="500"/>  
+
 **Sequence length distribution**  
 
 Non-uniform distribution observed which was the expected behavior for RNA-seq due to transcript length variation.
 However, it is not a quality concern for RNA-seq analysis.
 
-![Screenshot 2025-05-15 at 11 03 30](https://github.com/user-attachments/assets/21af5070-54f8-43a4-a874-f21d824a8247)  
+<img src="https://github.com/user-attachments/assets/21af5070-54f8-43a4-a874-f21d824a8247" width="500"/>  
+
 **Sequence duplication levels**  
 
 Characteristic zigzag pattern observed which indicates presence of highly abundant transcripts.
 This is common in RNA-seq data where certain genes are highly expressed and it is not indicative of low library complexity or technical issues.
 
 
-![Screenshot 2025-05-15 at 11 04 43](https://github.com/user-attachments/assets/2477a451-d716-4606-9ce8-5ba6f0aac49b)  
+<img src="https://github.com/user-attachments/assets/2477a451-d716-4606-9ce8-5ba6f0aac49b" width="500"/>  
+
 **Overrepresented sequences**  
 
 This is expected in RNA-seq where abundant transcripts (e.g., ribosomal RNA, highly expressed genes) naturally dominate.
@@ -133,7 +143,7 @@ fastqc --outdir /home/doya3905/Genome-Analysis-1MB462-67615-VT2025/results/RNA/P
 
 ### RESULTS
 
-The post-trimming FastQC results were nearly identical to pre-trimming metrics, suggesting:
+The [post-trimming FastQC results]() were nearly identical to pre-trimming metrics, suggesting:
 
 * The original reads were already of high quality
 * Minimal adapter contamination was present in the raw data
